@@ -39,7 +39,7 @@ Catatan:
 - Periksa edisi terbaru, amendemen, masa transisi, dan status berlaku melalui sumber resmi pemilik standar/skema sebelum menyebut tahun edisi pada halaman.
 - Jangan mengklaim akreditasi, pengakuan, atau kewenangan yang tidak dapat dibuktikan.
 
-## 2. Standar penulisan dan struktur halaman
+### Aturan penamaan judul layanan\n\nJudul layanan harus menggunakan kata **“Konsultan”** di depan nama standar/skema, bukan hanya menampilkan nama standar. Contoh: **“Konsultan ISO 9001”**, bukan “ISO 9001”. Terapkan pola ini secara konsisten pada judul halaman/H1 dan label layanan. Nama standar tetap dapat disebut tanpa awalan “Konsultan” di dalam penjelasan teknis ketika konteksnya merujuk pada standar itu sendiri. Untuk SEO title, susun secara natural dengan merek atau manfaat bila relevan, tetapi pertahankan frasa layanan “Konsultan [nama standar]”.\n\n## 2. Standar penulisan dan struktur halaman
 
 Setiap halaman layanan menggunakan struktur dasar yang konsisten. Urutan atau komponen dapat disesuaikan bila karakter standar memang membutuhkan penjelasan berbeda.
 
@@ -158,7 +158,7 @@ Urutan awal yang disarankan:
 5. ISO 22000
 6. Lanjutkan layanan lain sesuai inventaris pada bagian 1.
 
-ISO 9001 menjadi halaman percontohan untuk menetapkan standar kualitas konten, sistem visual, komponen halaman, SEO, dan pola JSON-LD. Setelah pola disetujui, terapkan dan sesuaikan pada layanan berikutnya.
+Halaman **Konsultan ISO 9001** menjadi halaman percontohan untuk menetapkan standar kualitas konten, sistem visual, komponen halaman, SEO, dan pola JSON-LD. Setelah pola disetujui, terapkan dan sesuaikan pada layanan berikutnya.
 
 Sebelum produksi halaman percontohan:
 - Periksa struktur repositori, framework, pola routing, komponen, sistem styling, aset, dan cara metadata/JSON-LD saat ini diimplementasikan.
