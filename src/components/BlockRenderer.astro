@@ -3,6 +3,9 @@ import SectionShell from './SectionShell.astro';
 import LayoutContainer from './LayoutContainer.astro';
 import ContentCard from './ContentCard.astro';
 import ProcessSteps from './ProcessSteps.astro';
+import BenefitCards from './BenefitCards.astro';
+import ScopeCards from './ScopeCards.astro';
+import ProblemSection from './ProblemSection.astro';
 
 export interface ListingCardItem {
   id: number;
@@ -74,6 +77,33 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
           </div>
         )}
 
+        {block.type === 'benefits' && (
+          <div class="block-benefits">
+            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+            {block.description && <p class="block-description">{block.description}</p>}
+            {Array.isArray(block.items) && block.items.length > 0 && (
+              <BenefitCards items={block.items} variant={block.variant} />
+            )}
+          </div>
+        )}
+
+        {block.type === 'scope' && (
+          <div class="block-scope">
+            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+            {block.description && <p class="block-description">{block.description}</p>}
+            {Array.isArray(block.items) && block.items.length > 0 && (
+              <ScopeCards items={block.items} variant={block.variant} />
+            )}
+          </div>
+        )}
+
+        {block.type === 'problems' && (
+          <div class="block-problems">
+            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+            <ProblemSection intro={block.intro} items={block.items} variant={block.variant} />
+          </div>
+        )}
+
         {block.type === 'listing' && (
           <div class="block-listing">
             <header class="block-header block-header--split">
@@ -119,7 +149,7 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
           <div class="block-howto">
             {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
             {Array.isArray(block.steps) && block.steps.length > 0 && (
-              <ProcessSteps steps={block.steps} />
+              <ProcessSteps steps={block.steps} variant={block.variant} />
             )}
           </div>
         )}
@@ -336,6 +366,10 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.5rem;
   }
+
+  .block-benefits,
+  .block-scope,
+  .block-problems { display: grid; gap: 1rem; }
 
   .block-editorial__body {
     display: grid;
