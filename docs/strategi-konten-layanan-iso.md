@@ -1,7 +1,7 @@
 # Rencana Produksi Konten Layanan ISO PEI Sinergi
 
 > Dokumen kerja: acuan awal produksi konten layanan ISO.  
-> Status: perencanaan; inventaris dan edisi standar wajib diverifikasi sebelum publikasi.
+ > Status: perencanaan dan produksi pilot; inventaris serta edisi standar tetap wajib diverifikasi sebelum publikasi.
 
 ## Tujuan
 
@@ -158,7 +158,7 @@ Urutan awal yang disarankan:
 5. ISO 22000
 6. Lanjutkan layanan lain sesuai inventaris pada bagian 1.
 
-Halaman **Konsultan ISO 9001** menjadi halaman percontohan untuk menetapkan standar kualitas konten, sistem visual, komponen halaman, SEO, dan pola JSON-LD. Setelah pola disetujui, terapkan dan sesuaikan pada layanan berikutnya.
+Halaman **Konsultan ISO 9001** menjadi halaman percontohan untuk menetapkan standar kualitas konten, sistem visual, komponen halaman, SEO, dan pola JSON-LD. Draft awal telah dibuat pada `src/content/services/konsultan-iso-9001.yml`. Edisi standar pilot menggunakan ISO 9001:2026 (terbit 16 September 2026); catatan riset ada di `docs/riset-konsultan-iso-9001-2026.md`. Draft tetap `draft: true` dan `contentStatus: needs-review` sampai review teknis serta persetujuan internal selesai. Setelah pola disetujui, terapkan dan sesuaikan pada layanan berikutnya.
 
 Sebelum produksi halaman percontohan:
 - Periksa struktur repositori, framework, pola routing, komponen, sistem styling, aset, dan cara metadata/JSON-LD saat ini diimplementasikan.
