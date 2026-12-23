@@ -23,6 +23,9 @@ Pasangan yang saat ini terdaftar di `src/content/block-components.ts`:
 | --- | --- | --- |
 | `hero` | `shared-hero` | Hero bersama seluruh halaman. |
 | `bento` | `bento-grid` | Susunan kartu bento. |
+| `benefits` | `benefit-cards` | Kartu manfaat; varian melalui `variant`. |
+| `scope` | `scope-cards` | Cakupan pendampingan; varian melalui `variant`. |
+| `problems` | `problem-section` | Daftar tantangan; varian split/stacked. |
 | `listing` | `collection-listing` | Daftar entri koleksi terbit. |
 | `content-section` | `editorial-section`, `feature-list` | Bagian konten editorial/daftar fitur. |
 | `howto` | `numbered-steps` | Langkah/tahapan. |
