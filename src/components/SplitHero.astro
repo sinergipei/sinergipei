@@ -9,7 +9,7 @@ const hasSlideshow = descriptions.length > 1;
 const effect = block.descriptionEffect ?? 'fade';
 const interval = block.descriptionInterval ?? 6500;
 ---
-<section id={block.id} class:list={["split-hero", block.visualVariant === "environmental" && "split-hero--environmental", block.visualVariant === "quality" && "split-hero--quality", block.visualVariant === "safety" && "split-hero--safety", block.visualVariant === "security" && "split-hero--security"]} aria-labelledby={headingId}>
+<section id={block.id} class:list={["split-hero", block.visualVariant === "environmental" && "split-hero--environmental", block.visualVariant === "quality" && "split-hero--quality", block.visualVariant === "safety" && "split-hero--safety", block.visualVariant === "security" && "split-hero--security", block.visualVariant === "food-safety" && "split-hero--food-safety"]} aria-labelledby={headingId}>
   <div class="split-hero__inner">
     <div class="split-hero__copy">
       <h1 id={headingId}>{block.title}{block.titleAccent && <> <em>{block.titleAccent}</em></>}</h1>
@@ -87,6 +87,18 @@ const interval = block.descriptionInterval ?? 6500;
 .split-hero--security :global(.hero-media__ring--two){width:42%;right:15%;top:26%;border-radius:1.2rem;transform:rotate(45deg);border-color:#ffb066aa;box-shadow:0 0 0 1rem #ffb06612}
 .split-hero--security :global(.hero-media__orb){width:16%;right:28%;top:38%;border-radius:1.1rem;background:linear-gradient(145deg,#ffb066,#d84c19);box-shadow:0 0 0 1rem #d84c191c,0 20px 44px #071a2b66;transform:rotate(45deg)}
 .split-hero--security :global(.hero-media__caption){color:#eaf6ff}
+.split-hero--food-safety{background:linear-gradient(122deg,#e4efe5 0%,#f1f7ed 55%,#fff7e8 100%);isolation:isolate}
+.split-hero--food-safety::before{position:absolute;right:-8rem;top:-13rem;width:39rem;aspect-ratio:1;border:1px solid #386b432b;border-radius:48% 52% 40% 60%;box-shadow:0 0 0 2rem #386b4309,0 0 0 4rem #d28a2b0a,0 0 0 7rem #386b4307;content:"";pointer-events:none;transform:rotate(-18deg)}
+.split-hero--food-safety h1 em{display:block}
+.split-hero--food-safety .split-hero__media{transform:none;border-radius:1.5rem 3.5rem 1.5rem 3.5rem;box-shadow:0 26px 64px #294b2d2b}
+.split-hero--food-safety .split-hero__media::after{inset:.8rem;border-radius:1rem 3rem 1rem 3rem;border-color:#fff9d766}
+.split-hero--food-safety :global(.hero-media__fallback){background:radial-gradient(ellipse at 72% 25%,#fff2c8 0 9%,transparent 34%),linear-gradient(145deg,#244b35 0%,#47734b 56%,#b7c98c 100%)}
+.split-hero--food-safety :global(.hero-media__grid){background-image:linear-gradient(#eff8df20 1px,transparent 1px),linear-gradient(90deg,#eff8df20 1px,transparent 1px);background-size:32px 32px;mask-image:radial-gradient(ellipse at center,#000 12%,transparent 78%)}
+.split-hero--food-safety :global(.hero-media__ring--one){width:78%;right:-11%;top:1%;border-radius:48% 52% 40% 60%;transform:rotate(-22deg);border-color:#f3e9b477;box-shadow:0 0 0 1.5rem #fff9d711,0 0 0 3rem #fff9d70a}
+.split-hero--food-safety :global(.hero-media__ring--two){width:42%;right:15%;top:27%;border-radius:50%;border-color:#f5c76aaa;box-shadow:0 0 0 1rem #f5c76a15}
+.split-hero--food-safety :global(.hero-media__orb){width:17%;right:27%;top:38%;border-radius:50%;background:linear-gradient(145deg,#f5d77d,#d28a2b);box-shadow:0 0 0 1rem #f5d77d1c,0 20px 44px #142d1e66}
+.split-hero--food-safety :global(.hero-media__caption){color:#fff8e7}
+
 
 .split-hero--quality{background:radial-gradient(circle at 82% 18%,#c3dff055 0 12%,transparent 34%),linear-gradient(118deg,#eaf3fb 0%,#f5f9fd 58%,#fffaf5 100%)}
 .split-hero--quality::before{position:absolute;right:-9rem;bottom:-17rem;width:38rem;aspect-ratio:1;border:1px solid #17659b22;border-radius:50%;box-shadow:0 0 0 2rem #17659b08,0 0 0 4rem #17659b06,0 0 0 7rem #d84c1908;content:"";pointer-events:none}
