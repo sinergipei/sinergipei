@@ -1,0 +1,69 @@
+---
+interface Action {
+  label: string;
+  href: string | null;
+}
+
+interface Props {
+  eyebrow?: string | null;
+  title?: string;
+  description?: string | null;
+  primaryAction?: Action | null;
+  secondaryAction?: Action | null;
+  variant?: 'primary' | 'split' | 'compact';
+  headingId?: string;
+}
+
+const {
+  eyebrow,
+  title,
+  description,
+  primaryAction,
+  secondaryAction,
+  variant = 'primary',
+  headingId,
+} = Astro.props;
+---
+
+<aside class:list={['cta', `cta--${variant}`]} aria-labelledby={headingId}>
+  <div class="cta__copy">
+    {eyebrow && <p class="cta__eyebrow">{eyebrow}</p>}
+    {title && <h2 id={headingId} class="cta__title">{title}</h2>}
+    {description && <p class="cta__description">{description}</p>}
+  </div>
+  <div class="cta__actions">
+    {primaryAction?.href && <a class="cta__button cta__button--primary" href={primaryAction.href}>{primaryAction.label}</a>}
+    {secondaryAction?.href && <a class="cta__button cta__button--secondary" href={secondaryAction.href}>{secondaryAction.label}</a>}
+  </div>
+</aside>
+
+<style>
+  .cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: clamp(1.75rem, 3vw, 2.75rem);
+    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+    border-radius: 1.5rem;
+    background: linear-gradient(135deg, var(--brand-orange-container, #ffedd5), #fff7ed 55%, var(--brand-contrast-container, #e6f0fa));
+    color: var(--brand-contrast-deep, #0b355b);
+  }
+  .cta__copy { min-width: 0; flex: 1 1 22rem; }
+  .cta__eyebrow { margin: 0 0 .5rem; color: var(--brand-orange-deep, #9a3412); font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+  .cta__title { margin: 0; color: var(--brand-contrast-deep, #0b355b); }
+  .cta__description { max-width: 62ch; margin: .75rem 0 0; color: var(--md-sys-color-on-surface-variant, #6b5349); line-height: 1.65; }
+  .cta__actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .cta__button { display: inline-flex; min-height: 2.75rem; align-items: center; justify-content: center; border-radius: 999px; padding: .7rem 1.4rem; font-weight: 700; text-decoration: none; }
+  .cta__button--primary { background: var(--brand-contrast-deep, #0b355b); color: #fff; }
+  .cta__button--primary:hover { background: var(--brand-orange-deep, #9a3412); }
+  .cta__button--secondary { border: 1px solid currentColor; color: var(--brand-contrast-deep, #0b355b); }
+  .cta--compact { padding: 1.5rem; }
+  .cta--compact .cta__actions { flex-basis: 100%; }
+  .cta--split { background: var(--brand-contrast-deep, #0b355b); color: #fff; }
+  .cta--split .cta__title, .cta--split .cta__description, .cta--split .cta__eyebrow { color: #fff; }
+  .cta--split .cta__button--primary { background: var(--brand-orange-container, #ffedd5); color: var(--brand-contrast-deep, #0b355b); }
+  .cta--split .cta__button--secondary { color: #fff; }
+  @media (prefers-reduced-motion: no-preference) { .cta__button { transition: background-color .18s ease, color .18s ease; } }
+</style>
