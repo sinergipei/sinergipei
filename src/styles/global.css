@@ -4,6 +4,15 @@
 @import "./layout.css";
 @import "./navigation.css";
 
+/* Map shared breadcrumb/UI tokens to this design system's semantic colors. */
+@theme inline {
+  --color-ink: var(--md-sys-color-on-surface);
+  --color-ink-muted: var(--md-sys-color-on-surface-variant);
+  --color-ink-subtle: var(--md-sys-color-outline);
+  --color-brand-blue: var(--brand-orange);
+  --color-brand-deepblue: var(--brand-orange-deep);
+}
+
 :root {
   color-scheme: light;
 

@@ -5,10 +5,12 @@ import PageShell from '../../components/PageShell.astro';
 import SharedHero from '../../components/SharedHero.astro';
 import BlockRenderer from '../../components/BlockRenderer.astro';
 import LayoutContainer from '../../components/LayoutContainer.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { siteIdentity } from '../../site.mjs';
 import { prepareNavigationData } from '../../lib/navigation-data.mjs';
 import { prepareFooterData } from '../../lib/footer-data.mjs';
 import { createPageGraph } from '../../lib/structured-data.mjs';
+import { prepareBreadcrumbs } from '../../lib/breadcrumbs.mjs';
 import { toListingCards } from '../../lib/listing-cards.mjs';
 
 const pages = await getCollection('pages');
@@ -21,16 +23,14 @@ const published = page?.data.draft === false;
 const title = published ? page.data.title : siteIdentity.brandName;
 const description = published ? page.data.metaDescription : (siteIdentity.brandDescription || siteIdentity.brandName);
 const hero = published ? page.data.blocks.find((block) => block.type === 'hero') : undefined;
+const crumbs = published && page ? prepareBreadcrumbs({ pageEntries: pages.map((e) => ({ data: e.data })), trailPaths: ['/'], current: page.data }) : null;
 const graph = published ? createPageGraph({
   siteUrl: Astro.site!.toString(),
   siteName: siteIdentity.brandName,
   siteLanguage: siteIdentity.language,
   organization: siteIdentity.organization,
   page: { ...page.data, type: 'page' },
-  breadcrumbs: [
-    { name: 'Beranda', path: '/' },
-    { name: page.data.title, path: page.data.path },
-  ],
+  breadcrumbs: crumbs.jsonLd,
   listedEntries: entries.map((e) => ({ ...e.data })),
 }) : null;
 ---
@@ -38,6 +38,11 @@ const graph = published ? createPageGraph({
   <PageShell entryId={page?.data.id ?? 0} kind="listing">
     {published && page ? (
       <>
+        {crumbs && (
+          <LayoutContainer size="wide" class="breadcrumb-bar">
+            <Breadcrumbs items={crumbs.items} ariaLabel={siteIdentity.navigation.breadcrumbAriaLabel} />
+          </LayoutContainer>
+        )}
         {hero && <SharedHero block={hero} />}
         <BlockRenderer blocks={page.data.blocks} detailActionLabel={siteIdentity.cards.detailActionLabel} collections={{ articles: toListingCards(entries, 'article') }} />
       </>

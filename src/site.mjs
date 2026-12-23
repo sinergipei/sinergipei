@@ -31,7 +31,7 @@ if (!/^\+[1-9]\d{7,14}$/.test(data?.contact?.phoneE164)) throw new Error('site.y
 if (data.contact.phoneHref !== `tel:${data.contact.phoneE164}`) throw new Error('site.yml: phoneHref tidak cocok dengan phoneE164.');
 if (data.contact.whatsappHref !== `https://wa.me/${data.contact.phoneE164.slice(1)}`) throw new Error('site.yml: whatsappHref tidak cocok dengan phoneE164.');
 for (const [group, keys] of Object.entries({
-  navigation: ['ariaLabel', 'skipToContentLabel'],
+  navigation: ['ariaLabel', 'skipToContentLabel', 'breadcrumbAriaLabel'],
   footer: ['serviceClaimVerb', 'pagesAriaLabel', 'pagesHeading', 'servicesAriaLabel', 'servicesHeading', 'allServicesLabel', 'allServicesHref', 'contactHeading', 'phoneLabel', 'whatsappLabel', 'copyrightSymbol', 'backToTopLabel', 'backToTopHref'],
   cards: ['detailActionLabel'],
 })) {

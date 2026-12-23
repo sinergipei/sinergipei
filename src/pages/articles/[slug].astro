@@ -4,10 +4,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageShell from '../../components/PageShell.astro';
 import SharedHero from '../../components/SharedHero.astro';
 import BlockRenderer from '../../components/BlockRenderer.astro';
+import LayoutContainer from '../../components/LayoutContainer.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { siteIdentity } from '../../site.mjs';
 import { prepareNavigationData } from '../../lib/navigation-data.mjs';
 import { prepareFooterData } from '../../lib/footer-data.mjs';
 import { createPageGraph } from '../../lib/structured-data.mjs';
+import { prepareBreadcrumbs } from '../../lib/breadcrumbs.mjs';
 import { toListingCards } from '../../lib/listing-cards.mjs';
 
 export async function getStaticPaths() {
@@ -27,15 +30,14 @@ const graph = createPageGraph({
   siteLanguage: siteIdentity.language,
   organization: siteIdentity.organization,
   page: { ...entry.data },
-  breadcrumbs: [
-    { name: 'Beranda', path: '/' },
-    { name: 'Artikel', path: '/articles/' },
-    { name: entry.data.title, path: entry.data.path },
-  ],
+  breadcrumbs: crumbs.jsonLd,
 });
 ---
 <BaseLayout title={entry.data.title} description={entry.data.metaDescription} canonicalPath={entry.data.path} lang={entry.data.lang} navigationItems={nav.items} navigationLabel={nav.ariaLabel} skipToContentLabel={siteIdentity.navigation.skipToContentLabel} footer={footer} graph={graph}>
   <PageShell entryId={entry.data.id} kind="article">
+    <LayoutContainer size="wide" class="breadcrumb-bar">
+      <Breadcrumbs items={crumbs.items} ariaLabel={siteIdentity.navigation.breadcrumbAriaLabel} />
+    </LayoutContainer>
     {hero && <SharedHero block={hero} />}
     <BlockRenderer
       blocks={entry.data.blocks}

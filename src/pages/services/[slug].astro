@@ -8,12 +8,14 @@ import EditorialHero from '../../components/EditorialHero.astro';
 import VisualHero from '../../components/VisualHero.astro';
 import BlockRenderer from '../../components/BlockRenderer.astro';
 import LayoutContainer from '../../components/LayoutContainer.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionShell from '../../components/SectionShell.astro';
 import CTA from '../../components/CTA.astro';
 import { siteIdentity } from '../../site.mjs';
 import { prepareNavigationData } from '../../lib/navigation-data.mjs';
 import { prepareFooterData } from '../../lib/footer-data.mjs';
 import { createPageGraph } from '../../lib/structured-data.mjs';
+import { prepareBreadcrumbs } from '../../lib/breadcrumbs.mjs';
 import { toListingCards } from '../../lib/listing-cards.mjs';
 import '../../styles/service-detail.css';
 
@@ -32,21 +34,21 @@ const hero = entry.data.blocks.find((block) => block.type === 'hero');
 const heroWithFeaturedImage = hero && !hero.image?.src && entry.data.featuredImage?.src
   ? { ...hero, image: entry.data.featuredImage }
   : hero;
+const crumbs = prepareBreadcrumbs({ pageEntries: pages.map((e) => ({ data: e.data })), trailPaths: ['/', '/services/'], current: entry.data });
 const graph = entry.data.draft ? null : createPageGraph({
   siteUrl: Astro.site!.toString(),
   siteName: siteIdentity.brandName,
   siteLanguage: siteIdentity.language,
   organization: siteIdentity.organization,
   page: { ...entry.data },
-  breadcrumbs: [
-    { name: 'Beranda', path: '/' },
-    { name: 'Layanan', path: '/services/' },
-    { name: entry.data.title, path: entry.data.path },
-  ],
+  breadcrumbs: crumbs.jsonLd,
 });
 ---
 <BaseLayout title={entry.data.title} siteName={siteIdentity.siteName} description={entry.data.metaDescription} canonicalPath={entry.data.path} lang={entry.data.lang} navigationItems={nav.items} navigationLabel={nav.ariaLabel} skipToContentLabel={siteIdentity.navigation.skipToContentLabel} footer={footer} graph={graph} noindex={entry.data.draft} visualTheme={entry.data.id === 9001 ? 'service-blue' : undefined}>
   <PageShell entryId={entry.data.id} kind="service">
+    <LayoutContainer size="wide" class="breadcrumb-bar">
+      <Breadcrumbs items={crumbs.items} ariaLabel={siteIdentity.navigation.breadcrumbAriaLabel} />
+    </LayoutContainer>
     {heroWithFeaturedImage && (heroWithFeaturedImage.component === 'split-hero' ? <SplitHero block={heroWithFeaturedImage} /> : heroWithFeaturedImage.component === 'editorial-hero' ? <EditorialHero block={heroWithFeaturedImage} /> : heroWithFeaturedImage.component === 'visual-hero' ? <VisualHero block={heroWithFeaturedImage} /> : <SharedHero block={heroWithFeaturedImage} />)}
     <BlockRenderer
       blocks={entry.data.blocks}

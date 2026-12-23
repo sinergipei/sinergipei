@@ -14,3 +14,5 @@
 @media (min-width: 1024px) {
   :root { --layout-gutter: 2rem; }
 }
+
+.breadcrumb-bar { padding-block-start: 1.5rem; }

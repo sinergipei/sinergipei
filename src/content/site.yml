@@ -18,6 +18,7 @@ address:
 navigation:
   ariaLabel: Navigasi utama
   skipToContentLabel: Lewati ke konten utama
+  breadcrumbAriaLabel: Navigasi lokasi
 footer:
   serviceClaimVerb: melayani jasa
   pagesAriaLabel: Jelajahi situs
