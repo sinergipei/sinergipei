@@ -86,15 +86,7 @@ Token telah tersedia di `src/styles/global.css` untuk:
 - Durasi serta easing motion.
 - Fokus keyboard dan reduced motion.
 
-Token yang belum terdefinisi sebagai skala bersama dan perlu dievaluasi pada tahap design tokens:
-- Radius permukaan/kartu/kontrol.
-- Elevation/shadow.
-- Border width dan style.
-- Breakpoint serta grid standar (sebagian ukuran sudah ada di layout CSS).
-- Skala ikon dan rasio media.
-- Token khusus state interaktif bila memang diperlukan.
-
-Jangan menambahkan token duplikat bila nilai yang setara sudah tersedia pada Material 3 atau CSS proyek.
+Token bersama tambahan untuk radius, border, elevation, grid gap, emphasis motion, ukuran kontrol, dan ikon telah ditambahkan pada tahap 3. Rincian lengkap ada di `docs/design-tokens.md`.
 
 ## 4. Temuan dan gap
 
@@ -105,7 +97,7 @@ Jangan menambahkan token duplikat bila nilai yang setara sudah tersedia pada Mat
 5. Konten `src/content/services/` saat ini hanya berisi `_template.yml`; halaman layanan nyata belum tersedia untuk menguji komponen secara menyeluruh.
 6. `src/content/pages/home.yml` masih draft dengan placeholder, sehingga bukan sumber konten final untuk penilaian visual.
 7. Repository memiliki route indeks dan detail layanan, tetapi status build/test belum diverifikasi dalam audit ini. Pemeriksaan GitHub file saja tidak menjalankan perintah npm.
-8. Ada ketidaksinkronan arahan warna: `docs/urutan-membangun-tampilan.md` menyebut palet biru, sedangkan `docs/palet-warna.md` dan token CSS aktif menggunakan oranye tua sebagai warna utama dengan biru sebagai warna kontras. Untuk tahap berikutnya, gunakan `docs/palet-warna.md` dan token CSS aktif sebagai acuan sementara; dokumentasi lama perlu diselaraskan agar tidak membingungkan.
+8. Acuan warna kini diselaraskan: oranye tua adalah primary, oranye cerah sebagai aksen, krem sebagai surface, dan biru sebagai warna kontras/fokus. `docs/urutan-membangun-tampilan.md` telah diperbaiki agar sesuai dengan `docs/palet-warna.md` dan token CSS aktif.
 
 ## 5. Keputusan kerja setelah audit
 
@@ -120,14 +112,14 @@ Jangan menambahkan token duplikat bila nilai yang setara sudah tersedia pada Mat
 
 ## 6. Status tahapan
 
-Counter proyek: **2/7**
+Counter proyek: **3/7**
 
 | Tahap | Status |
 |---|---|
 | 1/7 Audit repository dan teknologi | Selesai |
 | 2/7 Pemetaan komponen existing dan kebutuhan | Selesai |
-| 3/7 Penetapan design tokens dan identitas visual | Berikutnya |
-| 4/7 Pembuatan base components | Menunggu tahap 3 |
+| 3/7 Penetapan design tokens dan identitas visual | Selesai |
+| 4/7 Pembuatan base components | Berikutnya |
 | 5/7 Pembuatan component variants | Menunggu tahap 4 |
 | 6/7 Implementasi halaman Konsultan ISO 9001 | Menunggu komponen siap |
 | 7/7 Pengujian, penyempurnaan, dokumentasi | Menunggu implementasi |
