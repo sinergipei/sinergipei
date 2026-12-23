@@ -265,6 +265,7 @@ const faqBlock = z.strictObject({
   component: z.literal('faq-accordion'),
   ...blockBase,
   title: z.string().min(1).optional(),
+  variant: z.enum(['default', 'numbered', 'split', 'cards', 'featured', 'minimal']).default('default'),
   items: z.array(faqItem).default([]),
 });
 
