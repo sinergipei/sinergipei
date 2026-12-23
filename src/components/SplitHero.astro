@@ -9,7 +9,7 @@ const hasSlideshow = descriptions.length > 1;
 const effect = block.descriptionEffect ?? 'fade';
 const interval = block.descriptionInterval ?? 6500;
 ---
-<section id={block.id} class:list={["split-hero", block.visualVariant === "environmental" && "split-hero--environmental", block.visualVariant === "quality" && "split-hero--quality"]} aria-labelledby={headingId}>
+<section id={block.id} class:list={["split-hero", block.visualVariant === "environmental" && "split-hero--environmental", block.visualVariant === "quality" && "split-hero--quality", block.visualVariant === "safety" && "split-hero--safety"]} aria-labelledby={headingId}>
   <div class="split-hero__inner">
     <div class="split-hero__copy">
       <h1 id={headingId}>{block.title}{block.titleAccent && <> <em>{block.titleAccent}</em></>}</h1>
@@ -64,6 +64,18 @@ const interval = block.descriptionInterval ?? 6500;
 <style>
 .split-hero{position:relative;overflow:hidden;background:var(--md-sys-color-surface-container,#fff3e6);color:var(--md-sys-color-on-surface,#291d18)}
 .split-hero--environmental{background:linear-gradient(118deg,#cfe3f2 0%,#eaf3fb 58%,#f6faff 100%)}
+.split-hero--safety{background:linear-gradient(122deg,#d9e8f4 0%,#edf4fa 55%,#fff4e9 100%)}
+.split-hero--safety{isolation:isolate}
+.split-hero--safety::before{position:absolute;right:-5rem;top:-11rem;width:35rem;aspect-ratio:1;border:1px solid #17659b26;border-radius:38% 62% 50% 50%;box-shadow:0 0 0 1.5rem #17659b08,0 0 0 3.5rem #17659b06,0 0 0 6rem #d84c1908;content:"";pointer-events:none;transform:rotate(22deg)}
+.split-hero--safety h1 em{display:block}
+.split-hero--safety .split-hero__media{transform:none;border-radius:1.5rem 4rem 1.5rem 4rem;box-shadow:0 24px 60px #102c4726}
+.split-hero--safety .split-hero__media::after{inset:.75rem;border-radius:1rem 3.5rem 1rem 3.5rem;border-color:#17659b40}
+.split-hero--safety :global(.hero-media__fallback){background:radial-gradient(ellipse at 72% 26%,#fff0dc 0 8%,transparent 34%),linear-gradient(145deg,#b5d5e9,#eaf3fb 58%,#fff0dc)}
+.split-hero--safety :global(.hero-media__fallback::before){position:absolute;inset:8%;content:"";background:linear-gradient(135deg,transparent 48%,#17659b20 49%,#17659b20 50%,transparent 51%),linear-gradient(45deg,transparent 48%,#d84c1920 49%,#d84c1920 50%,transparent 51%);background-size:3rem 3rem;mask-image:radial-gradient(ellipse at center,#000 12%,transparent 72%)}
+.split-hero--safety :global(.hero-media__ring--one){width:76%;right:-10%;top:2%;border-radius:38% 62% 50% 50%;transform:rotate(18deg);border-color:#17659b55}
+.split-hero--safety :global(.hero-media__ring--two){width:42%;right:15%;top:27%;border-radius:50%;border-color:#d84c1980}
+.split-hero--safety :global(.hero-media__orb){width:15%;right:29%;top:39%;background:linear-gradient(135deg,#d84c19,#ffb066);box-shadow:0 0 0 1rem #d84c1918,0 18px 36px #102c4730}
+.split-hero--safety :global(.hero-media__caption){color:#102c47}
 .split-hero--quality{background:radial-gradient(circle at 82% 18%,#c3dff055 0 12%,transparent 34%),linear-gradient(118deg,#eaf3fb 0%,#f5f9fd 58%,#fffaf5 100%)}
 .split-hero--quality::before{position:absolute;right:-9rem;bottom:-17rem;width:38rem;aspect-ratio:1;border:1px solid #17659b22;border-radius:50%;box-shadow:0 0 0 2rem #17659b08,0 0 0 4rem #17659b06,0 0 0 7rem #d84c1908;content:"";pointer-events:none}
 .split-hero--quality h1 em{display:block}
