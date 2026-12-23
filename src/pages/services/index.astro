@@ -13,13 +13,14 @@ import { toListingCards } from '../../lib/listing-cards.mjs';
 
 const pages = await getCollection('pages');
 const services = await getCollection('services');
-const entries = services.filter((e) => e.data.draft === false);
+const entries = services.filter((e) => e.data.draft === false || import.meta.env.DEV);
 const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })), includeDraftServices: import.meta.env.DEV });
 const footer = prepareFooterData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })) });
 const page = pages.find((e) => e.data.path === '/services/');
 const published = page?.data.draft === false;
-const title = published ? page.data.title : siteIdentity.brandName;
-const description = published ? page.data.metaDescription : (siteIdentity.brandDescription || siteIdentity.brandName);
+const preview = published || import.meta.env.DEV;
+const title = published ? page.data.title : 'Layanan Konsultansi';
+const description = published ? page.data.metaDescription : 'Jelajahi layanan konsultansi dan pendampingan sistem manajemen PEI Sinergi.';
 const hero = published ? page.data.blocks.find((block) => block.type === 'hero') : undefined;
 const graph = published ? createPageGraph({
   siteUrl: Astro.site!.toString(),
@@ -36,6 +37,20 @@ const graph = published ? createPageGraph({
       <>
         {hero && <SharedHero block={hero} />}
         <BlockRenderer blocks={page.data.blocks} detailActionLabel={siteIdentity.cards.detailActionLabel} collections={{ services: toListingCards(entries, 'service') }} />
+      </>
+    ) : import.meta.env.DEV ? (
+      <>
+        <LayoutContainer size="wide">
+          <section class="page-section page-section--content-section" aria-label={title}>
+            <h1>{title}</h1>
+            <p>Pilih layanan untuk melihat ruang lingkup konsultasi dan pendampingannya.</p>
+          </section>
+        </LayoutContainer>
+        <BlockRenderer
+          blocks={[{ type: 'listing', component: 'collection-listing', id: 'daftar-layanan-preview', title: 'Layanan yang tersedia', source: 'services' }]}
+          detailActionLabel={siteIdentity.cards.detailActionLabel}
+          collections={{ services: toListingCards(entries, 'service', { includeDraft: true }) }}
+        />
       </>
     ) : (
       <LayoutContainer size="wide">
