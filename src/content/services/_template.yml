@@ -37,7 +37,7 @@ pubDate: "2026-12-22T00:00:00Z"
 updatedDate: "2026-12-22T00:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
-draft: true
+draft: false
 blocks:
   - type: hero
     component: shared-hero
