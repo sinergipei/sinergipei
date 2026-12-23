@@ -99,7 +99,7 @@ faq:
   - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat IATF 16949?"
     answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan oleh lembaga sertifikasi yang diakui IATF berdasarkan hasil audit."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T06:35:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -228,6 +228,11 @@ blocks:
     layout: wide
     title: "Untuk organisasi dalam rantai pasok otomotif"
     intro: "Pendampingan ditujukan bagi organisasi manufaktur dan pemasok yang aktivitas serta ruang lingkupnya relevan dengan ketentuan skema IATF. Kelayakan sertifikasi tidak otomatis berlaku bagi setiap perusahaan yang berhubungan dengan industri otomotif."
+    lead:
+      - >-
+        Penentuan ruang lingkup QMS otomotif perlu memperhatikan jenis produk, proses manufaktur, lokasi produksi, fungsi pendukung, serta posisi organisasi dalam rantai pasok. Persyaratan IATF tidak otomatis berlaku untuk semua penyedia barang atau jasa di sektor otomotif; kelayakan dan batas ruang lingkup perlu diperiksa terhadap ketentuan skema yang berlaku sebelum organisasi menetapkan target sertifikasi.
+      - >-
+        Dalam penerapannya, persyaratan khusus pelanggan (CSR) perlu diidentifikasi menurut pelanggan, produk, dan lokasi, lalu diterjemahkan ke pengendalian proses yang relevan. Analisis risiko, karakteristik khusus, product safety, FMEA, Control Plan, serta perangkat perencanaan mutu seperti APQP atau PPAP digunakan sesuai kebutuhan dan ruang lingkup; PEI Sinergi mendampingi kesiapan sistem, bukan melaksanakan audit atau menetapkan keputusan sertifikasi IATF.
     source: audience
   - type: content-section
     component: deliverables-panel

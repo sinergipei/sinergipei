@@ -96,7 +96,7 @@ faq:
   - question: "Apakah pendampingan menjamin laboratorium memperoleh akreditasi?"
     answer: "Tidak. PEI Sinergi membantu laboratorium memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan akreditasi sepenuhnya berada pada badan akreditasi berdasarkan hasil asesmen dan ruang lingkup yang dinilai."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T06:35:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -225,6 +225,11 @@ blocks:
     layout: wide
     title: "Untuk laboratorium pengujian dan kalibrasi"
     intro: "ISO/IEC 17025 relevan bagi laboratorium pemerintah, industri, perguruan tinggi, lembaga riset, maupun organisasi lain. Ruang lingkup dan penerapan persyaratan teknis ditentukan berdasarkan kegiatan laboratorium."
+    lead:
+      - >-
+        Kebutuhan setiap laboratorium perlu diterjemahkan ke dalam ruang lingkup yang jelas, mulai dari jenis pengujian atau kalibrasi, metode dan parameter, rentang ukur, matriks atau objek yang ditangani, hingga lokasi kegiatan. Pemetaan ini membantu organisasi memastikan bahwa personel, fasilitas, peralatan, dan metode yang disiapkan benar-benar sesuai dengan layanan laboratorium yang akan dijalankan atau diajukan untuk akreditasi.
+      - >-
+        Keandalan hasil juga perlu didukung bukti teknis yang konsisten, seperti verifikasi atau validasi metode, ketertelusuran metrologi, evaluasi ketidakpastian pengukuran bila relevan, serta pemantauan keabsahan hasil melalui pengendalian mutu atau uji profisiensi sesuai kebutuhan. PEI Sinergi mendampingi penataan sistem dan dokumentasinya; pelaksanaan pengujian atau kalibrasi tetap menjadi tanggung jawab laboratorium, sedangkan asesmen dan keputusan akreditasi dilakukan oleh badan akreditasi.
     source: audience
   - type: content-section
     component: deliverables-panel
