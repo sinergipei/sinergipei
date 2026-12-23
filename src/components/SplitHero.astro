@@ -4,13 +4,21 @@ import type { HeroBlock } from './SharedHero.astro';
 interface Props { block: HeroBlock }
 const { block } = Astro.props;
 const headingId = `${block.id}-heading`;
+const descriptions = [block.description, ...(block.descriptionSlides ?? [])];
+const hasSlideshow = descriptions.length > 1;
+const effect = block.descriptionEffect ?? 'fade';
+const interval = block.descriptionInterval ?? 6500;
 ---
 <section id={block.id} class:list={["split-hero", block.visualVariant === "environmental" && "split-hero--environmental"]} aria-labelledby={headingId}>
   <div class="split-hero__inner">
     <div class="split-hero__copy">
       <h1 id={headingId}>{block.title}{block.titleAccent && <> <em>{block.titleAccent}</em></>}</h1>
       {block.eyebrow && <p class="split-hero__eyebrow">{block.eyebrow}</p>}
-      <p class="split-hero__description">{block.description}</p>
+      <div class:list={["split-hero__description-stack", hasSlideshow && "split-hero__description-stack--slideshow"]} data-description-slideshow={hasSlideshow ? "true" : undefined} data-effect={effect} data-interval={interval}>
+        {descriptions.map((description, index) => (
+          <p class:list={["split-hero__description", index === 0 && "is-active"]} aria-hidden={index === 0 ? "false" : "true"}>{description}</p>
+        ))}
+      </div>
       {(block.primaryAction?.href || block.secondaryAction?.href) && <div class="split-hero__actions">
         {block.primaryAction?.href && <a class="split-hero__primary" href={block.primaryAction.href}>{block.primaryAction.label}</a>}
         {block.secondaryAction?.href && <a class="split-hero__secondary" href={block.secondaryAction.href}>{block.secondaryAction.label} →</a>}
@@ -19,6 +27,35 @@ const headingId = `${block.id}-heading`;
     <HeroMedia image={block.image} label={block.mediaLabel ?? 'Sistem manajemen terintegrasi'} class="split-hero__media" />
   </div>
 </section>
+<script>
+  const initializeDescriptionSlideshows = () => {
+    document.querySelectorAll<HTMLElement>('[data-description-slideshow="true"]:not([data-initialized])').forEach((stack) => {
+      stack.dataset.initialized = 'true';
+      const slides = Array.from(stack.querySelectorAll<HTMLElement>('.split-hero__description'));
+      if (slides.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const interval = Number(stack.dataset.interval) || 6500;
+      const effect = stack.dataset.effect || 'fade';
+      let activeIndex = 0;
+      window.setInterval(() => {
+        const current = slides[activeIndex];
+        const nextIndex = (activeIndex + 1) % slides.length;
+        const next = slides[nextIndex];
+        current.classList.remove('is-active');
+        current.classList.add('is-leaving');
+        current.setAttribute('aria-hidden', 'true');
+        next.classList.add('is-active', 'is-entering');
+        next.setAttribute('aria-hidden', 'false');
+        stack.dataset.transition = effect;
+        window.setTimeout(() => {
+          current.classList.remove('is-leaving');
+          next.classList.remove('is-entering');
+        }, 720);
+        activeIndex = nextIndex;
+      }, interval);
+    });
+  };
+  initializeDescriptionSlideshows();
+</script>
 <style>
 .split-hero{position:relative;overflow:hidden;background:var(--md-sys-color-surface-container,#fff3e6);color:var(--md-sys-color-on-surface,#291d18)}
 .split-hero--environmental{background:linear-gradient(118deg,#cfe3f2 0%,#eaf3fb 58%,#f6faff 100%)}
@@ -34,8 +71,22 @@ const headingId = `${block.id}-heading`;
 .split-hero__inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(2rem,5vw,5.5rem);width:min(100%,var(--layout-wide));margin:auto;padding:clamp(4rem,8vw,7rem) var(--layout-gutter)}
 .split-hero__copy{display:flex;flex-direction:column;max-width:43rem}.split-hero__eyebrow{align-self:flex-start;order:-1;display:inline-flex;margin:0 0 1.2rem;padding:.4rem .85rem;border-radius:999px;background:var(--brand-contrast-container);color:var(--brand-contrast);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .split-hero h1{max-width:16ch;margin:0;color:var(--brand-contrast-deep);font-size:clamp(3rem,5.5vw,5.5rem);font-weight:820;line-height:.98;letter-spacing:-.065em;text-wrap:balance}
-.split-hero h1 em{color:var(--brand-orange);font-style:normal}.split-hero--environmental h1 em{display:block}.split-hero__description{max-width:62ch;margin:1.5rem 0 0;font-size:clamp(1rem,1.3vw,1.18rem);line-height:1.7}
+.split-hero h1 em{color:var(--brand-orange);font-style:normal}.split-hero--environmental h1 em{display:block}
+.split-hero__description-stack{display:grid;max-width:62ch;margin:1.5rem 0 0}
+.split-hero__description{grid-area:1/1;margin:0;font-size:clamp(1rem,1.3vw,1.18rem);line-height:1.7;opacity:0;visibility:hidden;pointer-events:none}
+.split-hero__description.is-active{opacity:1;visibility:visible;pointer-events:auto}
+.split-hero__description-stack--slideshow .split-hero__description{transition:opacity .65s ease,transform .65s ease,filter .65s ease}
+.split-hero__description-stack--slideshow[data-effect="fade"] .split-hero__description.is-entering{opacity:0}
+.split-hero__description-stack--slideshow[data-effect="slide-left"] .split-hero__description.is-entering{opacity:0;transform:translateX(1.25rem)}
+.split-hero__description-stack--slideshow[data-effect="slide-left"] .split-hero__description.is-leaving{opacity:0;transform:translateX(-1.25rem)}
+.split-hero__description-stack--slideshow[data-effect="slide-up"] .split-hero__description.is-entering{opacity:0;transform:translateY(1rem)}
+.split-hero__description-stack--slideshow[data-effect="slide-up"] .split-hero__description.is-leaving{opacity:0;transform:translateY(-1rem)}
+.split-hero__description-stack--slideshow[data-effect="blur-in"] .split-hero__description.is-entering{opacity:0;filter:blur(8px)}
+.split-hero__description-stack--slideshow[data-effect="blur-in"] .split-hero__description.is-leaving{opacity:0;filter:blur(8px)}
+.split-hero__description-stack--slideshow[data-effect="fade-up"] .split-hero__description.is-entering{opacity:0;transform:translateY(.8rem)}
+.split-hero__description-stack--slideshow[data-effect="fade-up"] .split-hero__description.is-leaving{opacity:0;transform:translateY(-.4rem)}
 .split-hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:2rem}.split-hero__primary,.split-hero__secondary{display:inline-flex;align-items:center;justify-content:center;min-height:2.9rem;text-decoration:none;font-weight:750}.split-hero__primary{padding:.7rem 1.25rem;border-radius:999px;background:var(--md-sys-color-primary);color:white}.split-hero__secondary{color:var(--brand-contrast-deep)}
 .split-hero__media{transform:rotate(1.5deg);}.split-hero__media::after{content:"";position:absolute;inset:1rem;border:1px solid #fff9;border-radius:calc(var(--radius-2xl,2rem) - .5rem);pointer-events:none}
 @media(max-width:800px){.split-hero__inner{grid-template-columns:minmax(0,1fr);gap:2.5rem}.split-hero h1{font-size:clamp(2.8rem,11vw,4.5rem)}.split-hero__media{width:min(100%,42rem);margin-inline:auto;transform:none}}
+@media(prefers-reduced-motion:reduce){.split-hero__description-stack--slideshow .split-hero__description{transition:none}}
 </style>
