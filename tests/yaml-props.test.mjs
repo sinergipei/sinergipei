@@ -23,6 +23,36 @@ test('footer props come from site.yml and published collection entries', () => {
   assert.equal(props.services[0].title, 'Konsultan ISO');
 });
 
+test('footer combines hero title and titleAccent into one complete service name', () => {
+  const entries = [{
+    data: {
+      id: 9001,
+      draft: false,
+      title: 'Konsultan ISO 9001',
+      path: '/services/konsultan-iso-9001/',
+      footerFeatured: true,
+      blocks: [{ type: 'hero', title: 'Konsultan', titleAccent: 'ISO 9001' }],
+    },
+  }];
+  const props = prepareFooterData({ site: siteIdentity, pageEntries, serviceEntries: entries, currentServiceId: 9001 });
+  assert.equal(props.services[0].title, 'Konsultan ISO 9001');
+});
+
+test('footer title remains valid when hero has no titleAccent', () => {
+  const entries = [{
+    data: {
+      id: 5,
+      draft: false,
+      title: 'Konsultan ISO',
+      path: '/services/konsultan-iso/',
+      footerFeatured: true,
+      blocks: [{ type: 'hero', title: 'Konsultan ISO', titleAccent: null }],
+    },
+  }];
+  const props = prepareFooterData({ site: siteIdentity, pageEntries, serviceEntries: entries, currentServiceId: 5 });
+  assert.equal(props.services[0].title, 'Konsultan ISO');
+});
+
 test('navigation includes the services entry and only published service links by default', () => {
   const props = prepareNavigationData({ site: siteIdentity, pageEntries, serviceEntries });
   assert.equal(props.ariaLabel, siteIdentity.navigation.ariaLabel);
