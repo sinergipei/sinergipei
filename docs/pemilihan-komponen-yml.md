@@ -22,7 +22,7 @@ Pasangan yang saat ini terdaftar di `src/content/block-components.ts`:
 
 | `type` | `component` yang diizinkan | Catatan |
 | --- | --- | --- |
-| `hero` | `shared-hero`, `split-hero`, `editorial-hero`, `visual-hero` | Pilih komposisi hero; seluruh variant mendukung image opsional dan fallback visual. |
+| `hero` | `shared-hero`, `split-hero`, `editorial-hero`, `visual-hero` | Pilih komposisi hero; seluruh variant mendukung image opsional dan fallback visual. `visualVariant: environmental` hanya untuk `split-hero`. |
 | `bento` | `bento-grid`, `bento-2x2-featured`, `bento-2x2-editorial`, `bento-2x2-alternating` | Grid umum tetap untuk konten lama. Komponen 2×2 wajib menerima empat item; pilih varian sesuai komposisi visual. |
 | `benefits` | `benefit-cards` | Kartu manfaat; varian melalui `variant`. |
 | `scope` | `scope-cards` | Cakupan pendampingan; varian melalui `variant`. |
