@@ -1,0 +1,331 @@
+schemaVersion: 1
+type: service
+id: 502012
+slug: konsultan-smk3-pp-50-2012
+path: /services/konsultan-smk3-pp-50-2012/
+lang: id
+translationKey: service-konsultan-smk3-pp-50-2012
+title: "Konsultan SMK3 PP 50 Tahun 2012"
+intro: "PEI Sinergi mendampingi perusahaan membangun, menerapkan, dan mengevaluasi Sistem Manajemen Keselamatan dan Kesehatan Kerja sesuai kerangka PP Nomor 50 Tahun 2012 serta ketentuan K3 yang relevan."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3) berdasarkan PP Nomor 50 Tahun 2012."
+metaDescription: "Konsultan SMK3 PP 50/2012 untuk pendampingan kebijakan K3, perencanaan, identifikasi bahaya dan penilaian risiko, pelaksanaan program, evaluasi, serta persiapan audit eksternal SMK3."
+excerpt: "Pendampingan penerapan SMK3 untuk mengintegrasikan kebijakan, perencanaan, pengendalian risiko, pelaksanaan program K3, evaluasi, dan peningkatan kinerja keselamatan serta kesehatan kerja."
+serviceType: konsultansi sistem manajemen keselamatan dan kesehatan kerja
+standard:
+  code: "PP 50/2012"
+  edition: "PP 50 Tahun 2012; ditinjau bersama UU 27 Tahun 2026 dan Permenaker 26 Tahun 2014"
+  title: "Penerapan Sistem Manajemen Keselamatan dan Kesehatan Kerja"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Perusahaan konstruksi, infrastruktur, dan pekerjaan proyek"
+  - "Perusahaan manufaktur, pengolahan, dan industri"
+  - "Perusahaan pertambangan, energi, dan utilitas"
+  - "Perusahaan transportasi, logistik, dan pergudangan"
+  - "Pengelola gedung, fasilitas, dan kawasan industri"
+  - "Perusahaan dengan 100 pekerja atau lebih maupun aktivitas dengan tingkat potensi bahaya/risiko tinggi"
+  - "Organisasi yang perlu meninjau kesesuaian penerapan SMK3 dan kesiapan penilaian"
+scope:
+  included:
+    - "Diskusi konteks perusahaan, aktivitas, lokasi kerja, karakteristik tenaga kerja, dan ruang lingkup penerapan SMK3."
+    - "Analisis kesenjangan awal terhadap unsur penerapan SMK3 dalam PP 50 Tahun 2012 serta ketentuan K3 relevan."
+    - "Peninjauan kebijakan K3, komitmen pimpinan, organisasi, tanggung jawab, dan partisipasi pekerja."
+    - "Pendampingan identifikasi bahaya, penilaian dan pengendalian risiko, serta pemetaan kewajiban K3 sesuai ruang lingkup."
+    - "Penyusunan rencana K3, sasaran, program, indikator, sumber daya, dan penanggung jawab."
+    - "Peninjauan prosedur pengendalian operasional, kompetensi, komunikasi, konsultasi, pengadaan, kontraktor, dan kesiapsiagaan darurat sesuai kebutuhan."
+    - "Penataan informasi terdokumentasi, prosedur, instruksi kerja, formulir, dan rekaman penerapan."
+    - "Pendampingan pemantauan, evaluasi kepatuhan, pelaporan, investigasi insiden, audit internal, tinjauan manajemen, dan tindakan perbaikan."
+    - "Simulasi peninjauan kesiapan berdasarkan kriteria tingkat awal, transisi, atau lanjutan sesuai kebutuhan perusahaan."
+    - "Persiapan administratif dan teknis perusahaan sebelum mengajukan audit eksternal kepada lembaga audit SMK3 yang berwenang."
+  excluded:
+    - "Pelaksanaan audit eksternal SMK3 resmi oleh lembaga audit yang ditunjuk pemerintah."
+    - "Penerbitan sertifikat, bendera penghargaan, atau keputusan hasil penilaian penerapan SMK3."
+    - "Jaminan pencapaian kategori, persentase, kelulusan audit, atau penerbitan sertifikat/bendera."
+    - "Penggantian fungsi Ahli K3, dokter perusahaan, P2K3/komite K3, pengawas ketenagakerjaan, atau personel berwenang yang diwajibkan peraturan."
+    - "Penerbitan izin, lisensi, persetujuan pemerintah, atau opini hukum atas seluruh kewajiban K3."
+    - "Pengujian lingkungan kerja, pemeriksaan kesehatan, sertifikasi personel, kalibrasi, atau inspeksi teknis oleh pihak berwenang."
+    - "Pelaksanaan operasional harian seluruh program K3 oleh konsultan."
+deliverables:
+  - "Laporan analisis kesenjangan dan prioritas rencana tindak lanjut penerapan SMK3."
+  - "Rancangan atau penyesuaian kebijakan K3, sasaran, program, serta pembagian tanggung jawab."
+  - "Register identifikasi bahaya, penilaian risiko, dan rencana pengendalian sesuai ruang lingkup."
+  - "Matriks kewajiban K3 dan mekanisme evaluasi pemenuhannya."
+  - "Rancangan prosedur, instruksi kerja, formulir, dan rekaman yang dibutuhkan."
+  - "Rencana kompetensi, komunikasi, konsultasi, partisipasi, dan pelatihan K3."
+  - "Perangkat pemantauan, evaluasi, pelaporan, investigasi, audit internal, dan tinjauan manajemen."
+  - "Hasil simulasi kesiapan berdasarkan kriteria SMK3 yang disepakati dan daftar tindakan perbaikan."
+  - "Rencana persiapan perusahaan untuk berkoordinasi dengan lembaga audit SMK3 eksternal."
+process:
+  - "Diskusi kebutuhan, aktivitas, lokasi, tenaga kerja, dan risiko K3 perusahaan."
+  - "Analisis kesenjangan terhadap kerangka PP 50 Tahun 2012 dan ketentuan K3 yang relevan."
+  - "Peninjauan kebijakan, komitmen, organisasi, identifikasi bahaya, dan penilaian risiko."
+  - "Penyusunan rencana K3, sasaran, program, sumber daya, dan tanggung jawab."
+  - "Penataan prosedur, pengendalian operasional, kompetensi, komunikasi, dan dokumentasi."
+  - "Pendampingan penerapan program K3 dan pengumpulan bukti pelaksanaan."
+  - "Pemantauan, evaluasi, audit internal, tinjauan manajemen, dan perbaikan."
+  - "Simulasi kesiapan berdasarkan kriteria yang disepakati dan penutupan kesenjangan."
+  - "Pendampingan persiapan koordinasi dengan lembaga audit SMK3 eksternal apabila perusahaan akan menjalani penilaian."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan SMK3"
+  - "PP 50 Tahun 2012"
+  - "Sistem Manajemen Keselamatan dan Kesehatan Kerja"
+  - "K3"
+  - "Identifikasi Bahaya dan Penilaian Risiko"
+  - "Audit SMK3"
+relatedServiceIds:
+  - 45001
+  - 9001
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu SMK3 berdasarkan PP 50 Tahun 2012?"
+    answer: "SMK3 adalah bagian dari sistem manajemen perusahaan secara keseluruhan untuk mengendalikan risiko yang berkaitan dengan kegiatan kerja agar tercipta tempat kerja yang aman, efisien, dan produktif. PP 50 Tahun 2012 mengatur kerangka penerapannya."
+  - question: "Perusahaan mana yang wajib menerapkan SMK3?"
+    answer: "PP 50 Tahun 2012 menetapkan kewajiban bagi perusahaan yang mempekerjakan paling sedikit 100 pekerja/buruh atau mempunyai tingkat potensi bahaya tinggi. UU Nomor 27 Tahun 2026 juga memuat ketentuan kewajiban untuk perusahaan dengan paling sedikit 100 pekerja/buruh atau tingkat risiko tinggi. Penentuan kewajiban perlu melihat karakteristik kegiatan dan ketentuan pelaksana yang berlaku."
+  - question: "Apa saja unsur utama penerapan SMK3?"
+    answer: "Unsur utamanya meliputi penetapan kebijakan K3, perencanaan K3, pelaksanaan rencana K3, pemantauan dan evaluasi kinerja K3, serta peninjauan dan peningkatan kinerja SMK3."
+  - question: "Apa perbedaan SMK3 PP 50 Tahun 2012 dan ISO 45001?"
+    answer: "SMK3 PP 50 Tahun 2012 merupakan kerangka penerapan berdasarkan peraturan Indonesia, sedangkan ISO 45001 merupakan standar internasional sistem manajemen K3. Tujuannya sejalan, tetapi struktur persyaratan dan mekanisme penilaiannya tidak identik. Penerapan ISO 45001 tidak otomatis menggantikan kewajiban SMK3 nasional."
+  - question: "Apa tingkat penilaian penerapan SMK3?"
+    answer: "Lampiran II PP 50 Tahun 2012 membagi kriteria penilaian menjadi tingkat awal dengan 64 kriteria, tingkat transisi dengan 122 kriteria, dan tingkat lanjutan dengan 166 kriteria. Tingkat dan ruang lingkup penilaian harus ditentukan sesuai ketentuan dan kondisi perusahaan."
+  - question: "Apakah pendampingan PEI Sinergi termasuk audit eksternal SMK3?"
+    answer: "Tidak. PEI Sinergi membantu analisis kesenjangan, penerapan, evaluasi internal, dan persiapan. Audit eksternal resmi dilakukan oleh lembaga audit SMK3 sesuai ketentuan pemerintah."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat atau bendera SMK3?"
+    answer: "Tidak. PEI Sinergi adalah konsultan pendamping, bukan lembaga audit SMK3 yang berwenang menerbitkan hasil penilaian. Sertifikat atau bendera penghargaan diberikan melalui mekanisme yang ditetapkan pemerintah setelah proses penilaian yang berlaku."
+  - question: "Apakah hasil penilaian SMK3 dijamin setelah menggunakan jasa konsultasi?"
+    answer: "Tidak. Hasil penilaian bergantung pada penerapan nyata, bukti objektif, ruang lingkup, dan hasil audit eksternal. PEI Sinergi mendampingi perusahaan memperkuat sistem dan kesiapan, tetapi tidak menjamin hasil audit."
+  - question: "Apakah PP 50 Tahun 2012 masih menjadi acuan?"
+    answer: "JDIH Kementerian Ketenagakerjaan menampilkan PP 50 Tahun 2012 sebagai peraturan berstatus berlaku. UU Nomor 27 Tahun 2026 juga memuat ketentuan SMK3 dan mengamanatkan pengaturan lebih lanjut dengan Peraturan Pemerintah. Karena itu, perusahaan perlu memantau peraturan pelaksana terbaru dan meninjau kewajibannya secara berkala."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Konsultasi dan Pendampingan SMK3"
+  title: "Bangun penerapan K3 yang terencana dan terukur"
+  description: "Diskusikan aktivitas, kondisi tempat kerja, bahaya, dan kebutuhan penerapan SMK3 perusahaan bersama tim PEI Sinergi untuk menentukan ruang lingkup pendampingan yang tepat."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20SMK3%20PP%2050%2F2012"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-smk3
+    visualVariant: safety
+    eyebrow: "Sistem Manajemen Keselamatan dan Kesehatan Kerja"
+    title: "Konsultan"
+    titleAccent: "SMK3"
+    description: >-
+      Konsultan SMK3 adalah tenaga profesional yang mendampingi perusahaan
+      dalam memahami, merancang, menerapkan, dan mengevaluasi Sistem Manajemen
+      Keselamatan dan Kesehatan Kerja berdasarkan PP Nomor 50 Tahun 2012 serta
+      ketentuan K3 yang relevan. Pendampingan mencakup kebijakan, perencanaan,
+      identifikasi bahaya, penilaian risiko, pengendalian operasional, dan
+      evaluasi penerapan sistem.
+    descriptionSlides:
+      - >-
+        Penerapan SMK3 membantu perusahaan mengintegrasikan kebijakan,
+        perencanaan, pelaksanaan program, pemantauan, dan peningkatan kinerja
+        K3 ke dalam kegiatan operasional sehari-hari.
+      - >-
+        Pendampingan dilakukan dengan meninjau kondisi aktual tempat kerja,
+        risiko kegiatan, kewajiban yang relevan, serta bukti penerapan agar
+        sistem tidak berhenti pada kelengkapan dokumen.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual keselamatan kerja, pengendalian risiko, dan perlindungan pekerja"
+    primaryAction:
+      label: "Diskusikan kebutuhan SMK3 perusahaan"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20SMK3%20PP%2050%2F2012"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-penerapan-smk3
+    title: "K3 perlu dikelola melalui sistem yang berjalan"
+    intro:
+      - "Risiko K3 dapat muncul dari aktivitas kerja, peralatan, bahan, lingkungan, metode kerja, kontraktor, maupun perubahan proses."
+      - "Dokumen yang tidak terhubung dengan pelaksanaan dapat membuat perusahaan kesulitan memastikan pengendalian berjalan, pekerja memahami tanggung jawab, dan temuan ditindaklanjuti."
+    variant: stacked
+    items:
+      - title: "Kebijakan belum diterjemahkan menjadi program"
+        description: "Komitmen pimpinan belum selalu diikuti sasaran, sumber daya, tanggung jawab, dan rencana kerja K3 yang terukur."
+      - title: "Bahaya dan risiko belum ditinjau menyeluruh"
+        description: "Identifikasi bahaya dan penilaian risiko belum mencakup aktivitas, lokasi, pekerja, kontraktor, serta perubahan yang relevan."
+      - title: "Pengendalian operasional belum konsisten"
+        description: "Prosedur kerja aman, kompetensi, pengawasan, pengadaan, dan kesiapsiagaan belum selalu terhubung dengan risiko aktual."
+      - title: "Bukti pelaksanaan belum tertata"
+        description: "Rekaman inspeksi, pelatihan, pemantauan, pelaporan, investigasi, dan tindak lanjut belum cukup untuk menunjukkan penerapan."
+      - title: "Evaluasi belum mendorong perbaikan"
+        description: "Audit internal, evaluasi kepatuhan, tinjauan manajemen, dan tindakan koreksi belum berjalan sebagai siklus peningkatan."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-smk3
+    title: "Penerapan K3 lebih terstruktur dan dapat dievaluasi"
+    description: "Pendampingan membantu perusahaan membangun sistem yang sesuai dengan aktivitas, risiko, kewajiban, dan kondisi tempat kerja."
+    variant: featured
+    items:
+      - eyebrow: "Komitmen"
+        title: "Arah dan tanggung jawab lebih jelas"
+        description: "Kebijakan, sasaran, program, sumber daya, dan penanggung jawab K3 ditata agar saling terhubung."
+        detail: "Komitmen pimpinan diterjemahkan ke rencana yang dapat dijalankan."
+      - eyebrow: "Pencegahan"
+        title: "Risiko menjadi dasar pengendalian"
+        description: "Identifikasi bahaya dan penilaian risiko membantu menentukan prioritas serta tindakan pengendalian."
+      - eyebrow: "Pelaksanaan"
+        title: "Program K3 didukung bukti"
+        description: "Prosedur, kompetensi, komunikasi, inspeksi, dan rekaman diperkuat sesuai kebutuhan."
+      - eyebrow: "Peningkatan"
+        title: "Temuan ditindaklanjuti"
+        description: "Pemantauan, evaluasi, audit internal, dan tinjauan manajemen menjadi dasar perbaikan."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-smk3-pp-50-2012
+    layout: wide
+    title: "Mengenal SMK3 berdasarkan PP 50 Tahun 2012"
+    intro: "PP 50 Tahun 2012 mengatur penerapan Sistem Manajemen Keselamatan dan Kesehatan Kerja sebagai bagian dari sistem manajemen perusahaan. Kerangka ini menghubungkan kebijakan, perencanaan, pelaksanaan, pemantauan, evaluasi, dan peningkatan kinerja K3."
+    source: standard
+    facts:
+      - id: dasar-regulasi
+        label: "Dasar regulasi"
+        text: "PP Nomor 50 Tahun 2012 tentang Penerapan SMK3; ditinjau bersama ketentuan K3 yang berlaku."
+      - id: unsur-penerapan
+        label: "Unsur pokok"
+        text: "Kebijakan K3, perencanaan K3, pelaksanaan rencana, pemantauan dan evaluasi, serta peninjauan dan peningkatan."
+      - id: kewajiban
+        label: "Kewajiban penerapan"
+        text: "Perusahaan dengan paling sedikit 100 pekerja/buruh atau yang mempunyai tingkat potensi bahaya/risiko tinggi, sesuai ketentuan yang berlaku."
+  - type: bento
+    component: bento-2x2-editorial
+    id: unsur-penerapan-smk3
+    eyebrow: "Siklus penerapan"
+    title: "Lima unsur utama SMK3"
+    description: "Kelima unsur ini membentuk siklus pengelolaan K3 yang perlu dijalankan dan dievaluasi secara konsisten."
+    items:
+      - eyebrow: "01 · Kebijakan"
+        title: "Tetapkan komitmen K3"
+        description: "Pimpinan menetapkan arah, komitmen, tanggung jawab, dan kebijakan K3 perusahaan."
+      - eyebrow: "02 · Perencanaan"
+        title: "Rencanakan pengendalian"
+        description: "Tinjau bahaya, risiko, kewajiban, sasaran, program, sumber daya, dan prioritas tindakan."
+      - eyebrow: "03 · Pelaksanaan"
+        title: "Jalankan rencana K3"
+        description: "Terapkan pengendalian operasional, kompetensi, komunikasi, kesiapsiagaan, dan program K3."
+      - eyebrow: "04 · Evaluasi dan peningkatan"
+        title: "Pantau dan perbaiki"
+        description: "Evaluasi kinerja, tinjau hasil, tindak lanjuti temuan, dan tingkatkan sistem secara berkelanjutan."
+  - type: content-section
+    component: audience-mosaic
+    id: perusahaan-pengguna-smk3
+    layout: wide
+    title: "Untuk perusahaan dengan beragam aktivitas kerja"
+    intro: "Pendampingan disesuaikan dengan sektor, lokasi, jumlah pekerja, proses, kontraktor, dan karakteristik bahaya serta risiko K3 perusahaan."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-smk3
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat kerja disusun berdasarkan kondisi aktual perusahaan. Tujuannya mendukung pelaksanaan pengendalian dan menyediakan bukti yang dapat dievaluasi."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-smk3
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan ditentukan berdasarkan hasil analisis awal, tingkat risiko, dan kebutuhan perusahaan."
+    variant: default
+    items:
+      - category: "Kebijakan dan organisasi"
+        title: "Menetapkan komitmen"
+        description: "Meninjau kebijakan K3, peran pimpinan, organisasi, tanggung jawab, dan keterlibatan pekerja."
+        points:
+          - "Kebijakan dan sasaran K3"
+          - "Peran dan tanggung jawab"
+      - category: "Identifikasi bahaya"
+        title: "Memetakan kondisi kerja"
+        description: "Mengidentifikasi bahaya dari aktivitas, lokasi, peralatan, bahan, manusia, kontraktor, dan perubahan."
+        points:
+          - "Aktivitas rutin dan nonrutin"
+          - "Bahaya dan kewajiban K3"
+      - category: "Penilaian risiko"
+        title: "Menentukan prioritas pengendalian"
+        description: "Mendampingi penilaian risiko dan penetapan rencana pengendalian sesuai karakteristik pekerjaan."
+        points:
+          - "Metode penilaian risiko"
+          - "Rencana tindakan pengendalian"
+      - category: "Perencanaan dan pelaksanaan"
+        title: "Menjalankan program K3"
+        description: "Menyusun program, prosedur, kompetensi, komunikasi, pengadaan, kontraktor, dan kesiapsiagaan."
+        points:
+          - "Sasaran dan program K3"
+          - "Pengendalian operasional"
+      - category: "Dokumentasi dan bukti"
+        title: "Menata informasi penerapan"
+        description: "Menyiapkan prosedur, instruksi kerja, formulir, dan rekaman yang mendukung pelaksanaan."
+        points:
+          - "Pengendalian dokumen"
+          - "Rekaman pelaksanaan"
+      - category: "Evaluasi dan perbaikan"
+        title: "Menilai efektivitas sistem"
+        description: "Mendukung pemantauan, evaluasi kepatuhan, investigasi, audit internal, dan tinjauan manajemen."
+        points:
+          - "Pemantauan dan evaluasi"
+          - "Tindakan koreksi dan peningkatan"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-smk3
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan ruang lingkup"
+        description: "Memahami sektor, aktivitas, lokasi, jumlah pekerja, kontraktor, bahaya, dan kebutuhan perusahaan."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau kondisi awal dan membandingkannya dengan kerangka PP 50 Tahun 2012 serta ketentuan K3 yang relevan."
+      - title: "Peninjauan bahaya dan risiko"
+        description: "Mendampingi identifikasi bahaya, penilaian risiko, pemetaan kewajiban, dan prioritas pengendalian."
+      - title: "Perencanaan sistem"
+        description: "Menata kebijakan, sasaran, program, peran, sumber daya, dan rencana K3."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung pelaksanaan program, pengendalian operasional, kompetensi, komunikasi, dan dokumentasi."
+      - title: "Pemantauan dan evaluasi"
+        description: "Mendampingi pengukuran kinerja, evaluasi kepatuhan, investigasi, audit internal, dan tinjauan manajemen."
+      - title: "Perbaikan dan simulasi kesiapan"
+        description: "Meninjau bukti penerapan, menutup kesenjangan, dan melakukan simulasi internal sesuai kriteria yang disepakati."
+      - title: "Persiapan audit eksternal"
+        description: "Membantu perusahaan menyiapkan proses koordinasi dengan lembaga audit SMK3 eksternal bila akan menjalani penilaian."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-smk3
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu SMK3 berdasarkan PP 50 Tahun 2012?"
+        answer: "SMK3 adalah bagian dari sistem manajemen perusahaan untuk mengendalikan risiko kegiatan kerja dan menciptakan tempat kerja yang aman, efisien, serta produktif."
+      - question: "Siapa yang wajib menerapkan SMK3?"
+        answer: "PP 50 Tahun 2012 menyebut perusahaan yang mempekerjakan paling sedikit 100 pekerja/buruh atau mempunyai tingkat potensi bahaya tinggi. Ketentuan terbaru dalam UU 27 Tahun 2026 juga perlu diperhatikan, termasuk frasa tingkat risiko tinggi."
+      - question: "Apa saja unsur utama SMK3?"
+        answer: "Lima unsur utamanya adalah penetapan kebijakan K3, perencanaan K3, pelaksanaan rencana K3, pemantauan dan evaluasi kinerja, serta peninjauan dan peningkatan kinerja SMK3."
+      - question: "Apa perbedaan SMK3 dan ISO 45001?"
+        answer: "SMK3 PP 50 Tahun 2012 merupakan kerangka regulasi nasional, sedangkan ISO 45001 merupakan standar internasional. Keduanya dapat dipetakan dan diintegrasikan, tetapi tidak saling menggantikan secara otomatis."
+      - question: "Apa yang dimaksud tingkat awal, transisi, dan lanjutan?"
+        answer: "Lampiran II PP 50 Tahun 2012 menetapkan kriteria penilaian kumulatif: 64 kriteria untuk tingkat awal, 122 untuk tingkat transisi, dan 166 untuk tingkat lanjutan. Penetapan tingkat penilaian mengikuti ketentuan dan kebutuhan perusahaan."
+      - question: "Apakah PEI Sinergi melakukan audit eksternal SMK3?"
+        answer: "Tidak. PEI Sinergi melakukan konsultasi, pendampingan, evaluasi internal, dan simulasi kesiapan. Audit eksternal resmi dilakukan oleh lembaga audit SMK3 sesuai ketentuan."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat SMK3?"
+        answer: "Tidak. PEI Sinergi bukan lembaga audit SMK3 dan tidak menerbitkan sertifikat atau bendera penghargaan. Hasil penilaian mengikuti mekanisme dan kewenangan yang ditetapkan pemerintah."
+      - question: "Apakah hasil audit dijamin?"
+        answer: "Tidak. Hasil audit ditentukan oleh penerapan aktual dan bukti objektif yang dinilai auditor eksternal. Konsultan tidak dapat menjamin hasil audit."
+      - question: "Apakah PP 50 Tahun 2012 masih berlaku?"
+        answer: "JDIH Kementerian Ketenagakerjaan menampilkan PP 50 Tahun 2012 sebagai peraturan berstatus berlaku. UU 27 Tahun 2026 juga memuat ketentuan SMK3 dan mengamanatkan pengaturan lebih lanjut dengan Peraturan Pemerintah, sehingga perkembangan aturan pelaksana perlu dipantau."
