@@ -8,13 +8,13 @@ export interface HeroAction {
 
 export interface HeroBlock {
   type: 'hero';
-  component: 'shared-hero';
+  component: 'shared-hero' | 'split-hero' | 'editorial-hero' | 'visual-hero';
   id: string;
   eyebrow?: string | null;
   title: string;
   titleAccent?: string | null;
   description: string;
-  image?: { src: string | null; alt: string | null } | null;
+  image?: { src: string | null; alt: string | null } | null;\n  mediaLabel?: string | null;
   art?: { label: string; title: string }[];
   primaryAction?: HeroAction | null;
   secondaryAction?: HeroAction | null;
