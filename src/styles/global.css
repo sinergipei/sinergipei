@@ -38,19 +38,48 @@
   --md-sys-color-inverse-surface: #2a150d;
   --md-sys-color-inverse-on-surface: #fffbf7;
 
-  /* Shared type, spacing, and motion scales. */
+  /* Shared type scale. */
   --type-display: clamp(2.75rem, 6vw, 5.5rem);
   --type-h1: clamp(2.25rem, 4.5vw, 4rem);
   --type-h2: clamp(1.75rem, 3vw, 2.75rem);
   --type-h3: clamp(1.25rem, 2vw, 1.75rem);
   --type-body: 1rem;
   --type-label: 0.875rem;
+
+  /* Shared spacing scale. */
   --space-section: clamp(4rem, 8vw, 7rem);
   --space-group: clamp(1.5rem, 3vw, 2.5rem);
   --space-card: clamp(1.25rem, 2.5vw, 2rem);
+  --space-grid-gap: clamp(1rem, 2vw, 1.5rem);
+
+  /* Shared shape and border scale. */
+  --radius-xs: 0.5rem;
+  --radius-sm: 0.75rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+  --radius-pill: 999px;
+  --border-width-default: 1px;
+  --border-width-emphasis: 2px;
+
+  /* Shared elevation scale; use sparingly to preserve clear component silhouettes. */
+  --elevation-1: 0 1px 2px rgb(41 29 24 / 0.06), 0 1px 3px rgb(41 29 24 / 0.04);
+  --elevation-2: 0 4px 12px rgb(41 29 24 / 0.08), 0 1px 3px rgb(41 29 24 / 0.04);
+  --elevation-3: 0 12px 28px rgb(41 29 24 / 0.12), 0 3px 8px rgb(41 29 24 / 0.05);
+
+  /* Shared motion scale. */
   --motion-fast: 160ms;
   --motion-standard: 240ms;
+  --motion-emphasis: 360ms;
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Shared control and icon sizing. */
+  --control-min-height: 2.75rem;
+  --icon-size-sm: 1rem;
+  --icon-size-md: 1.25rem;
+  --icon-size-lg: 1.5rem;
 }
 
 html {
@@ -100,7 +129,7 @@ img, svg { display: block; }
   padding: .75rem 1rem;
   background: var(--md-sys-color-primary, #9a3412);
   color: var(--md-sys-color-on-primary, #ffffff);
-  border-radius: .5rem;
+  border-radius: var(--radius-xs);
 }
 
 @media (prefers-reduced-motion: reduce) {
