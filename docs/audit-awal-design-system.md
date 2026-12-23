@@ -112,18 +112,31 @@ Token bersama tambahan untuk radius, border, elevation, grid gap, emphasis motio
 
 ## 6. Status tahapan
 
-Counter proyek: **3/7**
+Counter proyek: **4/7**
 
 | Tahap | Status |
 |---|---|
 | 1/7 Audit repository dan teknologi | Selesai |
 | 2/7 Pemetaan komponen existing dan kebutuhan | Selesai |
 | 3/7 Penetapan design tokens dan identitas visual | Selesai |
-| 4/7 Pembuatan base components | Berikutnya |
-| 5/7 Pembuatan component variants | Menunggu tahap 4 |
+| 4/7 Pembuatan base components | Selesai; perlu validasi build setelah perubahan |
+| 5/7 Pembuatan component variants | Berikutnya |
 | 6/7 Implementasi halaman Konsultan ISO 9001 | Menunggu komponen siap |
 | 7/7 Pengujian, penyempurnaan, dokumentasi | Menunggu implementasi |
 
 ### Batas audit
 
 Audit ini bersumber dari file dan struktur repository pada branch `main`. Perintah `npm run check`, `npm run test`, dan `npm run build` belum dijalankan, sehingga tidak ada klaim bahwa build atau test telah lulus.
+
+
+## 7. Hasil tahap 4/7 — Base components
+
+Base components berikut telah ditambahkan:
+- `BenefitCards.astro`: grid manfaat dengan penanda nomor, eyebrow, judul, deskripsi, dan detail opsional.
+- `ScopeCards.astro`: susunan editorial cakupan dengan rail nomor, kategori, deskripsi, dan poin.
+- `ProblemSection.astro`: komposisi split pengantar dan daftar tantangan.
+- `ProcessSteps.astro`: daftar tahapan semantik dengan penanda nomor.
+
+Blok `howto` di `BlockRenderer.astro` telah diarahkan untuk menggunakan `ProcessSteps`; kontrak YAML lama tetap dipertahankan. Tiga keluarga lain telah tersedia sebagai komponen dasar tetapi belum dihubungkan ke registry/renderer karena tahap berikutnya perlu menetapkan kontrak data dan varian yang tepat.
+
+Detail API dan batas penggunaan dicatat pada `docs/katalog-base-components.md`.
