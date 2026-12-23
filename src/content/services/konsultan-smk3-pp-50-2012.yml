@@ -209,7 +209,7 @@ blocks:
         label: "Kewajiban penerapan"
         text: "Perusahaan dengan paling sedikit 100 pekerja/buruh atau yang mempunyai tingkat potensi bahaya/risiko tinggi, sesuai ketentuan yang berlaku."
   - type: bento
-    component: bento-2x2-editorial
+    component: bento-grid
     id: unsur-penerapan-smk3
     eyebrow: "Siklus penerapan"
     title: "Lima unsur utama SMK3"
@@ -224,9 +224,12 @@ blocks:
       - eyebrow: "03 · Pelaksanaan"
         title: "Jalankan rencana K3"
         description: "Terapkan pengendalian operasional, kompetensi, komunikasi, kesiapsiagaan, dan program K3."
-      - eyebrow: "04 · Evaluasi dan peningkatan"
-        title: "Pantau dan perbaiki"
-        description: "Evaluasi kinerja, tinjau hasil, tindak lanjuti temuan, dan tingkatkan sistem secara berkelanjutan."
+      - eyebrow: "04 · Pemantauan dan evaluasi"
+        title: "Ukur kinerja K3"
+        description: "Pantau pelaksanaan program, evaluasi kepatuhan, dan tinjau hasil pengendalian yang telah dijalankan."
+      - eyebrow: "05 · Peninjauan dan peningkatan"
+        title: "Perbaiki sistem"
+        description: "Gunakan hasil evaluasi dan tinjauan manajemen untuk menetapkan tindakan perbaikan dan meningkatkan kinerja SMK3."
   - type: content-section
     component: audience-mosaic
     id: perusahaan-pengguna-smk3
