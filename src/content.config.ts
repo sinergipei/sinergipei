@@ -126,6 +126,7 @@ const heroBlock = z.strictObject({
   description: z.string().min(1),
   image: imageValue.optional(),
   mediaLabel: z.string().min(1).nullable().optional(),
+  visualVariant: z.enum(['environmental']).nullable().optional(),
   art: z.array(z.strictObject({
     label: z.string().min(1),
     title: z.string().min(1),
