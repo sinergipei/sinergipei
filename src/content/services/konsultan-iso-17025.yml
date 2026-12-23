@@ -1,0 +1,315 @@
+schemaVersion: 1
+type: service
+id: 17025
+slug: konsultan-iso-17025
+path: /services/konsultan-iso-17025/
+lang: id
+translationKey: service-konsultan-iso-17025
+title: "Konsultan ISO/IEC 17025"
+intro: "PEI Sinergi mendampingi laboratorium pengujian dan kalibrasi membangun sistem yang mendukung kompetensi teknis, ketidakberpihakan, konsistensi operasi, dan kesiapan menghadapi proses akreditasi."
+description: "Konsultasi dan pendampingan penerapan SNI ISO/IEC 17025:2017 untuk laboratorium pengujian dan kalibrasi."
+metaDescription: "Konsultan ISO/IEC 17025 untuk pendampingan laboratorium pengujian dan kalibrasi: analisis kesenjangan, dokumentasi, kompetensi teknis, ketertelusuran, audit internal, dan persiapan akreditasi."
+excerpt: "Pendampingan laboratorium dalam membangun sistem yang kompeten dan menyiapkan proses akreditasi berdasarkan SNI ISO/IEC 17025:2017."
+serviceType: konsultansi sistem manajemen laboratorium
+standard:
+  code: "ISO/IEC 17025"
+  edition: "2017"
+  title: "General requirements for the competence of testing and calibration laboratories"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Laboratorium pengujian milik pemerintah, industri, maupun swasta"
+  - "Laboratorium kalibrasi yang melayani kebutuhan internal atau pelanggan eksternal"
+  - "Laboratorium perguruan tinggi, lembaga riset, dan institusi pendidikan"
+  - "Laboratorium internal perusahaan yang perlu menunjukkan kompetensi hasil pengujian"
+  - "Organisasi yang sedang membangun laboratorium atau memperluas ruang lingkup kegiatan"
+  - "Laboratorium yang mempersiapkan pengajuan atau pemeliharaan akreditasi"
+scope:
+  included:
+    - "Analisis kesenjangan terhadap SNI ISO/IEC 17025:2017 dan pemetaan kebutuhan laboratorium."
+    - "Peninjauan konteks, struktur organisasi, ruang lingkup kegiatan, ketidakberpihakan, dan kerahasiaan."
+    - "Pendampingan penyusunan sistem dokumentasi, prosedur, instruksi kerja, formulir, dan rekaman."
+    - "Peninjauan kompetensi personel, otorisasi, fasilitas, kondisi lingkungan, dan pengelolaan peralatan."
+    - "Pendampingan pengendalian metode, verifikasi atau validasi metode, sampling, dan penanganan barang yang diuji atau dikalibrasi."
+    - "Peninjauan ketertelusuran metrologi, evaluasi ketidakpastian pengukuran bila relevan, serta pemastian keabsahan hasil."
+    - "Pendampingan pengendalian data, pelaporan hasil, pengaduan, dan pekerjaan yang tidak sesuai."
+    - "Pendampingan audit internal, kaji ulang manajemen, tindakan perbaikan, dan persiapan menghadapi asesmen badan akreditasi."
+  excluded:
+    - "Penerbitan sertifikat akreditasi, pemberian status terakreditasi, atau keputusan akreditasi."
+    - "Pelaksanaan asesmen akreditasi atas nama Komite Akreditasi Nasional atau badan akreditasi lainnya."
+    - "Jaminan bahwa laboratorium akan memperoleh akreditasi atau seluruh ruang lingkup yang diajukan akan disetujui."
+    - "Pelaksanaan pengujian, sampling, atau kalibrasi teknis sebagai pengganti kegiatan laboratorium."
+    - "Pengesahan hasil pengujian, sertifikat kalibrasi, metode, atau kompetensi teknis atas nama badan akreditasi."
+    - "Jaminan penerimaan seluruh hasil laboratorium oleh setiap pelanggan, regulator, atau pihak ketiga."
+deliverables:
+  - "Laporan analisis kesenjangan SNI ISO/IEC 17025:2017 dan rekomendasi prioritas perbaikan."
+  - "Pemetaan konteks, struktur, ruang lingkup kegiatan, risiko, dan kebutuhan sumber daya laboratorium."
+  - "Dokumentasi sistem manajemen laboratorium yang disesuaikan dengan ruang lingkup."
+  - "Matriks kompetensi, kebutuhan pelatihan, dan rancangan otorisasi personel."
+  - "Perangkat pengendalian metode, peralatan, ketertelusuran, rekaman teknis, dan keabsahan hasil."
+  - "Rencana audit internal, bahan kaji ulang manajemen, dan tindak lanjut ketidaksesuaian."
+  - "Daftar kesiapan dan rencana tindak lanjut untuk menghadapi asesmen badan akreditasi."
+process:
+  - "Diskusi kebutuhan, jenis laboratorium, kegiatan teknis, dan target ruang lingkup."
+  - "Analisis kesenjangan terhadap SNI ISO/IEC 17025:2017 serta persyaratan akreditasi yang relevan."
+  - "Pemetaan proses, personel, fasilitas, peralatan, metode, dan risiko kegiatan laboratorium."
+  - "Penyusunan atau penyesuaian dokumentasi dan mekanisme pengendalian sistem."
+  - "Pendampingan penerapan, pengumpulan rekaman, serta evaluasi kompetensi dan keabsahan hasil."
+  - "Pendampingan audit internal, kaji ulang manajemen, dan penyelesaian tindakan perbaikan."
+  - "Evaluasi kesiapan laboratorium sebelum mengajukan atau menghadapi asesmen badan akreditasi."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO/IEC 17025"
+  - "SNI ISO/IEC 17025:2017"
+  - "Akreditasi Laboratorium"
+  - "Laboratorium Pengujian"
+  - "Laboratorium Kalibrasi"
+  - "Kompetensi Laboratorium"
+relatedServiceIds:
+  - 9001
+  - 22000
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO/IEC 17025?"
+    answer: "ISO/IEC 17025 adalah standar internasional yang menetapkan persyaratan umum kompetensi, ketidakberpihakan, dan operasi yang konsisten bagi laboratorium pengujian dan kalibrasi."
+  - question: "Edisi ISO/IEC 17025 apa yang menjadi acuan saat ini?"
+    answer: "Acuan yang berlaku adalah ISO/IEC 17025:2017 edisi ketiga. Katalog resmi ISO mencatat standar ini terakhir ditinjau dan dikonfirmasi pada 2023 sehingga tetap berstatus current."
+  - question: "Apakah ISO/IEC 17025 merupakan sertifikasi?"
+    answer: "Dalam konteks pengakuan kompetensi laboratorium, istilah yang tepat adalah akreditasi laboratorium. ISO/IEC 17025 menjadi kriteria penilaian kompetensi laboratorium oleh badan akreditasi, bukan skema sertifikasi sistem manajemen seperti ISO 9001."
+  - question: "Siapa yang memerlukan ISO/IEC 17025?"
+    answer: "Standar ini relevan bagi laboratorium yang melakukan pengujian, kalibrasi, atau sampling yang terkait dengan kegiatan tersebut. Laboratorium dapat berada di instansi pemerintah, perusahaan, perguruan tinggi, atau lembaga riset."
+  - question: "Apakah akreditasi ISO/IEC 17025 mencakup semua pengujian laboratorium?"
+    answer: "Tidak otomatis. Pengakuan kompetensi berlaku untuk ruang lingkup yang dinilai dan ditetapkan oleh badan akreditasi. Metode, parameter, matriks, rentang, atau kemampuan kalibrasi di luar ruang lingkup tersebut tidak boleh dianggap otomatis terakreditasi."
+  - question: "Apa saja aspek yang dinilai dalam penerapan ISO/IEC 17025?"
+    answer: "Aspek yang relevan mencakup kompetensi personel, ketidakberpihakan, fasilitas dan kondisi lingkungan, peralatan, metode, ketertelusuran metrologi, penanganan sampel atau barang uji, rekaman teknis, keabsahan hasil, pelaporan, audit internal, dan kaji ulang manajemen."
+  - question: "Apakah laboratorium harus mengikuti uji profisiensi?"
+    answer: "Laboratorium perlu memantau keabsahan hasil melalui pendekatan yang sesuai dan tersedia. Uji profisiensi atau perbandingan antar laboratorium dapat menjadi salah satu mekanisme, dengan penerapan yang mempertimbangkan kegiatan dan persyaratan akreditasi yang relevan."
+  - question: "Siapa yang memberikan akreditasi laboratorium di Indonesia?"
+    answer: "Komite Akreditasi Nasional (KAN) merupakan badan akreditasi di Indonesia yang menyediakan layanan akreditasi lembaga penilaian kesesuaian, termasuk laboratorium pengujian dan kalibrasi."
+  - question: "Apakah PEI Sinergi menerbitkan akreditasi ISO/IEC 17025?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan badan akreditasi. Penilaian dan keputusan akreditasi dilakukan oleh badan akreditasi yang berwenang."
+  - question: "Apakah pendampingan menjamin laboratorium memperoleh akreditasi?"
+    answer: "Tidak. PEI Sinergi membantu laboratorium memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan akreditasi sepenuhnya berada pada badan akreditasi berdasarkan hasil asesmen dan ruang lingkup yang dinilai."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Kompetensi Laboratorium Pengujian dan Kalibrasi"
+  title: "Siapkan laboratorium untuk proses akreditasi"
+  description: "Diskusikan jenis kegiatan, ruang lingkup, dan kondisi laboratorium untuk menentukan pendampingan SNI ISO/IEC 17025:2017 yang sesuai."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2FIEC%2017025"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iso-17025
+    eyebrow: "Kompetensi Laboratorium Pengujian dan Kalibrasi"
+    title: "Konsultan"
+    titleAccent: "ISO/IEC 17025"
+    description: >-
+      Konsultan ISO/IEC 17025 adalah tenaga profesional yang mendampingi
+      laboratorium dalam memahami persyaratan, membangun, menerapkan, dan
+      mengevaluasi sistem yang mendukung kompetensi teknis, ketidakberpihakan,
+      serta konsistensi kegiatan pengujian dan kalibrasi berdasarkan
+      SNI ISO/IEC 17025:2017.
+    descriptionSlides:
+      - >-
+        Pendampingan membantu laboratorium menghubungkan kompetensi personel,
+        metode, peralatan, fasilitas, ketertelusuran, dan rekaman teknis agar
+        hasil pengujian atau kalibrasi dapat dipertanggungjawabkan.
+      - >-
+        Ruang lingkup sistem disesuaikan dengan kegiatan laboratorium,
+        karakteristik metode, jenis sampel atau barang yang ditangani, serta
+        kebutuhan pengakuan kompetensi melalui proses akreditasi.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual laboratorium, pengukuran, ketertelusuran, dan pengendalian mutu hasil"
+    primaryAction:
+      label: "Diskusikan kebutuhan laboratorium"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2FIEC%2017025"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-kompetensi-laboratorium
+    title: "Hasil laboratorium yang andal membutuhkan sistem dan kompetensi teknis"
+    intro:
+      - "Keandalan hasil pengujian dan kalibrasi dipengaruhi oleh kompetensi personel, kesesuaian metode, kondisi fasilitas, kinerja peralatan, ketertelusuran pengukuran, dan penanganan sampel."
+      - "Ketika proses teknis dan sistem manajemen tidak terhubung, laboratorium dapat kesulitan menunjukkan bukti kompetensi, menjaga konsistensi hasil, dan menyiapkan ruang lingkup akreditasi."
+    variant: stacked
+    items:
+      - title: "Ruang lingkup belum terdefinisi jelas"
+        description: "Jenis kegiatan, metode, parameter, rentang, dan kapasitas laboratorium belum dipetakan secara konsisten."
+      - title: "Kompetensi personel belum terdokumentasi"
+        description: "Kualifikasi, pelatihan, evaluasi kompetensi, dan otorisasi pelaksana belum selalu memiliki bukti yang memadai."
+      - title: "Metode dan peralatan perlu dikendalikan"
+        description: "Pemilihan metode, verifikasi atau validasi, pemeliharaan, kalibrasi, dan status peralatan perlu dikelola secara sistematis."
+      - title: "Ketertelusuran dan keabsahan hasil belum kuat"
+        description: "Rekaman teknis, ketidakpastian pengukuran bila relevan, dan pemantauan hasil belum selalu terhubung."
+      - title: "Kesiapan asesmen belum terukur"
+        description: "Audit internal, kaji ulang manajemen, penanganan pekerjaan tidak sesuai, dan tindak lanjut temuan belum berjalan konsisten."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-iso-17025
+    title: "Sistem laboratorium lebih tertata dan dapat dibuktikan"
+    description: "Pendampingan membantu laboratorium menyelaraskan sistem manajemen dengan kegiatan teknis dan ruang lingkup yang ingin diakui."
+    variant: featured
+    items:
+      - eyebrow: "Kompetensi"
+        title: "Peran dan otorisasi lebih jelas"
+        description: "Kualifikasi, evaluasi, dan kewenangan personel dipetakan sesuai kegiatan laboratorium."
+        detail: "Bukti kompetensi disesuaikan dengan metode dan ruang lingkup."
+      - eyebrow: "Kendali teknis"
+        title: "Metode dan peralatan terkendali"
+        description: "Pemilihan metode, verifikasi atau validasi, pemeliharaan, dan kalibrasi dihubungkan dengan kebutuhan teknis."
+      - eyebrow: "Keabsahan"
+        title: "Hasil lebih dapat ditelusuri"
+        description: "Rekaman teknis, ketertelusuran, dan pemantauan keabsahan hasil dikelola lebih konsisten."
+      - eyebrow: "Kesiapan"
+        title: "Evaluasi sistem lebih terstruktur"
+        description: "Audit internal, kaji ulang manajemen, dan tindakan perbaikan menjadi bagian dari siklus evaluasi."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iso-iec-17025
+    layout: wide
+    title: "Mengenal ISO/IEC 17025:2017"
+    intro: "ISO/IEC 17025 menetapkan persyaratan umum kompetensi, ketidakberpihakan, dan operasi yang konsisten bagi laboratorium pengujian dan kalibrasi. Standar ini digunakan badan akreditasi sebagai kriteria untuk menilai kompetensi laboratorium."
+    source: standard
+    facts:
+      - id: edisi-acuan
+        label: "Edisi acuan"
+        text: "ISO/IEC 17025:2017, edisi ketiga, terakhir ditinjau dan dikonfirmasi oleh ISO pada 2023."
+      - id: kegiatan
+        label: "Kegiatan"
+        text: "Pengujian, kalibrasi, serta sampling yang terkait dengan kegiatan pengujian atau kalibrasi berikutnya."
+      - id: fokus
+        label: "Fokus"
+        text: "Kompetensi personel, ketidakberpihakan, metode, peralatan, fasilitas, ketertelusuran, dan keabsahan hasil."
+  - type: bento
+    component: bento-2x2-editorial
+    id: pilar-kompetensi-laboratorium
+    eyebrow: "Fokus penerapan"
+    title: "Empat area yang menghubungkan sistem dan kegiatan teknis"
+    description: "Kompetensi laboratorium perlu didukung oleh sumber daya, metode yang sesuai, pengendalian proses, dan bukti keabsahan hasil."
+    items:
+      - eyebrow: "01 · Personel dan fasilitas"
+        title: "Pastikan sumber daya kompeten"
+        description: "Kelola kompetensi, otorisasi, fasilitas, kondisi lingkungan, dan peralatan sesuai kegiatan."
+      - eyebrow: "02 · Metode dan proses"
+        title: "Kendalikan pelaksanaan teknis"
+        description: "Terapkan metode yang sesuai, sampling, penanganan barang uji, serta verifikasi atau validasi."
+      - eyebrow: "03 · Ketertelusuran"
+        title: "Jaga keabsahan pengukuran"
+        description: "Kelola kalibrasi peralatan, ketertelusuran metrologi, rekaman teknis, dan ketidakpastian bila relevan."
+      - eyebrow: "04 · Evaluasi"
+        title: "Pantau dan tingkatkan sistem"
+        description: "Evaluasi keabsahan hasil, pekerjaan tidak sesuai, audit internal, kaji ulang manajemen, dan tindakan perbaikan."
+  - type: content-section
+    component: audience-mosaic
+    id: laboratorium-pengguna-iso-17025
+    layout: wide
+    title: "Untuk laboratorium pengujian dan kalibrasi"
+    intro: "ISO/IEC 17025 relevan bagi laboratorium pemerintah, industri, perguruan tinggi, lembaga riset, maupun organisasi lain. Ruang lingkup dan penerapan persyaratan teknis ditentukan berdasarkan kegiatan laboratorium."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-iso-17025
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat kerja disesuaikan dengan ruang lingkup, metode, sumber daya, dan kondisi laboratorium. Hasil pendampingan bukan sertifikat atau keputusan akreditasi."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-iso-17025
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan disusun berdasarkan kegiatan pengujian atau kalibrasi, ruang lingkup yang dituju, dan kesiapan laboratorium."
+    variant: default
+    items:
+      - category: "Konteks dan sistem"
+        title: "Menetapkan dasar penerapan"
+        description: "Memahami struktur, tanggung jawab, ruang lingkup, ketidakberpihakan, kerahasiaan, serta risiko dan peluang."
+        points:
+          - "Konteks dan ruang lingkup laboratorium"
+          - "Kebijakan, tanggung jawab, dan pengendalian sistem"
+      - category: "Personel dan fasilitas"
+        title: "Membangun kompetensi sumber daya"
+        description: "Meninjau kualifikasi, pelatihan, evaluasi kompetensi, otorisasi, fasilitas, dan kondisi lingkungan."
+        points:
+          - "Matriks kompetensi dan otorisasi personel"
+          - "Pengendalian fasilitas dan lingkungan"
+      - category: "Metode dan peralatan"
+        title: "Mengendalikan kegiatan teknis"
+        description: "Mendampingi pengelolaan metode, peralatan, pemeliharaan, kalibrasi, serta verifikasi atau validasi metode."
+        points:
+          - "Pengendalian metode dan instruksi teknis"
+          - "Pengelolaan peralatan dan status kalibrasi"
+      - category: "Sampling dan barang uji"
+        title: "Menjaga integritas sampel"
+        description: "Meninjau rencana sampling bila relevan, penerimaan, identifikasi, penanganan, penyimpanan, dan perlindungan barang uji atau kalibrasi."
+        points:
+          - "Prosedur sampling dan penanganan"
+          - "Identifikasi dan rekaman barang yang ditangani"
+      - category: "Ketertelusuran dan hasil"
+        title: "Memastikan hasil dapat dipertanggungjawabkan"
+        description: "Mengevaluasi ketertelusuran metrologi, ketidakpastian pengukuran bila relevan, pemantauan keabsahan hasil, dan pelaporan."
+        points:
+          - "Rekaman teknis dan ketertelusuran"
+          - "Pemantauan keabsahan dan pelaporan hasil"
+      - category: "Evaluasi dan perbaikan"
+        title: "Menilai efektivitas sistem"
+        description: "Menghubungkan pengaduan, pekerjaan tidak sesuai, tindakan perbaikan, audit internal, dan kaji ulang manajemen."
+        points:
+          - "Audit internal dan kaji ulang manajemen"
+          - "Tindakan perbaikan dan evaluasi kesiapan"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iso-17025
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan ruang lingkup"
+        description: "Memahami jenis laboratorium, kegiatan pengujian atau kalibrasi, metode, sumber daya, dan target pengakuan kompetensi."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau kondisi sistem terhadap SNI ISO/IEC 17025:2017 serta persyaratan akreditasi yang relevan."
+      - title: "Pemetaan proses dan sumber daya"
+        description: "Mengidentifikasi kebutuhan personel, fasilitas, peralatan, metode, rekaman, serta risiko kegiatan teknis."
+      - title: "Penyusunan sistem dan dokumentasi"
+        description: "Menyusun atau menyesuaikan prosedur, instruksi kerja, formulir, dan mekanisme pengendalian sesuai ruang lingkup."
+      - title: "Pendampingan penerapan dan evaluasi teknis"
+        description: "Mendukung penerapan proses, pengumpulan bukti, pengendalian metode, serta pemantauan keabsahan hasil."
+      - title: "Audit internal dan kaji ulang manajemen"
+        description: "Mendampingi evaluasi sistem, tindak lanjut ketidaksesuaian, dan pemeriksaan efektivitas tindakan perbaikan."
+      - title: "Persiapan menghadapi asesmen"
+        description: "Mengevaluasi kesiapan laboratorium dan menyusun tindak lanjut sebelum asesmen oleh badan akreditasi."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-17025
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO/IEC 17025?"
+        answer: "ISO/IEC 17025 adalah standar untuk kompetensi, ketidakberpihakan, dan operasi yang konsisten bagi laboratorium pengujian dan kalibrasi."
+      - question: "Apakah ISO/IEC 17025 merupakan sertifikasi?"
+        answer: "Dalam konteks laboratorium, istilah yang tepat adalah akreditasi. Badan akreditasi menilai kompetensi laboratorium berdasarkan ISO/IEC 17025 dan kriteria akreditasi yang berlaku."
+      - question: "Apakah ISO/IEC 17025 hanya berlaku untuk laboratorium pengujian?"
+        answer: "Tidak. Standar ini mencakup laboratorium pengujian dan laboratorium kalibrasi, termasuk sampling yang terkait dengan kegiatan pengujian atau kalibrasi berikutnya."
+      - question: "Apakah akreditasi berlaku untuk semua jenis pengujian?"
+        answer: "Tidak otomatis. Akreditasi ditetapkan untuk ruang lingkup tertentu. Laboratorium perlu memastikan metode, parameter, rentang, dan kegiatan yang diakui tercantum dalam ruang lingkup akreditasinya."
+      - question: "Apakah PEI Sinergi adalah badan akreditasi?"
+        answer: "Bukan. PEI Sinergi menyediakan konsultasi dan pendampingan. Asesmen serta keputusan akreditasi dilakukan oleh badan akreditasi yang berwenang."
+      - question: "Apakah pendampingan menjamin laboratorium terakreditasi?"
+        answer: "Tidak. Pendampingan membantu laboratorium membangun sistem dan menilai kesiapan, tetapi keputusan akreditasi ditetapkan oleh badan akreditasi berdasarkan hasil asesmen."
