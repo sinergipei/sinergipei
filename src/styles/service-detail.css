@@ -127,7 +127,7 @@
 .site-page--service[data-entry-id="9001"] .page-section--scope .scope-card:nth-child(6) :is(.scope-card__category, .scope-card__description, .scope-card__points) { color: #fff; }
 .site-page--service[data-entry-id="9001"] .page-section--scope .scope-card__heading { grid-template-columns: 2.5rem minmax(0, 1fr); gap: 1rem; }
 .site-page--service[data-entry-id="9001"] .page-section--scope .scope-card__description { margin-top: .75rem; }
-.site-page--service[data-entry-id="9001"] .page-section--scope .scope-card__title { font-size: clamp(1.2rem, 2vw, 1.7rem); }
+.site-page--service[data-entry-id="9001"] .page-section--scope .scope-card__title { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
 .site-page--service[data-entry-id="9001"] .page-section--howto { background: #102c47 !important; color: #fff; }
 .site-page--service[data-entry-id="9001"] .page-section--howto .block-howto {
   display: grid;
