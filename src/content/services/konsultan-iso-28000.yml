@@ -101,7 +101,7 @@ faq:
   - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat ISO 28000?"
     answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan oleh lembaga sertifikasi independen berdasarkan hasil audit."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T07:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -231,6 +231,11 @@ blocks:
     layout: wide
     title: "Untuk organisasi lintas sektor"
     intro: "ISO 28000 dapat digunakan oleh organisasi komersial, badan publik, dan organisasi nirlaba. Contoh sektor berikut bukan batas penerapan; ruang lingkup ditentukan berdasarkan konteks, aktivitas, hubungan eksternal, serta kebutuhan keamanan organisasi."
+    lead:
+      - >-
+        Risiko keamanan dalam rantai pasok dapat muncul pada fasilitas, penyimpanan, transportasi, arus informasi, mitra eksternal, maupun titik perpindahan barang dan tanggung jawab. Karena itu, penerapan ISO 28000 tidak terbatas pada perusahaan logistik atau perdagangan; organisasi perlu memetakan aktivitas internal dan eksternal, pihak berkepentingan, dependensi, serta interdependensi yang dapat memengaruhi keberlangsungan operasi dan keamanan rantai pasoknya.
+      - >-
+        Sistem manajemen keamanan membantu organisasi menetapkan kriteria risiko, menentukan prioritas penanganan, membagi tanggung jawab, dan mengendalikan proses secara terukur. Kebijakan, sasaran, rencana keamanan, pemantauan kinerja, evaluasi kepatuhan, dan tinjauan berkala perlu disesuaikan dengan konteks ancaman serta kemampuan organisasi. Pendampingan PEI Sinergi berfokus pada sistem manajemennya, bukan operasi pengamanan fisik, investigasi, atau jaminan bahwa seluruh insiden dapat dicegah.
     source: audience
   - type: content-section
     component: deliverables-panel

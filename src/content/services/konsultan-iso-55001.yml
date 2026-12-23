@@ -101,7 +101,7 @@ faq:
   - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat ISO 55001?"
     answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun AMS, dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan oleh lembaga sertifikasi independen berdasarkan hasil audit."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T07:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -230,6 +230,11 @@ blocks:
     layout: wide
     title: "Untuk organisasi yang mengandalkan aset"
     intro: "ISO 55001 dapat digunakan oleh berbagai jenis organisasi. Penerapan ditentukan berdasarkan konteks, tujuan, portofolio aset, serta batas dan keberlakuan sistem manajemen aset yang ditetapkan organisasi."
+    lead:
+      - >-
+        Penerapan sistem manajemen aset relevan bagi organisasi yang bergantung pada aset untuk menyediakan produk atau layanan, baik aset tersebut berupa fasilitas produksi, jaringan utilitas, infrastruktur transportasi, gedung, maupun portofolio aset lainnya. Langkah awalnya adalah memahami bagaimana aset berkontribusi pada tujuan organisasi, siapa pihak yang berkepentingan, serta batas portofolio dan proses yang akan dikelola melalui Asset Management System (AMS).
+      - >-
+        Pengelolaan aset perlu melihat keseluruhan siklus hidup, bukan hanya kegiatan pemeliharaan. Organisasi perlu menghubungkan sasaran strategis dengan Strategic Asset Management Plan (SAMP), rencana dan keputusan aset, pertimbangan biaya, risiko, kinerja, serta penciptaan nilai. Pendampingan PEI Sinergi berfokus pada kerangka sistem dan tata kelola tersebut; inspeksi atau penilaian kondisi teknis aset secara spesialis tetap memerlukan kompetensi dan lingkup pekerjaan tersendiri.
     source: audience
   - type: content-section
     component: deliverables-panel

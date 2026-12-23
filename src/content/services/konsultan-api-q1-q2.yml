@@ -100,7 +100,7 @@ faq:
   - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikasi API?"
     answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan registrasi atau sertifikasi ditetapkan oleh API melalui proses audit dan evaluasi program yang berlaku."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T07:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -230,6 +230,11 @@ blocks:
     layout: wide
     title: "Untuk penyedia produk dan layanan industri migas"
     intro: "API Q1 dan API Q2 tidak dipilih hanya berdasarkan label industri. Kesesuaian perlu ditinjau dari produk atau layanan yang disediakan, aktivitas aktual, lokasi, kebutuhan pelanggan, dan ruang lingkup program API."
+    lead:
+      - >-
+        API Specification Q1 ditujukan untuk sistem manajemen mutu organisasi yang memproduksi produk atau menyediakan proses terkait produk bagi industri minyak dan gas bumi, sesuai ruang lingkup spesifikasi. Sementara itu, API Specification Q2 ditujukan bagi organisasi penyedia layanan untuk operasi sektor hulu migas, termasuk layanan di lokasi sumur. Perbedaan jenis output dan aktivitas operasional ini membuat pemilihan acuan harus didasarkan pada pekerjaan nyata organisasi, bukan sekadar karena perusahaan beroperasi di sektor migas.
+      - >-
+        Sebelum menetapkan target, organisasi perlu meninjau kategori produk atau layanan, proses utama dan proses eksternal, lokasi, persyaratan pelanggan, serta edisi dan pembaruan spesifikasi API yang berlaku. Pendampingan dapat mencakup pemetaan risiko, pengendalian realisasi produk atau pelaksanaan layanan, kompetensi, pemasok, ketidaksesuaian, audit internal, dan kesiapan menghadapi proses APIQR. PEI Sinergi tidak menerbitkan registrasi APIQR atau lisensi API Monogram, dan pemenuhan API Q1 tidak otomatis memberikan lisensi Monogram.
     source: audience
   - type: content-section
     component: deliverables-panel
