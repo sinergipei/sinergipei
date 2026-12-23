@@ -124,7 +124,7 @@ const heroBlock = z.strictObject({
   title: z.string().min(1),
   titleAccent: z.string().min(1).nullable().optional(),
   description: z.string().min(1),
-  descriptionSlides: z.array(z.string().min(1)).max(4).optional(),
+  descriptionSlides: z.array(z.string().min(1)).min(1).max(4).optional(),
   descriptionEffect: z.enum(['fade', 'slide-left', 'slide-up', 'blur-in', 'fade-up']).optional(),
   descriptionInterval: z.number().int().min(4000).max(12000).optional(),
   image: imageValue.optional(),
@@ -139,6 +139,13 @@ const heroBlock = z.strictObject({
 }).superRefine((block, ctx) => {
   if (block.visualVariant === 'environmental' && block.component !== 'split-hero') {
     ctx.addIssue({ code: 'custom', message: 'visualVariant environmental hanya dapat digunakan oleh split-hero.', path: ['visualVariant'] });
+  }
+  const hasSlideshowSettings = Boolean(block.descriptionSlides?.length || block.descriptionEffect || block.descriptionInterval);
+  if (hasSlideshowSettings && block.component !== 'split-hero') {
+    ctx.addIssue({ code: 'custom', message: 'Slideshow deskripsi hanya didukung oleh split-hero.', path: ['component'] });
+  }
+  if ((block.descriptionEffect || block.descriptionInterval) && !block.descriptionSlides?.length) {
+    ctx.addIssue({ code: 'custom', message: 'descriptionEffect dan descriptionInterval memerlukan minimal satu descriptionSlides.', path: ['descriptionSlides'] });
   }
 });
 
