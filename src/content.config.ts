@@ -118,13 +118,13 @@ const paragraphBlock = z.strictObject({
 
 const heroBlock = z.strictObject({
   type: z.literal('hero'),
-  component: z.literal('shared-hero'),
+  component: z.enum(['shared-hero', 'split-hero', 'editorial-hero', 'visual-hero']),
   ...blockBase,
   eyebrow: z.string().min(1).nullable().optional(),
   title: z.string().min(1),
   titleAccent: z.string().min(1).nullable().optional(),
   description: z.string().min(1),
-  image: imageValue.optional(),
+  image: imageValue.optional(),\n  mediaLabel: z.string().min(1).nullable().optional(),
   art: z.array(z.strictObject({
     label: z.string().min(1),
     title: z.string().min(1),
