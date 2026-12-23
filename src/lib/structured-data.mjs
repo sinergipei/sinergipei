@@ -150,10 +150,11 @@ export function createPageGraph({ siteUrl, siteName, siteLanguage, organization,
   if (page.type === 'service') {
     const hero = page.blocks?.find((block) => block.type === 'hero');
     if (hero?.description) {
+      const heroName = hero.title + (hero.titleAccent ? ` ${hero.titleAccent}` : '');
       graph.push({
         '@type': 'DefinedTerm',
         '@id': `${url}#defined-term`,
-        name: requiredText(hero.title, 'service.hero.title'),
+        name: requiredText(heroName, 'service.hero.title'),
         description: requiredText(hero.description, 'service.hero.description'),
         url: `${url}#${requiredText(hero.id, 'service.hero.id')}`,
       });
