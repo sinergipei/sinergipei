@@ -97,7 +97,7 @@ faq:
   - question: "Apakah sertifikasi HACCP dijamin setelah pendampingan?"
     answer: "Tidak. PEI Sinergi membantu organisasi memahami acuan, membangun sistem, dan mengevaluasi kesiapan. Hasil penilaian atau keputusan sertifikasi berada di luar kewenangan konsultan."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T06:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -227,6 +227,11 @@ blocks:
     layout: wide
     title: "Untuk berbagai organisasi dalam rantai pangan"
     intro: "Pendekatan HACCP disesuaikan dengan produk, proses, fasilitas, penggunaan yang dimaksudkan, dan posisi organisasi dalam rantai pangan."
+    lead:
+      - >-
+        Kebutuhan pengendalian pada setiap organisasi pangan bergantung pada jenis produk, bahan baku, formulasi, tahapan proses, fasilitas, dan cara produk ditangani. Karena itu, pemetaan bahaya perlu mengikuti alur operasional yang benar-benar berlangsung, termasuk penerimaan bahan, pengolahan, pengemasan, penyimpanan, hingga distribusi atau penyajian.
+      - >-
+        Produsen, penyedia jasa boga, pengelola gudang, dan pelaku distribusi dapat memiliki titik risiko yang berbeda. Pendampingan memperhatikan kesiapan praktik higiene dan program prasyarat, lalu membantu tim menetapkan pengendalian, pemantauan, serta tindakan koreksi yang dapat dijalankan dan direkam oleh organisasi.
     source: audience
   - type: content-section
     component: deliverables-panel

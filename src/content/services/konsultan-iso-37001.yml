@@ -92,7 +92,7 @@ faq:
   - question: "Apakah pendampingan menjamin hasil audit sertifikasi?"
     answer: "Tidak. PEI Sinergi membantu organisasi membangun sistem dan mengevaluasi kesiapan. Keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T06:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -220,6 +220,11 @@ blocks:
     layout: wide
     title: "Untuk organisasi publik, swasta, dan nirlaba"
     intro: "ISO 37001 dapat diterapkan pada berbagai jenis organisasi. Fokus dan kedalaman pengendalian disesuaikan dengan konteks, aktivitas, hubungan bisnis, dan tingkat risiko penyuapan."
+    lead:
+      - >-
+        Paparan penyuapan tidak selalu muncul dalam bentuk transaksi langsung. Risiko dapat terkait dengan pengadaan, perizinan, penjualan, penggunaan agen atau perantara, pemberian hadiah dan jamuan, donasi, sponsor, maupun hubungan dengan mitra bisnis. Pemetaan perlu melihat proses, lokasi, transaksi, serta pihak yang berinteraksi dengan organisasi.
+      - >-
+        Hasil penilaian risiko menjadi dasar untuk menentukan uji tuntas dan pengendalian keuangan maupun non-keuangan yang proporsional. Organisasi juga perlu menetapkan tanggung jawab, saluran pelaporan, dan tindak lanjut yang dapat dievaluasi; penerapan sistem ini bukan jaminan bahwa seluruh risiko penyuapan atau pelanggaran hukum akan hilang.
     source: audience
   - type: content-section
     component: deliverables-panel

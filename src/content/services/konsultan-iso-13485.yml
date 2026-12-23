@@ -92,7 +92,7 @@ faq:
   - question: "Apakah sertifikasi ISO 13485 dijamin setelah pendampingan?"
     answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T06:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -222,6 +222,11 @@ blocks:
     layout: wide
     title: "Untuk organisasi dalam rantai pasok alat kesehatan"
     intro: "ISO 13485 relevan bagi organisasi dengan peran yang berbeda dalam siklus hidup alat kesehatan. Ruang lingkup dan persyaratan yang diterapkan perlu disesuaikan dengan aktivitas masing-masing."
+    lead:
+      - >-
+        Ruang lingkup Sistem Manajemen Mutu perlu mencerminkan peran organisasi dalam siklus hidup alat kesehatan. Produsen yang merancang produk memiliki pengendalian desain dan pengembangan, sedangkan importir, distributor, penyedia instalasi, atau penyedia servis perlu memusatkan perhatian pada proses yang berada dalam kendalinya serta kewajiban yang relevan dengan perannya.
+      - >-
+        Pengendalian pemasok dan proses yang dialihdayakan, identifikasi produk, ketertelusuran, penanganan keluhan, serta tindakan koreksi perlu saling terhubung. Pendampingan membantu menata proses dan dokumentasi tersebut sesuai jenis produk serta pasar tujuan, tanpa menggantikan pengujian teknis produk atau proses registrasi dan persetujuan regulator.
     source: audience
   - type: content-section
     component: deliverables-panel
