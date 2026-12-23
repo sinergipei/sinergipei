@@ -26,6 +26,11 @@ const graph = createPageGraph({
   siteLanguage: siteIdentity.language,
   organization: siteIdentity.organization,
   page: { ...entry.data },
+  breadcrumbs: [
+    { name: 'Beranda', path: '/' },
+    { name: 'Jadwal', path: '/schedules/' },
+    { name: entry.data.title, path: entry.data.path },
+  ],
 });
 ---
 <BaseLayout title={entry.data.title} description={entry.data.metaDescription} canonicalPath={entry.data.path} lang={entry.data.lang} navigationItems={nav.items} navigationLabel={nav.ariaLabel} skipToContentLabel={siteIdentity.navigation.skipToContentLabel} footer={footer} graph={graph}>

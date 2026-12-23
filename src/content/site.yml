@@ -9,6 +9,12 @@ contact:
   phoneE164: "+6281183396807"
   phoneHref: "tel:+6281183396807"
   whatsappHref: "https://wa.me/6281183396807"
+address:
+  streetAddress: "Wisma GKBI Lt. 39, Jl. Jend. Sudirman No. 28"
+  addressLocality: "Jakarta Pusat"
+  addressRegion: "DKI Jakarta"
+  postalCode: "10210"
+  addressCountry: "ID"
 navigation:
   ariaLabel: Navigasi utama
   skipToContentLabel: Lewati ke konten utama

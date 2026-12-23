@@ -11,7 +11,7 @@ export function toListingCards(entries, kind, { includeDraft = false } = {}) {
       eyebrow: data.standard?.code ?? data.serviceType ?? data.programType ?? null,
       meta: data.dateLabel ?? data.duration ?? null,
       image: data.featuredImage?.src
-        ? { src: data.featuredImage.src, alt: data.featuredImage.alt ?? '' }
+        ? { src: data.featuredImage.src, alt: data.featuredImage.alt?.trim() || data.title }
         : null,
     }));
 }

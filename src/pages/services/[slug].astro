@@ -29,17 +29,25 @@ const schedules = await getCollection('schedules');
 const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })), includeDraftServices: import.meta.env.DEV });
 const footer = prepareFooterData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })), currentServiceId: entry.data.id, relatedServiceIds: entry.data.relatedServiceIds ?? [] });
 const hero = entry.data.blocks.find((block) => block.type === 'hero');
+const heroWithFeaturedImage = hero && !hero.image?.src && entry.data.featuredImage?.src
+  ? { ...hero, image: entry.data.featuredImage }
+  : hero;
 const graph = entry.data.draft ? null : createPageGraph({
   siteUrl: Astro.site!.toString(),
   siteName: siteIdentity.brandName,
   siteLanguage: siteIdentity.language,
   organization: siteIdentity.organization,
   page: { ...entry.data },
+  breadcrumbs: [
+    { name: 'Beranda', path: '/' },
+    { name: 'Layanan', path: '/services/' },
+    { name: entry.data.title, path: entry.data.path },
+  ],
 });
 ---
 <BaseLayout title={entry.data.title} siteName={siteIdentity.siteName} description={entry.data.metaDescription} canonicalPath={entry.data.path} lang={entry.data.lang} navigationItems={nav.items} navigationLabel={nav.ariaLabel} skipToContentLabel={siteIdentity.navigation.skipToContentLabel} footer={footer} graph={graph} noindex={entry.data.draft} visualTheme={entry.data.id === 9001 ? 'service-blue' : undefined}>
   <PageShell entryId={entry.data.id} kind="service">
-    {hero && (hero.component === 'split-hero' ? <SplitHero block={hero} /> : hero.component === 'editorial-hero' ? <EditorialHero block={hero} /> : hero.component === 'visual-hero' ? <VisualHero block={hero} /> : <SharedHero block={hero} />)}
+    {heroWithFeaturedImage && (heroWithFeaturedImage.component === 'split-hero' ? <SplitHero block={heroWithFeaturedImage} /> : heroWithFeaturedImage.component === 'editorial-hero' ? <EditorialHero block={heroWithFeaturedImage} /> : heroWithFeaturedImage.component === 'visual-hero' ? <VisualHero block={heroWithFeaturedImage} /> : <SharedHero block={heroWithFeaturedImage} />)}
     <BlockRenderer
       blocks={entry.data.blocks}
       detailActionLabel={siteIdentity.cards.detailActionLabel}

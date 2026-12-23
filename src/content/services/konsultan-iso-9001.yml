@@ -46,7 +46,9 @@ process:
   - "Pendampingan penerapan serta penguatan kompetensi tim."
   - "Audit internal, tinjauan manajemen, dan tindak lanjut."
   - "Persiapan menghadapi audit sertifikasi oleh lembaga independen."
-featuredImage: null
+featuredImage:
+  src: /images/hero/konsultan-iso-beranda.webp
+  alt: "Ilustrasi pendampingan ISO 9001 untuk membangun dan menerapkan Sistem Manajemen Mutu."
 author: "PEI Sinergi"
 tags:
   - "Konsultan ISO 9001"

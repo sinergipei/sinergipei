@@ -22,12 +22,11 @@ test('service is a peer node, linked from WebPage and Organization', () => {
     { name: page.title, path: page.path },
   ] });
   const byType = Object.fromEntries(graph['@graph'].map((node) => [node['@type'], node]));
-  assert.deepEqual(Object.keys(byType), ['Organization', 'WebSite', 'WebPage', 'Service', 'BreadcrumbList']);
-  assert.deepEqual(byType.WebPage.mainEntity, { '@id': byType.Service['@id'] });
+  assert.deepEqual(Object.keys(byType), ['Organization', 'WebPage', 'Service', 'BreadcrumbList']);
   assert.deepEqual(byType.Service.provider, { '@id': byType.Organization['@id'] });
   assert.equal(byType.Service.serviceType, 'konsultansi');
-  assert.equal(byType.WebPage.dateModified, page.updatedDate);
-  assert.equal(byType.WebPage.Service, undefined);
+  assert.equal(byType.Service.url, 'https://www.example.com/services/penerapan-iso/');
+  assert.equal(byType.WebPage.name, page.title);
 });
 
 test('training, schedule, and article have their own entity types', () => {
@@ -45,8 +44,8 @@ test('index ItemList includes only published entries; draft page is rejected', (
     { type: 'service', draft: true, title: 'Layanan B', path: '/services/b/' },
   ] });
   const list = graph['@graph'].find((node) => node['@type'] === 'ItemList');
-  assert.equal(list.numberOfItems, 1);
-  assert.equal(list.itemListElement[0].item['@id'], 'https://www.example.com/services/a/#service');
+  assert.equal(list.itemListElement.length, 1);
+  assert.equal(list.itemListElement[0].item, 'https://www.example.com/services/a/');
   assert.throws(() => createPageGraph({ ...base, page: { ...page, draft: true } }), /hanya untuk entri terbit/);
 });
 

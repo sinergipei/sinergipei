@@ -27,6 +27,10 @@ const graph = published ? createPageGraph({
   siteLanguage: siteIdentity.language,
   organization: siteIdentity.organization,
   page: { ...page.data, type: 'page' },
+  breadcrumbs: [
+    { name: 'Beranda', path: '/' },
+    { name: page.data.title, path: page.data.path },
+  ],
   listedEntries: entries.map((e) => ({ ...e.data })),
 }) : null;
 ---

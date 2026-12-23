@@ -427,6 +427,7 @@ const schedules = defineCollection({
   schema: withDateOrder(z.strictObject({
     ...baseMeta,
     type: z.literal('schedule'),
+    featuredImage: imageValue,
     trainingId: idNumber.nullable(),
     publisherId: idNumber.nullable(),
     batchNo: z.string().min(1).nullable(),

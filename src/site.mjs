@@ -40,8 +40,19 @@ for (const [group, keys] of Object.entries({
   }
 }
 
+const address = data.address
+  ? {
+      '@type': 'PostalAddress',
+      streetAddress: data.address.streetAddress,
+      addressLocality: data.address.addressLocality,
+      addressRegion: data.address.addressRegion,
+      postalCode: data.address.postalCode,
+      addressCountry: data.address.addressCountry,
+    }
+  : null;
+
 /** Global copy and identity come from site.yml; components receive them as props. */
 export const siteIdentity = {
   ...data,
-  organization: { name: data.legalName, telephone: data.contact.phoneE164 },
+  organization: { name: data.legalName, telephone: data.contact.phoneE164, ...(address ? { address } : {}) },
 };

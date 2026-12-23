@@ -10,6 +10,9 @@ batchNo: null
 title: "[Judul jadwal pelatihan]"
 description: "[Ringkasan tanggal, program, dan lokasi setelah terverifikasi]"
 metaDescription: "[Deskripsi jadwal untuk hasil pencarian]"
+featuredImage:
+  src: null
+  alt: null
 startDate: null
 endDate: null
 timezone: Asia/Jakarta
