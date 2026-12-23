@@ -94,11 +94,20 @@ const { items, variant = 'default' } = Astro.props;
     display: grid;
     gap: .4rem;
     margin: .8rem 0 0;
-    padding-left: 1.15rem;
+    padding-left: 1.5rem;
+    list-style: disc outside;
     color: var(--md-sys-color-on-surface, #291d18);
   }
 
-  .scope-card__points li { padding-left: .2rem; }
+  .scope-card__points li {
+    display: list-item;
+    padding-left: .2rem;
+  }
+
+  .scope-card__points li::marker {
+    color: var(--brand-contrast, #0f4c81);
+    font-size: 1em;
+  }
 
   .scope-cards--compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.25rem; }
   .scope-cards--compact .scope-card { grid-template-columns: 2.25rem minmax(0, 1fr); gap: .75rem; padding-block: 1rem; }
