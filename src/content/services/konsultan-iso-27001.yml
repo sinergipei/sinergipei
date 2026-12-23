@@ -1,0 +1,319 @@
+schemaVersion: 1
+type: service
+id: 27001
+slug: konsultan-iso-27001
+path: /services/konsultan-iso-27001/
+lang: id
+translationKey: service-konsultan-iso-27001
+title: "Konsultan ISO 27001"
+intro: "PEI Sinergi mendampingi organisasi membangun, menerapkan, dan mengevaluasi Sistem Manajemen Keamanan Informasi berdasarkan ISO/IEC 27001:2022."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Keamanan Informasi ISO/IEC 27001."
+metaDescription: "Konsultan ISO 27001 untuk pendampingan ISMS berbasis risiko, penilaian risiko keamanan informasi, Statement of Applicability, dan persiapan audit independen."
+excerpt: "Pendampingan Sistem Manajemen Keamanan Informasi untuk mengelola risiko, melindungi kerahasiaan, integritas, dan ketersediaan informasi, serta memperkuat kepercayaan pihak berkepentingan."
+serviceType: konsultansi sistem manajemen keamanan informasi
+standard:
+  code: "ISO/IEC 27001"
+  edition: "2022 + Amd 1:2024"
+  title: "Information security, cybersecurity and privacy protection — Information security management systems — Requirements"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Perusahaan teknologi informasi, pengembang perangkat lunak, dan penyedia layanan digital"
+  - "Penyedia layanan cloud, data center, hosting, dan managed services"
+  - "Organisasi keuangan, asuransi, dan layanan profesional"
+  - "Fasilitas kesehatan, pendidikan, dan organisasi yang mengelola data sensitif"
+  - "Perusahaan manufaktur, logistik, dan organisasi dengan rantai pasok informasi"
+  - "Instansi dan organisasi publik yang perlu mengelola keamanan informasi"
+  - "Organisasi yang memproses atau menyimpan informasi pelanggan dan pihak ketiga"
+scope:
+  included:
+    - "Analisis konteks organisasi, kebutuhan pihak berkepentingan, isu relevan, dan ruang lingkup Sistem Manajemen Keamanan Informasi (SMKI/ISMS)."
+    - "Pemetaan aset dan informasi, proses bisnis, alur informasi, peran, serta tanggung jawab keamanan informasi."
+    - "Penyusunan atau penyesuaian metodologi, kriteria, dan proses penilaian risiko keamanan informasi."
+    - "Penentuan opsi perlakuan risiko, kontrol yang diperlukan, rencana perlakuan risiko, dan Statement of Applicability (SoA)."
+    - "Pemetaan kebijakan, prosedur, kompetensi, kesadaran, komunikasi, serta pengendalian operasional sesuai kebutuhan."
+    - "Peninjauan kontrol organisasi, personel, fisik, dan teknologi berdasarkan risiko serta ruang lingkup ISMS."
+    - "Pendampingan pemantauan, evaluasi, audit internal, tinjauan manajemen, penanganan ketidaksesuaian, dan perbaikan."
+    - "Analisis kesenjangan dan persiapan organisasi menghadapi audit sertifikasi independen bila memilih sertifikasi."
+  excluded:
+    - "Penerbitan sertifikat ISO, pelaksanaan audit sertifikasi, atau keputusan sertifikasi."
+    - "Jaminan bahwa organisasi pasti memperoleh sertifikat atau bebas dari seluruh insiden keamanan informasi."
+    - "Penetration testing, vulnerability assessment teknis, digital forensics, atau investigasi insiden siber."
+    - "Operasi Security Operations Center (SOC), pemantauan keamanan 24/7, atau layanan managed security."
+    - "Pengadaan, konfigurasi, dan implementasi perangkat keras atau perangkat lunak keamanan TI."
+    - "Opini hukum atau jaminan kepatuhan terhadap seluruh peraturan privasi, perlindungan data, dan keamanan siber."
+deliverables:
+  - "Hasil analisis kesenjangan dan rencana kerja penerapan ISMS."
+  - "Rancangan ruang lingkup ISMS, konteks organisasi, pihak berkepentingan, serta peran dan tanggung jawab."
+  - "Inventaris aset dan informasi serta kriteria penilaian risiko sesuai ruang lingkup."
+  - "Register risiko keamanan informasi dan rencana perlakuan risiko."
+  - "Statement of Applicability (SoA) yang memuat kontrol yang diperlukan, status penerapan, dan justifikasi yang relevan."
+  - "Kebijakan, prosedur, dan informasi terdokumentasi yang diperlukan sesuai konteks organisasi."
+  - "Rencana kompetensi, kesadaran, komunikasi, pemantauan, dan evaluasi kontrol."
+  - "Rencana audit internal, tinjauan manajemen, tindak lanjut, dan evaluasi kesiapan."
+process:
+  - "Diskusi kebutuhan, proses bisnis, jenis informasi, dan tujuan organisasi."
+  - "Penetapan konteks serta ruang lingkup Sistem Manajemen Keamanan Informasi."
+  - "Analisis kesenjangan terhadap ISO/IEC 27001:2022 beserta Amendment 1:2024."
+  - "Pemetaan aset, alur informasi, risiko, dan kebutuhan kontrol."
+  - "Perancangan perlakuan risiko, SoA, kebijakan, proses, dan dokumentasi."
+  - "Pendampingan penerapan, peningkatan kesadaran, serta pengumpulan bukti pelaksanaan."
+  - "Evaluasi kontrol, audit internal, tinjauan manajemen, dan perbaikan."
+  - "Persiapan organisasi menghadapi audit independen bila memilih sertifikasi."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO 27001"
+  - "ISO/IEC 27001:2022"
+  - "Sistem Manajemen Keamanan Informasi"
+  - "Information Security Management System"
+  - "ISMS"
+  - "Statement of Applicability"
+relatedServiceIds:
+  - 9001
+  - 14001
+  - 45001
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO/IEC 27001?"
+    answer: "ISO/IEC 27001 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Keamanan Informasi (ISMS). Standar ini membantu organisasi mengelola risiko keamanan informasi secara sistematis untuk menjaga kerahasiaan, integritas, dan ketersediaan informasi."
+  - question: "Edisi ISO 27001 apa yang menjadi acuan?"
+    answer: "Acuan yang digunakan adalah ISO/IEC 27001:2022 edisi ketiga, dengan Amendment 1:2024 tentang perubahan iklim. Amendment tersebut meminta organisasi menentukan apakah perubahan iklim merupakan isu yang relevan dalam konteks organisasi dan mempertimbangkan kebutuhan pihak berkepentingan terkait."
+  - question: "Apakah ISO 27001 hanya untuk perusahaan teknologi?"
+    answer: "Tidak. ISO/IEC 27001 dapat diterapkan oleh organisasi berbagai ukuran dan sektor. Ruang lingkupnya ditentukan berdasarkan proses, layanan, lokasi, informasi yang dikelola, kebutuhan pihak berkepentingan, serta risiko keamanan informasi organisasi."
+  - question: "Apakah seluruh kontrol Annex A wajib diterapkan?"
+    answer: "Tidak otomatis. Organisasi menentukan kontrol yang diperlukan berdasarkan penilaian risiko, kewajiban, dan kebutuhan yang relevan. Annex A digunakan sebagai referensi pembanding untuk memastikan tidak ada kontrol yang diperlukan terlewat. Alasan pemilihan dan status kontrol didokumentasikan dalam Statement of Applicability (SoA)."
+  - question: "Apa itu Statement of Applicability (SoA)?"
+    answer: "SoA adalah dokumen yang menjelaskan kontrol keamanan informasi yang diperlukan organisasi, alasan kontrol tersebut dipilih, status penerapannya, serta justifikasi untuk kontrol referensi Annex A yang dinilai tidak diperlukan. Isinya harus mencerminkan keputusan dan kondisi organisasi."
+  - question: "Apakah ISO 27001 sama dengan sertifikasi keamanan teknis atau penetration testing?"
+    answer: "Tidak. ISO/IEC 27001 berfokus pada sistem manajemen untuk mengelola risiko keamanan informasi. Penetration testing dan pengujian teknis dapat menjadi kegiatan pendukung berdasarkan kebutuhan, tetapi bukan pengganti penerapan ISMS."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 27001?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Audit sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
+  - question: "Apakah sertifikasi ISO 27001 dijamin setelah pendampingan?"
+    answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Konsultasi Sistem Manajemen Keamanan Informasi"
+  title: "Mulai dari risiko informasi yang perlu dikelola"
+  description: "Diskusikan jenis informasi, proses bisnis, ruang lingkup, dan kebutuhan pengamanan organisasi bersama tim PEI Sinergi untuk menentukan langkah pendampingan yang relevan."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2027001"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iso-27001
+    visualVariant: security
+    eyebrow: "Sistem Manajemen Keamanan Informasi"
+    title: "Konsultan"
+    titleAccent: "ISO 27001"
+    description: >-
+      Konsultan ISO 27001 adalah tenaga profesional yang mendampingi organisasi
+      dalam merancang, menerapkan, memelihara, dan meningkatkan Sistem Manajemen
+      Keamanan Informasi (ISMS) berdasarkan persyaratan ISO/IEC 27001, termasuk
+      membantu penilaian risiko, penentuan kontrol, penyusunan Statement of
+      Applicability (SoA), serta evaluasi efektivitas sistem.
+    descriptionSlides:
+      - >-
+        Pendampingan ISO 27001 membantu organisasi mengelola risiko keamanan
+        informasi secara sistematis, mulai dari pemetaan aset dan alur informasi,
+        penilaian risiko, perlakuan risiko, hingga pemantauan kontrol yang
+        diterapkan sesuai kebutuhan organisasi.
+      - >-
+        Sistem Manajemen Keamanan Informasi menghubungkan kebijakan, proses,
+        personel, lingkungan fisik, dan teknologi untuk menjaga kerahasiaan,
+        integritas, serta ketersediaan informasi dalam aktivitas organisasi.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual perlindungan informasi, risiko, dan kontrol keamanan"
+    primaryAction:
+      label: "Diskusikan kebutuhan keamanan informasi"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2027001"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-keamanan-informasi
+    title: "Informasi penting perlu dilindungi melalui sistem yang terkelola"
+    intro:
+      - "Informasi organisasi tersebar pada dokumen, aplikasi, perangkat, layanan cloud, komunikasi, personel, dan mitra kerja. Setiap alur dapat menghadirkan risiko yang berbeda."
+      - "Jika pengelolaan keamanan hanya bergantung pada perangkat atau kebiasaan individu, organisasi dapat kesulitan menentukan prioritas risiko, memastikan kontrol berjalan, dan mengevaluasi efektivitasnya."
+    variant: stacked
+    items:
+      - title: "Aset dan alur informasi belum terpetakan"
+        description: "Organisasi belum memiliki gambaran memadai tentang informasi yang dikelola, lokasi penyimpanan, pihak yang mengakses, serta proses yang bergantung padanya."
+      - title: "Risiko belum dinilai secara konsisten"
+        description: "Ancaman, kerentanan, dampak, dan kemungkinan kejadian belum dinilai dengan kriteria yang dipahami serta digunakan bersama."
+      - title: "Kontrol tidak selalu sesuai kebutuhan"
+        description: "Pengamanan diterapkan secara terpisah tanpa prioritas berbasis risiko, pemilik kontrol, dan evaluasi efektivitas yang jelas."
+      - title: "Tanggung jawab dan kesadaran belum merata"
+        description: "Kebijakan, kompetensi, pengelolaan akses, dan tanggung jawab keamanan belum terhubung dengan aktivitas sehari-hari."
+      - title: "Bukti penerapan sulit ditelusuri"
+        description: "Catatan pemantauan, insiden, evaluasi, audit, dan tindak lanjut belum terkumpul sebagai dasar keputusan manajemen."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-iso-27001
+    title: "Keamanan informasi dikelola dengan arah yang jelas"
+    description: "Pendampingan berfokus pada sistem yang sesuai konteks organisasi, bukan sekadar membuat daftar dokumen atau memasang perangkat."
+    variant: featured
+    items:
+      - eyebrow: "Risiko"
+        title: "Prioritas pengamanan lebih terarah"
+        description: "Organisasi memiliki dasar untuk mengenali risiko, menentukan perlakuan, dan menetapkan kontrol yang diperlukan."
+        detail: "Keputusan kontrol berangkat dari kebutuhan dan risiko."
+      - eyebrow: "Tata kelola"
+        title: "Peran dan tanggung jawab lebih jelas"
+        description: "Kebijakan, pemilik risiko, pemilik kontrol, dan tanggung jawab personel diselaraskan dengan proses organisasi."
+      - eyebrow: "Konsistensi"
+        title: "Kontrol dapat dipantau"
+        description: "Penerapan kontrol didukung proses, bukti, pemantauan, dan evaluasi yang terencana."
+      - eyebrow: "Kepercayaan"
+        title: "Kebutuhan pihak berkepentingan diperhatikan"
+        description: "Pengelolaan informasi menjadi lebih terstruktur untuk mendukung kebutuhan pelanggan, mitra, dan pihak berkepentingan lain."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iso-27001
+    layout: wide
+    title: "Mengenal ISO/IEC 27001:2022"
+    intro: "ISO/IEC 27001 menetapkan persyaratan Sistem Manajemen Keamanan Informasi. Kerangka ini membantu organisasi mengelola risiko terhadap informasi yang berada dalam ruang lingkup sistem melalui pendekatan yang terencana, diterapkan, dipantau, dan ditingkatkan."
+    source: standard
+    facts:
+      - id: edisi-acuan
+        label: "Edisi acuan"
+        text: "ISO/IEC 27001:2022 edisi ketiga, dengan Amendment 1:2024 tentang perubahan iklim."
+      - id: prinsip-keamanan
+        label: "Tujuan keamanan"
+        text: "Menjaga kerahasiaan, integritas, dan ketersediaan informasi melalui pengelolaan risiko."
+      - id: pendekatan
+        label: "Pendekatan"
+        text: "Sistem manajemen yang menghubungkan tata kelola, personel, proses, lingkungan fisik, dan teknologi."
+  - type: bento
+    component: bento-2x2-editorial
+    id: elemen-isms
+    eyebrow: "Elemen penerapan"
+    title: "Empat area yang saling terhubung"
+    description: "ISMS mengintegrasikan keputusan organisasi dan pengendalian yang diperlukan untuk mengelola risiko informasi."
+    items:
+      - eyebrow: "01 · Tata kelola"
+        title: "Arah dan tanggung jawab"
+        description: "Kebijakan, peran, ruang lingkup, dan dukungan pimpinan menjadi dasar pengelolaan keamanan."
+      - eyebrow: "02 · Risiko"
+        title: "Penilaian dan perlakuan"
+        description: "Risiko dianalisis dengan kriteria yang disepakati untuk menentukan prioritas serta perlakuan."
+      - eyebrow: "03 · Kontrol"
+        title: "Perlindungan sesuai kebutuhan"
+        description: "Kontrol organisasi, personel, fisik, dan teknologi dipilih sesuai risiko serta konteks."
+      - eyebrow: "04 · Evaluasi"
+        title: "Pemantauan dan perbaikan"
+        description: "Bukti penerapan, audit, tinjauan manajemen, dan tindak lanjut digunakan untuk meningkatkan sistem."
+  - type: content-section
+    component: audience-mosaic
+    id: target-pengguna-iso-27001
+    layout: wide
+    title: "Dapat diterapkan oleh organisasi lintas sektor"
+    intro: "Kebutuhan ISMS tidak terbatas pada perusahaan teknologi. Ruang lingkup ditentukan berdasarkan informasi yang dikelola, proses bisnis, layanan, lokasi, dan risiko organisasi."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-iso-27001
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat kerja disesuaikan dengan ruang lingkup serta risiko organisasi. Fokusnya adalah membantu kontrol benar-benar diterapkan dan dapat dievaluasi."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-isms
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan ditentukan berdasarkan kondisi awal, kebutuhan bisnis, dan hasil penilaian risiko keamanan informasi."
+    variant: default
+    items:
+      - category: "Konteks dan kepemimpinan"
+        title: "Menetapkan ruang lingkup ISMS"
+        description: "Meninjau isu organisasi, pihak berkepentingan, kebutuhan, ruang lingkup, kebijakan, dan tanggung jawab."
+        points:
+          - "Konteks dan pihak berkepentingan"
+          - "Ruang lingkup dan kebijakan ISMS"
+      - category: "Aset dan informasi"
+        title: "Memetakan informasi"
+        description: "Mengidentifikasi aset, pemilik, alur informasi, lokasi penyimpanan, dan proses yang perlu dilindungi."
+        points:
+          - "Inventaris dan klasifikasi informasi"
+          - "Peran serta tanggung jawab aset"
+      - category: "Penilaian risiko"
+        title: "Menentukan prioritas risiko"
+        description: "Menyusun kriteria, mengidentifikasi risiko, menilai dampak dan kemungkinan, serta menentukan prioritas."
+        points:
+          - "Metodologi dan kriteria risiko"
+          - "Register dan evaluasi risiko"
+      - category: "Perlakuan risiko"
+        title: "Memilih kontrol yang diperlukan"
+        description: "Menentukan opsi perlakuan, kontrol, rencana penerapan, serta pemetaan terhadap referensi Annex A."
+        points:
+          - "Risk treatment plan"
+          - "Statement of Applicability (SoA)"
+      - category: "Penerapan kontrol"
+        title: "Menguatkan pengendalian"
+        description: "Mendampingi kebijakan, prosedur, kesadaran, pengelolaan akses, keamanan fisik, dan kontrol teknologi sesuai ruang lingkup."
+        points:
+          - "Kontrol organisasi, personel, fisik, teknologi"
+          - "Kompetensi dan kesadaran"
+      - category: "Evaluasi dan peningkatan"
+        title: "Menilai efektivitas ISMS"
+        description: "Mendukung pemantauan, audit internal, tinjauan manajemen, penanganan ketidaksesuaian, dan perbaikan."
+        points:
+          - "Pemantauan dan evaluasi kontrol"
+          - "Audit, tinjauan, dan tindak lanjut"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iso-27001
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan ruang lingkup"
+        description: "Memahami proses bisnis, informasi yang dikelola, layanan, lokasi, pihak berkepentingan, dan tujuan organisasi."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau kondisi awal terhadap persyaratan ISO/IEC 27001:2022 dan Amendment 1:2024."
+      - title: "Pemetaan aset dan penilaian risiko"
+        description: "Mendampingi inventarisasi informasi, penetapan kriteria, identifikasi risiko, dan evaluasi prioritas."
+      - title: "Perancangan perlakuan risiko dan SoA"
+        description: "Membantu menentukan kontrol yang diperlukan, membandingkannya dengan Annex A, dan menyusun rencana perlakuan serta SoA."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung kebijakan, prosedur, kompetensi, kesadaran, komunikasi, dan penerapan kontrol sesuai ruang lingkup."
+      - title: "Evaluasi dan perbaikan"
+        description: "Mendampingi pemantauan, audit internal, tinjauan manajemen, penanganan temuan, dan evaluasi efektivitas."
+      - title: "Persiapan audit independen"
+        description: "Membantu organisasi meninjau kesiapan sebelum audit oleh lembaga sertifikasi independen bila memilih sertifikasi."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-27001
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO/IEC 27001?"
+        answer: "ISO/IEC 27001 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Keamanan Informasi untuk membantu organisasi mengelola risiko terhadap informasi."
+      - question: "Edisi apa yang digunakan sebagai acuan?"
+        answer: "Acuan yang digunakan adalah ISO/IEC 27001:2022 dengan Amendment 1:2024 tentang perubahan iklim. Kebutuhan penerapan perlu ditinjau sesuai konteks dan ruang lingkup organisasi."
+      - question: "Apakah semua kontrol Annex A harus diterapkan?"
+        answer: "Tidak otomatis. Organisasi menentukan kontrol yang diperlukan berdasarkan penilaian risiko dan kebutuhan yang relevan. Annex A digunakan sebagai referensi pembanding, sedangkan keputusan dan justifikasinya didokumentasikan dalam SoA."
+      - question: "Apakah ISO 27001 hanya berfokus pada teknologi?"
+        answer: "Tidak. ISMS mencakup tata kelola, personel, proses, keamanan fisik, dan teknologi. Pengendalian dipilih berdasarkan risiko serta kebutuhan organisasi."
+      - question: "Apakah PEI Sinergi melakukan penetration testing?"
+        answer: "Pendampingan ISO 27001 berfokus pada sistem manajemen dan pengelolaan risiko. Penetration testing, vulnerability assessment teknis, dan layanan keamanan terkelola bukan bagian dari ruang lingkup pendampingan ini."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 27001?"
+        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Audit dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi independen."
+      - question: "Apakah sertifikasi ISO 27001 dijamin setelah pendampingan?"
+        answer: "Tidak. PEI Sinergi membantu organisasi membangun dan mengevaluasi sistem. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
