@@ -22,8 +22,25 @@ test('footer props come from site.yml and published collection entries', () => {
   assert.deepEqual(props.services.map((item) => item.id), [3]);
 });
 
-test('navigation label and visible items come from YAML', () => {
-  const props = prepareNavigationData({ site: siteIdentity, pageEntries });
+test('navigation includes the services entry and only published service links by default', () => {
+  const props = prepareNavigationData({ site: siteIdentity, pageEntries, serviceEntries });
   assert.equal(props.ariaLabel, siteIdentity.navigation.ariaLabel);
-  assert.deepEqual(props.items, [{ key: 'home', label: 'Beranda', href: '/' }]);
+  assert.deepEqual(props.items, [
+    { key: 'home', label: 'Beranda', href: '/' },
+    {
+      key: 'services',
+      label: 'Layanan',
+      href: '/services/',
+      children: [{ label: 'Pendampingan ISO', href: '/services/pendampingan-iso/' }],
+    },
+  ]);
+});
+
+test('navigation can include draft service links in local previews', () => {
+  const props = prepareNavigationData({ site: siteIdentity, pageEntries, serviceEntries, includeDraftServices: true });
+  const services = props.items.find((item) => item.key === 'services');
+  assert.deepEqual(services.children.map((item) => item.href), [
+    '/services/draft/',
+    '/services/pendampingan-iso/',
+  ]);
 });
