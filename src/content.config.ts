@@ -78,6 +78,18 @@ const paragraphContent = z.strictObject({
 
 const contentItem = z.discriminatedUnion('type', [paragraphContent]);
 
+const paragraphBlock = z.strictObject({
+  type: z.literal('paragraph'),
+  component: z.literal('rich-paragraph'),
+  ...blockBase,
+  text: z.string().min(1).optional(),
+  segments: z.array(paragraphSegment).min(1).optional(),
+}).superRefine((value, ctx) => {
+  if (!value.text && !value.segments?.length) {
+    ctx.addIssue({ code: 'custom', message: 'Paragraf harus memiliki text atau segments.' });
+  }
+});
+
 const faqItem = z.strictObject({
   question: z.string().min(1),
   answer: z.string().min(1),
@@ -241,6 +253,7 @@ const blockSchema = z.discriminatedUnion('type', [
   problemsBlock,
   listingBlock,
   contentSectionBlock,
+  paragraphBlock,
   howtoBlock,
   faqBlock,
   ctaBlock,
