@@ -199,7 +199,7 @@ blocks:
         text: "IATF 16949:2016, edisi pertama, diterbitkan 1 Oktober 2016."
       - id: aturan-skema
         label: "Aturan sertifikasi"
-        text: "IATF Rules edisi ke-6 berlaku sejak 1 Januari 2025; aturan ini berbeda dari edisi standar IATF 16949."
+        text: "IATF Rules edisi ke-6 berlaku sejak 1 Januari 2025; aturan ini berbeda dari edisi standar IATF 16949. Proses revisi standar Revision 2 telah diumumkan pada Oktober 2024."
       - id: fokus
         label: "Fokus"
         text: "Konsistensi produk dan proses, pencegahan cacat, pengurangan variasi, CSR, dan peningkatan berkelanjutan."
@@ -307,7 +307,7 @@ blocks:
       - question: "Apa itu IATF 16949?"
         answer: "IATF 16949 adalah standar sistem manajemen mutu untuk industri otomotif yang menetapkan persyaratan khusus sektor otomotif dan diterapkan bersama ISO 9001:2015."
       - question: "Apa edisi IATF 16949 yang menjadi acuan?"
-        answer: "Publikasi resmi IATF mencantumkan IATF 16949:2016 sebagai standar yang tersedia. Organisasi juga perlu memperhatikan Sanctioned Interpretations, FAQ, CSR, dan publikasi pendukung terbaru."
+        answer: "Publikasi resmi IATF masih mencantumkan IATF 16949:2016; proses revisi Revision 2 telah diumumkan, tetapi edisi pengganti belum tercantum sebagai publikasi standar. Organisasi perlu memeriksa SI, FAQ, CSR pelanggan, dan publikasi pendukung terbaru."
       - question: "Apakah IATF 16949 sama dengan ISO 9001?"
         answer: "Tidak. IATF 16949 dibangun di atas ISO 9001:2015 dan menambahkan persyaratan khusus industri otomotif. Penerapan perlu mempertimbangkan keduanya serta CSR pelanggan yang relevan."
       - question: "Siapa yang dapat disertifikasi IATF 16949?"
