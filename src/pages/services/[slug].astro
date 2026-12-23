@@ -5,6 +5,8 @@ import PageShell from '../../components/PageShell.astro';
 import SharedHero from '../../components/SharedHero.astro';
 import BlockRenderer from '../../components/BlockRenderer.astro';
 import LayoutContainer from '../../components/LayoutContainer.astro';
+import SectionShell from '../../components/SectionShell.astro';
+import CTA from '../../components/CTA.astro';
 import { siteIdentity } from '../../site.mjs';
 import { prepareNavigationData } from '../../lib/navigation-data.mjs';
 import { prepareFooterData } from '../../lib/footer-data.mjs';
@@ -39,5 +41,12 @@ const graph = entry.data.draft ? null : createPageGraph({
       detailActionLabel={siteIdentity.cards.detailActionLabel}
       collections={{ services: toListingCards(services, 'service'), schedules: toListingCards(schedules, 'schedule') }}
     />
+    {entry.data.cta?.enabled !== false && entry.data.cta && (
+      <SectionShell id="cta-halaman" kind="cta">
+        <LayoutContainer size="wide">
+          <CTA {...entry.data.cta} />
+        </LayoutContainer>
+      </SectionShell>
+    )}
   </PageShell>
 </BaseLayout>
