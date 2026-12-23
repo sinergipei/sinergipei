@@ -1,0 +1,105 @@
+---
+export interface ProblemItem {
+  title: string;
+  description: string;
+}
+
+interface Props {
+  intro?: string | null;
+  items: ProblemItem[];
+}
+
+const { intro, items } = Astro.props;
+---
+
+<div class="problem-section">
+  <div class="problem-section__lead">
+    <span class="problem-section__marker" aria-hidden="true">!</span>
+    {intro && <p class="problem-section__intro">{intro}</p>}
+  </div>
+  <ul class="problem-section__list">
+    {items.map((item, index) => (
+      <li class="problem-section__item">
+        <span class="problem-section__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+        <div>
+          <h3 class="problem-section__title">{item.title}</h3>
+          <p class="problem-section__description">{item.description}</p>
+        </div>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .problem-section {
+    display: grid;
+    grid-template-columns: minmax(13rem, .8fr) minmax(0, 1.5fr);
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: start;
+  }
+
+  .problem-section__lead {
+    position: sticky;
+    top: 7rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .problem-section__marker {
+    display: grid;
+    flex: 0 0 2.75rem;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border-radius: var(--radius-md, 1rem);
+    background: var(--brand-contrast-deep, #0b355b);
+    color: #fff;
+    font-size: 1.35rem;
+    font-weight: 800;
+  }
+
+  .problem-section__intro {
+    margin: 0;
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+
+  .problem-section__list {
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+  }
+
+  .problem-section__item {
+    display: grid;
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+    gap: 1rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+  }
+
+  .problem-section__number {
+    padding-top: .2rem;
+    color: var(--brand-orange-deep, #9a3412);
+    font-size: .8rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .problem-section__title { margin: 0; font-size: 1.15rem; line-height: 1.35; }
+  .problem-section__description {
+    margin: .45rem 0 0;
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+    line-height: 1.65;
+  }
+
+  @media (max-width: 767px) {
+    .problem-section { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+    .problem-section__lead { position: static; }
+  }
+</style>
