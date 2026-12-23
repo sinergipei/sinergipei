@@ -5,7 +5,7 @@ interface Props { block: HeroBlock }
 const { block } = Astro.props;
 const headingId = `${block.id}-heading`;
 ---
-<section id={block.id} class="split-hero" aria-labelledby={headingId}>
+<section id={block.id} class:list={["split-hero", block.visualVariant === "environmental" && "split-hero--environmental"]} aria-labelledby={headingId}>
   <div class="split-hero__inner">
     <div class="split-hero__copy">
       <h1 id={headingId}>{block.title}{block.titleAccent && <> <em>{block.titleAccent}</em></>}</h1>
