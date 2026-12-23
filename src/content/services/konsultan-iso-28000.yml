@@ -1,0 +1,323 @@
+schemaVersion: 1
+type: service
+id: 28000
+slug: konsultan-iso-28000
+path: /services/konsultan-iso-28000/
+lang: id
+translationKey: service-konsultan-iso-28000
+title: "Konsultan ISO 28000"
+intro: "PEI Sinergi mendampingi organisasi membangun dan menerapkan Sistem Manajemen Keamanan yang mempertimbangkan konteks organisasi, risiko keamanan, aktivitas internal dan eksternal, serta ketergantungan dalam rantai pasok."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Keamanan berdasarkan ISO 28000:2022 beserta Amendment 1:2024."
+metaDescription: "Konsultan ISO 28000:2022 untuk pendampingan sistem manajemen keamanan: analisis kesenjangan, risiko keamanan, rantai pasok, rencana keamanan, dokumentasi, audit internal, dan kesiapan sertifikasi."
+excerpt: "Pendampingan sistem manajemen keamanan untuk membantu organisasi mengelola risiko dan menjaga kesinambungan aktivitas serta rantai pasok."
+serviceType: konsultansi sistem manajemen keamanan
+standard:
+  code: "ISO 28000"
+  edition: "2022 + Amd 1:2024"
+  title: "Security and resilience — Security management systems — Requirements"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Perusahaan manufaktur dengan jaringan pemasok, fasilitas, dan distribusi"
+  - "Perusahaan logistik, pergudangan, ekspedisi, dan operator transportasi"
+  - "Pelabuhan, terminal, bandara, dan operator infrastruktur"
+  - "Importir, eksportir, distributor, dan perusahaan perdagangan"
+  - "Organisasi energi, utilitas, dan pengelola fasilitas penting"
+  - "Badan publik dan organisasi lain yang perlu mengelola risiko keamanan aktivitas serta rantai pasok"
+scope:
+  included:
+    - "Analisis konteks organisasi, pihak berkepentingan, aktivitas internal dan eksternal, serta ruang lingkup sistem manajemen keamanan."
+    - "Analisis kesenjangan terhadap ISO 28000:2022 beserta Amendment 1:2024 dan penetapan prioritas penerapan."
+    - "Pemetaan lingkungan keamanan, dependensi dan interdependensi, serta hubungan organisasi dengan rantai pasok."
+    - "Pendampingan identifikasi, analisis, evaluasi, dan penanganan risiko keamanan sesuai konteks organisasi."
+    - "Pendampingan kebijakan, sasaran, peran, tanggung jawab, strategi, proses, dan pengendalian keamanan."
+    - "Penyusunan atau penyesuaian prosedur, rencana keamanan, dokumentasi, dan rekaman penerapan."
+    - "Pendampingan pemantauan kinerja, evaluasi kepatuhan, audit internal, dan tinjauan manajemen."
+    - "Evaluasi kesiapan organisasi untuk menghadapi audit sertifikasi oleh lembaga sertifikasi independen."
+  excluded:
+    - "Penerbitan sertifikat ISO 28000, pelaksanaan audit sertifikasi, atau keputusan sertifikasi."
+    - "Jaminan kelulusan audit sertifikasi, bebas insiden, keamanan absolut, atau penghapusan seluruh risiko."
+    - "Pemberian status Authorized Economic Operator (AEO), izin, persetujuan, atau pengakuan regulator."
+    - "Pengambilalihan tanggung jawab pimpinan, fungsi keamanan, pengamanan operasional, atau kewajiban hukum organisasi."
+    - "Pelaksanaan investigasi, penegakan hukum, pengamanan fisik, atau operasi pengawalan sebagai bagian otomatis dari konsultansi."
+    - "Pengujian penetrasi, audit keamanan siber khusus, atau penilaian ancaman spesialis di luar ruang lingkup yang disepakati."
+    - "Jaminan bahwa seluruh pemasok atau mitra eksternal akan memenuhi persyaratan keamanan organisasi."
+deliverables:
+  - "Laporan analisis kesenjangan ISO 28000:2022 beserta Amendment 1:2024 dan rekomendasi prioritas penerapan."
+  - "Pemetaan konteks, pihak berkepentingan, aktivitas, ruang lingkup, dan hubungan rantai pasok."
+  - "Pemetaan lingkungan keamanan, dependensi, risiko, peluang, serta kewajiban kepatuhan yang relevan."
+  - "Rancangan kebijakan, sasaran, struktur peran, dan tata kelola sistem manajemen keamanan."
+  - "Kerangka strategi, proses, pengendalian, dan rencana keamanan sesuai kebutuhan organisasi."
+  - "Dokumentasi prosedur, instruksi, formulir, dan rekaman sistem manajemen keamanan."
+  - "Indikator pemantauan dan evaluasi kinerja sistem manajemen keamanan."
+  - "Rencana audit internal, bahan tinjauan manajemen, dan daftar kesiapan audit sertifikasi."
+process:
+  - "Diskusi kebutuhan, aktivitas organisasi, lingkungan keamanan, dan tujuan penerapan."
+  - "Penentuan ruang lingkup serta analisis kesenjangan terhadap ISO 28000:2022 dan Amendment 1:2024."
+  - "Pemetaan pihak berkepentingan, rantai pasok, dependensi, kewajiban kepatuhan, dan risiko keamanan."
+  - "Penyusunan atau penyesuaian kebijakan, sasaran, peran, strategi, dan rencana keamanan."
+  - "Pengembangan dokumentasi serta pengendalian proses dan aktivitas yang relevan."
+  - "Pendampingan penerapan dan pemantauan efektivitas sistem manajemen keamanan."
+  - "Evaluasi melalui audit internal, tinjauan manajemen, dan tindakan perbaikan."
+  - "Persiapan organisasi menghadapi audit sertifikasi oleh lembaga sertifikasi independen."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO 28000"
+  - "ISO 28000:2022"
+  - "ISO 28000 Amendment 1:2024"
+  - "Security Management System"
+  - "Sistem Manajemen Keamanan"
+  - "Keamanan Rantai Pasok"
+  - "Supply Chain Security"
+relatedServiceIds:
+  - 27001
+  - 55001
+  - 9001
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO 28000?"
+    answer: "ISO 28000 adalah standar internasional yang menetapkan persyaratan sistem manajemen keamanan, termasuk aspek yang relevan dengan rantai pasok. Standar ini membantu organisasi mengelola keamanan secara sistematis sesuai konteks dan aktivitasnya."
+  - question: "Edisi ISO 28000 apa yang menjadi acuan saat ini?"
+    answer: "Acuan yang diterbitkan saat ini adalah ISO 28000:2022 edisi kedua, beserta Amendment 1:2024 tentang perubahan terkait aksi iklim. Amendemen tersebut melengkapi standar dan bukan edisi baru."
+  - question: "Apakah ISO 28000 hanya untuk perusahaan logistik dan pelayaran?"
+    answer: "Tidak. ISO 28000 dapat diterapkan oleh berbagai jenis dan ukuran organisasi, termasuk perusahaan komersial, instansi pemerintah, dan organisasi nirlaba. Standar ini tidak dibatasi pada satu sektor industri."
+  - question: "Apakah ISO 28000 hanya membahas keamanan rantai pasok?"
+    answer: "Tidak. Aspek rantai pasok termasuk dalam cakupannya, tetapi sistem manajemen keamanan dapat diterapkan pada aktivitas internal maupun eksternal organisasi dan pada berbagai tingkat sesuai ruang lingkup yang ditetapkan."
+  - question: "Apa perbedaan ISO 28000 dan ISO 28001?"
+    answer: "ISO 28000:2022 menetapkan persyaratan sistem manajemen keamanan secara holistik dan lintas sektor. ISO 28001:2007 merupakan standar terpisah yang berfokus pada praktik keamanan rantai pasok, penilaian keamanan, dan rencana keamanan. Keduanya bukan edisi yang saling menggantikan."
+  - question: "Apa yang perlu dipertimbangkan dalam penerapan ISO 28000?"
+    answer: "Organisasi perlu memahami konteks dan lingkungan keamanannya, hubungan serta ketergantungan rantai pasok, risiko keamanan, kewajiban kepatuhan, kecukupan pengendalian, proses, dan rencana keamanan yang mendukung tujuan organisasi."
+  - question: "Apakah ISO 28000 sama dengan ISO 27001?"
+    answer: "Tidak. ISO 28000 berfokus pada sistem manajemen keamanan secara luas, termasuk aspek rantai pasok dan aktivitas organisasi. ISO/IEC 27001 secara khusus menetapkan persyaratan Sistem Manajemen Keamanan Informasi."
+  - question: "Apakah ISO 28000 otomatis memberikan status AEO?"
+    answer: "Tidak. Penerapan atau sertifikasi ISO 28000 tidak otomatis memberikan status Authorized Economic Operator (AEO). Status tersebut mengikuti ketentuan dan proses penilaian otoritas kepabeanan yang berwenang."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 28000?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping sistem manajemen, bukan lembaga sertifikasi. Audit sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
+  - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat ISO 28000?"
+    answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan oleh lembaga sertifikasi independen berdasarkan hasil audit."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Sistem Manajemen Keamanan"
+  title: "Bangun sistem keamanan yang terarah dan terintegrasi"
+  description: "Diskusikan konteks organisasi, risiko keamanan, dan hubungan rantai pasok untuk menentukan kebutuhan pendampingan ISO 28000."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2028000"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iso-28000
+    eyebrow: "Sistem Manajemen Keamanan"
+    title: "Konsultan"
+    titleAccent: "ISO 28000"
+    description: >-
+      Konsultan ISO 28000 adalah tenaga profesional yang mendampingi organisasi
+      memahami persyaratan, membangun, menerapkan, dan mengevaluasi Sistem
+      Manajemen Keamanan berdasarkan ISO 28000:2022 beserta Amendment 1:2024,
+      dengan mempertimbangkan konteks organisasi, risiko keamanan, aktivitas,
+      serta hubungan dan ketergantungan dalam rantai pasok.
+    descriptionSlides:
+      - >-
+        Pendampingan membantu organisasi memetakan lingkungan keamanan,
+        pihak berkepentingan, dependensi rantai pasok, kewajiban kepatuhan,
+        serta risiko yang dapat memengaruhi tujuan dan aktivitas organisasi.
+      - >-
+        Sistem manajemen keamanan tidak terbatas pada logistik atau pelayaran.
+        ISO 28000 dapat diterapkan lintas sektor dan mencakup aktivitas
+        internal maupun eksternal sesuai ruang lingkup organisasi.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    visualVariant: security
+    mediaLabel: "Visual konseptual pengelolaan keamanan organisasi dan rantai pasok"
+    primaryAction:
+      label: "Diskusikan kebutuhan sistem keamanan"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2028000"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-sistem-manajemen-keamanan
+    title: "Keamanan organisasi perlu dikelola sebagai sebuah sistem"
+    intro:
+      - "Gangguan keamanan dapat berkaitan dengan fasilitas, proses, personel, informasi, pemasok, transportasi, dan hubungan dengan pihak eksternal."
+      - "Tanpa pendekatan yang terkoordinasi, organisasi dapat kesulitan memahami ketergantungan, menentukan prioritas risiko, serta memastikan pengendalian keamanan mendukung tujuan operasional."
+    variant: stacked
+    items:
+      - title: "Lingkungan keamanan belum dipahami menyeluruh"
+        description: "Perubahan ancaman, kondisi operasional, dan hubungan dengan pihak eksternal belum selalu menjadi pertimbangan bersama."
+      - title: "Ketergantungan rantai pasok belum terpetakan"
+        description: "Hubungan dengan pemasok, penyedia jasa, mitra, dan jalur distribusi dapat menimbulkan titik ketergantungan yang belum dikelola."
+      - title: "Risiko dan pengendalian berjalan terpisah"
+        description: "Penilaian risiko, prosedur keamanan, dan pengendalian operasional belum selalu terhubung dengan sasaran organisasi."
+      - title: "Tanggung jawab keamanan belum jelas"
+        description: "Peran, kewenangan, komunikasi, dan koordinasi antarbagian atau pihak eksternal belum selalu ditetapkan secara konsisten."
+      - title: "Evaluasi efektivitas belum terstruktur"
+        description: "Pemantauan, evaluasi kepatuhan, audit internal, dan tindak lanjut perbaikan belum menjadi siklus yang terintegrasi."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-iso-28000
+    title: "Pengelolaan keamanan lebih terarah dan terukur"
+    description: "Pendampingan membantu organisasi menyelaraskan konteks, risiko, pengendalian, dan evaluasi sistem manajemen keamanan."
+    variant: featured
+    items:
+      - eyebrow: "Konteks organisasi"
+        title: "Lingkungan keamanan lebih dipahami"
+        description: "Aktivitas, pihak berkepentingan, dan ketergantungan yang relevan dipetakan."
+        detail: "Ruang lingkup sistem disesuaikan dengan konteks dan tujuan organisasi."
+      - eyebrow: "Risiko dan pengendalian"
+        title: "Prioritas penanganan lebih jelas"
+        description: "Risiko keamanan menjadi dasar penentuan strategi, proses, dan pengendalian yang sesuai."
+      - eyebrow: "Rantai pasok"
+        title: "Hubungan eksternal lebih terkoordinasi"
+        description: "Dependensi pemasok, mitra, penyedia jasa, dan proses distribusi dipertimbangkan dalam sistem."
+      - eyebrow: "Evaluasi"
+        title: "Kinerja sistem dapat ditinjau"
+        description: "Pemantauan, audit internal, tinjauan manajemen, dan tindakan perbaikan mendukung peningkatan."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iso-28000
+    layout: wide
+    title: "Mengenal ISO 28000:2022"
+    intro: "ISO 28000:2022 menetapkan persyaratan Sistem Manajemen Keamanan, termasuk aspek yang relevan dengan rantai pasok. Standar ini menyediakan pendekatan holistik yang dapat digunakan berbagai jenis organisasi untuk menetapkan, menerapkan, memelihara, dan meningkatkan sistem manajemen keamanan."
+    source: standard
+    facts:
+      - id: edisi-acuan
+        label: "Edisi acuan"
+        text: "ISO 28000:2022 edisi kedua, beserta Amendment 1:2024 tentang perubahan terkait aksi iklim."
+      - id: ruang-lingkup
+        label: "Penerapan"
+        text: "Berbagai jenis dan ukuran organisasi; tidak dibatasi pada sektor industri tertentu dan dapat mencakup aktivitas internal maupun eksternal."
+      - id: fokus
+        label: "Fokus"
+        text: "Konteks keamanan, risiko, dependensi rantai pasok, kewajiban kepatuhan, strategi, proses, pengendalian, dan rencana keamanan."
+  - type: bento
+    component: bento-2x2-editorial
+    id: area-utama-sistem-manajemen-keamanan
+    eyebrow: "Fokus penerapan"
+    title: "Empat area yang menghubungkan keamanan dan aktivitas organisasi"
+    description: "Sistem manajemen keamanan membantu organisasi menyelaraskan pemahaman konteks, penanganan risiko, pengendalian, dan evaluasi."
+    items:
+      - eyebrow: "01 · Konteks"
+        title: "Pahami lingkungan keamanan"
+        description: "Petakan aktivitas, pihak berkepentingan, kondisi internal dan eksternal, serta ketergantungan yang relevan."
+      - eyebrow: "02 · Risiko"
+        title: "Tentukan prioritas penanganan"
+        description: "Identifikasi dan evaluasi risiko keamanan yang dapat memengaruhi tujuan serta aktivitas organisasi."
+      - eyebrow: "03 · Pengendalian"
+        title: "Selaraskan proses dan rencana"
+        description: "Kembangkan strategi, prosedur, pengendalian, dan rencana keamanan sesuai kebutuhan organisasi."
+      - eyebrow: "04 · Evaluasi"
+        title: "Pantau dan tingkatkan sistem"
+        description: "Gunakan pemantauan, evaluasi kepatuhan, audit internal, tinjauan manajemen, dan tindakan perbaikan."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-iso-28000
+    layout: wide
+    title: "Untuk organisasi lintas sektor"
+    intro: "ISO 28000 dapat digunakan oleh organisasi komersial, badan publik, dan organisasi nirlaba. Contoh sektor berikut bukan batas penerapan; ruang lingkup ditentukan berdasarkan konteks, aktivitas, hubungan eksternal, serta kebutuhan keamanan organisasi."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-iso-28000
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat kerja disesuaikan dengan ruang lingkup, risiko, aktivitas, serta kompleksitas hubungan rantai pasok organisasi. Hasil pendampingan bukan sertifikat, status AEO, atau keputusan regulator."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-iso-28000
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan disusun berdasarkan konteks organisasi, lingkungan keamanan, hubungan rantai pasok, serta risiko yang relevan."
+    variant: default
+    items:
+      - category: "Konteks dan kepemimpinan"
+        title: "Menetapkan arah sistem"
+        description: "Memahami konteks, pihak berkepentingan, ruang lingkup, kebijakan, sasaran, serta tanggung jawab."
+        points:
+          - "Konteks dan ruang lingkup sistem"
+          - "Kebijakan, sasaran, dan peran manajemen"
+      - category: "Lingkungan keamanan"
+        title: "Memetakan hubungan dan ketergantungan"
+        description: "Meninjau aktivitas internal dan eksternal, rantai pasok, dependensi, serta interdependensi."
+        points:
+          - "Pihak berkepentingan dan hubungan eksternal"
+          - "Pemetaan dependensi dan aktivitas kritis"
+      - category: "Risiko dan kepatuhan"
+        title: "Menentukan prioritas penanganan"
+        description: "Mengidentifikasi risiko keamanan dan kewajiban kepatuhan yang relevan dengan tujuan organisasi."
+        points:
+          - "Identifikasi dan evaluasi risiko keamanan"
+          - "Kewajiban hukum, regulasi, dan komitmen"
+      - category: "Strategi dan pengendalian"
+        title: "Membangun mekanisme keamanan"
+        description: "Mendampingi pengembangan strategi, proses, prosedur, pengendalian, dan rencana keamanan."
+        points:
+          - "Strategi dan prosedur keamanan"
+          - "Pengendalian proses dan penyedia eksternal"
+      - category: "Penerapan dan kompetensi"
+        title: "Menguatkan pelaksanaan sistem"
+        description: "Meninjau komunikasi, kompetensi, kesadaran, dokumentasi, serta pengendalian operasional."
+        points:
+          - "Peran, komunikasi, dan kompetensi"
+          - "Informasi terdokumentasi dan rekaman"
+      - category: "Kinerja dan peningkatan"
+        title: "Mengevaluasi efektivitas sistem"
+        description: "Membangun pemantauan, evaluasi kepatuhan, audit internal, tinjauan manajemen, dan tindakan perbaikan."
+        points:
+          - "Indikator kinerja dan evaluasi pengendalian"
+          - "Audit internal dan tinjauan manajemen"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iso-28000
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan konteks organisasi"
+        description: "Memahami aktivitas, fasilitas, hubungan eksternal, kebutuhan keamanan, dan tujuan penerapan."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau kondisi organisasi terhadap ISO 28000:2022 beserta Amendment 1:2024 dan menentukan prioritas."
+      - title: "Pemetaan lingkungan dan risiko keamanan"
+        description: "Mengidentifikasi pihak berkepentingan, dependensi rantai pasok, kewajiban kepatuhan, dan risiko yang relevan."
+      - title: "Penyusunan strategi dan pengendalian"
+        description: "Mendampingi penetapan kebijakan, sasaran, peran, proses, prosedur, dan rencana keamanan."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung penerapan pengendalian, dokumentasi, komunikasi, kompetensi, dan pemantauan sistem."
+      - title: "Audit internal dan tinjauan manajemen"
+        description: "Mengevaluasi kesesuaian dan efektivitas sistem serta mendampingi tindak lanjut perbaikan."
+      - title: "Persiapan audit sertifikasi"
+        description: "Meninjau kesiapan organisasi sebelum menghadapi audit oleh lembaga sertifikasi independen."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-28000
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO 28000?"
+        answer: "ISO 28000 adalah standar internasional yang menetapkan persyaratan sistem manajemen keamanan, termasuk aspek yang relevan dengan rantai pasok."
+      - question: "Apakah ISO 28000 hanya untuk perusahaan logistik?"
+        answer: "Tidak. Standar ini dapat diterapkan oleh berbagai jenis organisasi lintas sektor, termasuk perusahaan komersial, instansi pemerintah, dan organisasi nirlaba."
+      - question: "Apa perbedaan ISO 28000 dan ISO 28001?"
+        answer: "ISO 28000:2022 menetapkan persyaratan sistem manajemen keamanan secara luas. ISO 28001:2007 merupakan standar terpisah yang berfokus pada praktik, penilaian, dan rencana keamanan rantai pasok."
+      - question: "Apakah ISO 28000 sama dengan ISO 27001?"
+        answer: "Tidak. ISO 28000 membahas sistem manajemen keamanan secara luas, termasuk aspek rantai pasok. ISO/IEC 27001 secara khusus membahas Sistem Manajemen Keamanan Informasi."
+      - question: "Apakah ISO 28000 otomatis memberikan status AEO?"
+        answer: "Tidak. Status Authorized Economic Operator mengikuti ketentuan dan proses penilaian otoritas kepabeanan yang berwenang, bukan otomatis diperoleh melalui ISO 28000."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 28000?"
+        answer: "Tidak. PEI Sinergi menyediakan konsultasi dan pendampingan, bukan sertifikasi. Audit dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi independen."
+      - question: "Apakah pendampingan menjamin sertifikasi?"
+        answer: "Tidak. Pendampingan membantu organisasi membangun sistem dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan lembaga sertifikasi independen berdasarkan hasil audit."
