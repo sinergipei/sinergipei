@@ -32,7 +32,7 @@ const interval = block.descriptionInterval ?? 6500;
     document.querySelectorAll<HTMLElement>('[data-description-slideshow="true"]:not([data-initialized])').forEach((stack) => {
       stack.dataset.initialized = 'true';
       const slides = Array.from(stack.querySelectorAll<HTMLElement>('.split-hero__description'));
-      if (slides.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      if (slides.length < 2) return;
       const interval = Number(stack.dataset.interval) || 6500;
       const effect = stack.dataset.effect || 'fade';
       let activeIndex = 0;
