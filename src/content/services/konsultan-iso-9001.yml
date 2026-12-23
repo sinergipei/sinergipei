@@ -86,7 +86,7 @@ cta:
     href: "/services/"
 blocks:
   - type: hero
-    component: shared-hero
+    component: split-hero
     id: hero-konsultan-iso-9001
     eyebrow: "Sistem Manajemen Mutu • Edisi 2026"
     title: "Konsultan ISO 9001"
