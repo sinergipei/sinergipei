@@ -16,6 +16,7 @@ export interface HeroBlock {
   description: string;
   image?: { src: string | null; alt: string | null } | null;
   mediaLabel?: string | null;
+  visualVariant?: 'environmental' | null;
   art?: { label: string; title: string }[];
   primaryAction?: HeroAction | null;
   secondaryAction?: HeroAction | null;
