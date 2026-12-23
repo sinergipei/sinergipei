@@ -125,11 +125,13 @@ Integrasi:
 | Scope Cards | Ya | Belum; menunggu kontrak blok/kebutuhan konten | Default, Compact, Featured |
 | Problem Section | Ya | Belum; menunggu kontrak blok/kebutuhan konten | Split, Stacked |
 | Process Steps | Ya | Ya, untuk blok `howto` | Grid, Vertical |
+| CTA | Ya | Ya, untuk CTA inline dan field frontmatter halaman layanan | Primary, Split, Compact |
+| Rich Paragraph | Ya | Ya, untuk blok `paragraph` dan item paragraf editorial | Teks biasa dan segmen tautan |
 
 Base components sudah dibuat, tetapi belum seluruhnya divalidasi melalui build lokal dalam sesi ini. Pemilik repository menyampaikan bahwa build lokal sebelumnya lulus; setelah perubahan komponen ini, build/check perlu dijalankan kembali untuk memverifikasi integrasi terbaru.
 
 
-## 5. CTA
+## 7. CTA
 
 File: `src/components/CTA.astro`
 
@@ -141,7 +143,7 @@ Sumber data:
 
 Varian: `primary`, `split`, `compact`. Kedua mode memakai komponen yang sama.
 
-## 6. Rich Paragraph
+## 8. Rich Paragraph
 
 File: `src/components/RichParagraph.astro`
 
