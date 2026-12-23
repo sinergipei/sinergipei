@@ -190,7 +190,7 @@ for (const block of renderableBlocks) {
           <div class="block-faq">
             {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
             {Array.isArray(block.items) && block.items.length > 0 && (
-              <div class:list={['faq-list', `faq-list--${block.variant ?? 'default'}']} data-faq-variant={block.variant ?? 'default'}>
+              <div class:list={['faq-list', 'faq-list--' + (block.variant ?? 'default')]} data-faq-variant={block.variant ?? 'default'}>
                 {block.items.map((item: any, index: number) => (
                   <details class="faq-list__item" data-faq-item={index + 1}>
                     <summary class="faq-list__question">
