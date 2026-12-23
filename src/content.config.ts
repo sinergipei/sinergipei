@@ -129,7 +129,7 @@ const heroBlock = z.strictObject({
   descriptionInterval: z.number().int().min(4000).max(12000).optional(),
   image: imageValue.optional(),
   mediaLabel: z.string().min(1).nullable().optional(),
-  visualVariant: z.enum(['environmental', 'quality', 'safety']).nullable().optional(),
+  visualVariant: z.enum(['environmental', 'quality', 'safety', 'security']).nullable().optional(),
   art: z.array(z.strictObject({
     label: z.string().min(1),
     title: z.string().min(1),
@@ -142,6 +142,9 @@ const heroBlock = z.strictObject({
   }
   if (block.visualVariant === 'safety' && block.component !== 'split-hero') {
     ctx.addIssue({ code: 'custom', message: 'visualVariant safety hanya dapat digunakan oleh split-hero.', path: ['visualVariant'] });
+  }
+  if (block.visualVariant === 'security' && block.component !== 'split-hero') {
+    ctx.addIssue({ code: 'custom', message: 'visualVariant security hanya dapat digunakan oleh split-hero.', path: ['visualVariant'] });
   }
   const hasSlideshowSettings = Boolean(block.descriptionSlides?.length || block.descriptionEffect || block.descriptionInterval);
   if (hasSlideshowSettings && block.component !== 'split-hero') {
