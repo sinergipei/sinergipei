@@ -129,6 +129,22 @@ blocks:
         text: "ISO 9001:2026 adalah edisi keenam standar Sistem Manajemen Mutu. Standar ini menyediakan kerangka untuk menetapkan, menerapkan, memelihara, dan meningkatkan sistem manajemen mutu sesuai konteks organisasi."
       - type: paragraph
         text: "Edisi 2026 mempertahankan struktur utama sistem manajemen, dengan penjelasan yang diperjelas, perhatian lebih kuat pada kepemimpinan dan budaya mutu, serta kejelasan dalam menangani risiko dan peluang. Penerapannya perlu disesuaikan dengan ukuran, aktivitas, produk, jasa, dan kebutuhan organisasi."
+  - type: content-section
+    component: editorial-section
+    id: target-pengguna
+    layout: reading
+    title: "Siapa yang dapat menggunakan layanan ini?"
+    content:
+      - type: paragraph
+        text: "Pendampingan dapat disesuaikan untuk organisasi jasa, manufaktur, instansi publik, usaha kecil dan menengah, maupun perusahaan besar. Layanan juga relevan bagi organisasi yang baru membangun Sistem Manajemen Mutu atau sedang meninjau kembali penerapan ISO 9001:2015 menuju edisi 2026."
+  - type: content-section
+    component: editorial-section
+    id: hasil-pendampingan
+    layout: reading
+    title: "Hasil kerja yang disiapkan bersama"
+    content:
+      - type: paragraph
+        text: "Hasil pendampingan dapat mencakup analisis kesenjangan, rencana penerapan, peta proses, dokumentasi yang diperlukan, catatan evaluasi, serta persiapan audit internal dan tinjauan manajemen. Rincian disesuaikan dengan ruang lingkup dan kondisi organisasi."
   - type: scope
     component: scope-cards
     id: ruang-lingkup-pendampingan
