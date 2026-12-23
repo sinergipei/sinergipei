@@ -1,0 +1,325 @@
+schemaVersion: 1
+type: service
+id: 22000
+slug: konsultan-iso-22000
+path: /services/konsultan-iso-22000/
+lang: id
+translationKey: service-konsultan-iso-22000
+title: "Konsultan ISO 22000"
+intro: "PEI Sinergi mendampingi organisasi dalam membangun, menerapkan, dan mengevaluasi Sistem Manajemen Keamanan Pangan untuk mengendalikan bahaya di sepanjang proses dan rantai pangan."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Keamanan Pangan berdasarkan ISO 22000."
+metaDescription: "Konsultan ISO 22000 untuk pendampingan sistem manajemen keamanan pangan, analisis bahaya, HACCP, PRP, OPRP, CCP, ketertelusuran, dan persiapan audit independen."
+excerpt: "Pendampingan Sistem Manajemen Keamanan Pangan untuk mengenali bahaya, menetapkan pengendalian, memperkuat ketertelusuran, dan menjaga keamanan produk sepanjang rantai pangan."
+serviceType: konsultansi sistem manajemen keamanan pangan
+standard:
+  code: "ISO 22000"
+  edition: "2018 + Amd 1:2024"
+  title: "Food safety management systems — Requirements for any organization in the food chain"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Produsen dan pengolah makanan serta minuman"
+  - "Usaha pertanian, peternakan, perikanan, dan produksi primer"
+  - "Pabrik bahan baku, bahan tambahan pangan, dan bahan kemasan"
+  - "Perusahaan penyimpanan, pergudangan, transportasi, dan distribusi pangan"
+  - "Jasa boga, katering, restoran, hotel, dan penyedia makanan"
+  - "Ritel pangan dan organisasi yang menangani produk pangan"
+  - "Penyedia jasa pendukung rantai pangan yang relevan dengan keamanan pangan"
+scope:
+  included:
+    - "Analisis konteks organisasi, kebutuhan pihak berkepentingan, ruang lingkup, dan kebijakan Sistem Manajemen Keamanan Pangan (SMKP/FSMS)."
+    - "Pemetaan produk, bahan baku, bahan tambahan, kemasan, proses, alur proses, serta penggunaan produk yang dimaksudkan."
+    - "Pendampingan pembentukan tim keamanan pangan dan pengumpulan informasi dasar untuk analisis bahaya."
+    - "Identifikasi dan analisis bahaya keamanan pangan biologis, kimia, fisik, alergen, serta bahaya relevan lainnya."
+    - "Peninjauan program persyaratan dasar (PRP) dan penentuan tindakan pengendalian, termasuk OPRP dan CCP sesuai hasil analisis bahaya."
+    - "Penyusunan rencana pengendalian bahaya, pemantauan, tindakan koreksi, verifikasi, validasi, dan evaluasi."
+    - "Penguatan pengendalian pemasok, penerimaan bahan, penyimpanan, proses, transportasi, ketertelusuran, dan penarikan produk."
+    - "Pendampingan kompetensi, komunikasi, informasi terdokumentasi, audit internal, tinjauan manajemen, dan perbaikan."
+    - "Analisis kesenjangan dan persiapan organisasi menghadapi audit sertifikasi independen bila memilih sertifikasi."
+  excluded:
+    - "Penerbitan sertifikat ISO, pelaksanaan audit sertifikasi, atau keputusan sertifikasi."
+    - "Jaminan bahwa organisasi pasti memperoleh sertifikat atau bahwa produk bebas dari seluruh risiko keamanan pangan."
+    - "Pengujian laboratorium, pengambilan sampel resmi, atau penerbitan hasil uji."
+    - "Inspeksi resmi, persetujuan pemerintah, atau opini hukum atas seluruh ketentuan pangan."
+    - "Pelaksanaan operasional pengendalian hama, jasa kalibrasi, atau pemeliharaan fasilitas."
+    - "Desain dan rekayasa fasilitas, mesin, maupun lini produksi kecuali disepakati sebagai layanan terpisah."
+deliverables:
+  - "Hasil analisis kesenjangan dan rencana kerja penerapan FSMS."
+  - "Rancangan ruang lingkup, konteks, kebijakan, dan sasaran keamanan pangan."
+  - "Deskripsi produk, bahan, alur proses, dan informasi dasar untuk analisis bahaya."
+  - "Dokumen analisis bahaya dan dasar penentuan tindakan pengendalian."
+  - "Rancangan program PRP serta rencana pengendalian bahaya yang relevan, termasuk OPRP/CCP."
+  - "Prosedur pemantauan, tindakan koreksi, verifikasi, validasi, dan penanganan produk berpotensi tidak aman."
+  - "Mekanisme ketertelusuran, penarikan produk, komunikasi, dan pengendalian pemasok."
+  - "Rencana kompetensi, audit internal, tinjauan manajemen, dan tindak lanjut perbaikan."
+process:
+  - "Diskusi kebutuhan, jenis produk, aktivitas, fasilitas, proses, dan posisi organisasi dalam rantai pangan."
+  - "Analisis kesenjangan dan penetapan ruang lingkup Sistem Manajemen Keamanan Pangan."
+  - "Pemetaan produk, bahan, proses, alur proses, serta penggunaan yang dimaksudkan."
+  - "Identifikasi bahaya dan analisis risiko keamanan pangan bersama tim organisasi."
+  - "Peninjauan PRP dan penetapan tindakan pengendalian, termasuk OPRP dan CCP sesuai hasil analisis."
+  - "Penyusunan rencana pengendalian bahaya, prosedur, pemantauan, tindakan koreksi, dan verifikasi."
+  - "Pendampingan penerapan, komunikasi rantai pangan, ketertelusuran, dan kesiapsiagaan penarikan produk."
+  - "Evaluasi, audit internal, tinjauan manajemen, perbaikan, dan persiapan audit independen bila memilih sertifikasi."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO 22000"
+  - "ISO 22000:2018"
+  - "Sistem Manajemen Keamanan Pangan"
+  - "Food Safety Management System"
+  - "HACCP"
+  - "PRP"
+  - "OPRP"
+  - "CCP"
+relatedServiceIds:
+  - 9001
+  - 14001
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO 22000?"
+    answer: "ISO 22000 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Keamanan Pangan bagi organisasi yang terlibat dalam rantai pangan. Standar ini mengintegrasikan komunikasi interaktif, sistem manajemen, program persyaratan dasar, serta prinsip dan tahapan penerapan HACCP."
+  - question: "Edisi ISO 22000 apa yang menjadi acuan?"
+    answer: "Acuan standar terbit adalah ISO 22000:2018 dengan Amendment 1:2024 tentang perubahan iklim. Revisi berikutnya, ISO/DIS 22000, masih dalam tahap pengembangan dan belum menggantikan standar terbit."
+  - question: "Apakah ISO 22000 hanya untuk pabrik makanan?"
+    answer: "Tidak. ISO 22000 dapat diterapkan oleh organisasi dalam berbagai bagian rantai pangan, mulai dari produksi primer, pengolahan, pengemasan, penyimpanan, transportasi, distribusi, hingga penyajian dan layanan pangan. Ruang lingkup disesuaikan dengan aktivitas organisasi."
+  - question: "Apa hubungan ISO 22000 dengan HACCP?"
+    answer: "ISO 22000 mengintegrasikan prinsip dan tahapan penerapan HACCP ke dalam sistem manajemen keamanan pangan. HACCP merupakan bagian penting dari pengendalian bahaya, sedangkan ISO 22000 juga mencakup konteks organisasi, komunikasi, PRP, pengelolaan sistem, evaluasi, dan peningkatan."
+  - question: "Apa perbedaan PRP, OPRP, dan CCP?"
+    answer: "PRP merupakan program persyaratan dasar untuk menjaga lingkungan dan kondisi operasional yang higienis. OPRP adalah tindakan pengendalian yang ditetapkan melalui analisis bahaya untuk mencegah atau mengurangi bahaya signifikan ke tingkat yang dapat diterima. CCP adalah tahapan tempat pengendalian diterapkan dan batas kritis digunakan untuk mencegah atau mengurangi bahaya signifikan. Penetapannya harus didasarkan pada analisis bahaya organisasi."
+  - question: "Apakah semua organisasi harus memiliki CCP?"
+    answer: "Tidak selalu. Penentuan PRP, OPRP, dan CCP dilakukan berdasarkan karakteristik produk, proses, bahaya, serta hasil analisis bahaya. Organisasi tidak seharusnya menetapkan CCP hanya untuk memenuhi jumlah atau format tertentu."
+  - question: "Apakah ISO 22000 sama dengan sertifikasi HACCP?"
+    answer: "Tidak persis. HACCP adalah pendekatan sistematis untuk mengidentifikasi, mengevaluasi, dan mengendalikan bahaya keamanan pangan. ISO 22000 mengintegrasikan prinsip HACCP dalam sistem manajemen yang lebih luas. Skema sertifikasi atau persyaratan pelanggan lain perlu ditinjau secara terpisah."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 22000?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Audit sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
+  - question: "Apakah sertifikasi ISO 22000 dijamin setelah pendampingan?"
+    answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Konsultasi Sistem Manajemen Keamanan Pangan"
+  title: "Bangun pengendalian keamanan pangan yang terarah"
+  description: "Diskusikan jenis produk, proses, fasilitas, dan posisi organisasi dalam rantai pangan bersama tim PEI Sinergi untuk menentukan ruang lingkup pendampingan yang relevan."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2022000"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iso-22000
+    visualVariant: food-safety
+    eyebrow: "Sistem Manajemen Keamanan Pangan"
+    title: "Konsultan"
+    titleAccent: "ISO 22000"
+    description: >-
+      Konsultan ISO 22000 adalah tenaga profesional yang mendampingi organisasi
+      dalam merancang, menerapkan, memelihara, dan meningkatkan Sistem Manajemen
+      Keamanan Pangan berdasarkan persyaratan ISO 22000, termasuk membantu
+      analisis bahaya, penetapan tindakan pengendalian, penerapan PRP, OPRP,
+      CCP, serta evaluasi efektivitas sistem.
+    descriptionSlides:
+      - >-
+        Pendampingan ISO 22000 membantu organisasi mengelola bahaya keamanan
+        pangan dari bahan baku hingga produk diterima pelanggan, dengan
+        memperhatikan karakteristik produk, proses, fasilitas, dan posisi
+        organisasi dalam rantai pangan.
+      - >-
+        Sistem Manajemen Keamanan Pangan menghubungkan komunikasi, program
+        persyaratan dasar, analisis bahaya, tindakan pengendalian, ketertelusuran,
+        dan evaluasi agar keamanan pangan dikelola secara konsisten.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual keamanan pangan, proses higienis, dan pengendalian bahaya"
+    primaryAction:
+      label: "Diskusikan kebutuhan keamanan pangan"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2022000"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-keamanan-pangan
+    title: "Keamanan pangan perlu dijaga di setiap tahap proses"
+    intro:
+      - "Bahaya keamanan pangan dapat berasal dari bahan baku, formulasi, personel, peralatan, lingkungan, proses, penyimpanan, pengemasan, hingga distribusi."
+      - "Pengendalian yang terpisah-pisah dapat membuat organisasi sulit memastikan bahaya telah dianalisis, tindakan pengendalian berjalan, dan informasi dapat ditelusuri ketika terjadi penyimpangan."
+    variant: stacked
+    items:
+      - title: "Bahaya belum dianalisis menyeluruh"
+        description: "Bahaya biologis, kimia, fisik, alergen, dan bahaya relevan lainnya belum ditinjau secara sistematis pada setiap tahapan proses."
+      - title: "Program dasar belum konsisten"
+        description: "Praktik higiene, sanitasi, pengendalian hama, pemeliharaan, dan pengelolaan pemasok belum selalu diterapkan serta dievaluasi secara konsisten."
+      - title: "Tindakan pengendalian belum tepat"
+        description: "Organisasi belum memiliki dasar yang kuat untuk menentukan PRP, OPRP, CCP, pemantauan, dan tindakan ketika terjadi penyimpangan."
+      - title: "Ketertelusuran belum memadai"
+        description: "Informasi bahan, proses, lot, distribusi, dan pelanggan belum terhubung untuk mendukung penelusuran serta penarikan produk."
+      - title: "Komunikasi rantai pangan belum efektif"
+        description: "Informasi bahaya, spesifikasi, perubahan bahan, dan persyaratan pelanggan belum selalu diteruskan kepada pihak yang membutuhkan."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-iso-22000
+    title: "Pengendalian bahaya lebih terstruktur dan terukur"
+    description: "Pendampingan membantu organisasi membangun sistem yang sesuai dengan karakteristik produk, proses, dan risiko keamanan pangan."
+    variant: featured
+    items:
+      - eyebrow: "Pencegahan"
+        title: "Bahaya dikenali sejak awal"
+        description: "Analisis bahaya membantu organisasi memahami sumber bahaya dan menentukan tindakan pengendalian yang diperlukan."
+        detail: "Keputusan pengendalian berangkat dari analisis bahaya."
+      - eyebrow: "Konsistensi"
+        title: "Program dasar diperkuat"
+        description: "PRP, higiene, sanitasi, pemeliharaan, dan pengendalian operasional dihubungkan dengan aktivitas harian."
+      - eyebrow: "Ketertelusuran"
+        title: "Informasi produk lebih mudah ditelusuri"
+        description: "Mekanisme identifikasi, pencatatan, dan penarikan produk disiapkan sesuai kebutuhan organisasi."
+      - eyebrow: "Evaluasi"
+        title: "Efektivitas sistem dapat ditinjau"
+        description: "Pemantauan, verifikasi, audit internal, dan tinjauan manajemen menjadi dasar perbaikan."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iso-22000
+    layout: wide
+    title: "Mengenal ISO 22000:2018"
+    intro: "ISO 22000 menetapkan persyaratan Sistem Manajemen Keamanan Pangan bagi organisasi dalam rantai pangan. Standar ini mengintegrasikan komunikasi interaktif, sistem manajemen, program persyaratan dasar, serta prinsip dan tahapan penerapan HACCP."
+    source: standard
+    facts:
+      - id: edisi-acuan
+        label: "Edisi acuan"
+        text: "ISO 22000:2018, dilengkapi Amendment 1:2024 tentang perubahan iklim."
+      - id: cakupan
+        label: "Cakupan"
+        text: "Organisasi pada berbagai tahap rantai pangan, sesuai aktivitas dan ruang lingkup yang ditetapkan."
+      - id: pendekatan
+        label: "Pendekatan"
+        text: "Komunikasi interaktif, sistem manajemen, PRP, dan prinsip serta tahapan penerapan HACCP."
+  - type: bento
+    component: bento-2x2-editorial
+    id: elemen-fsms
+    eyebrow: "Elemen penerapan"
+    title: "Empat elemen yang saling terhubung"
+    description: "Sistem keamanan pangan menghubungkan komunikasi, kondisi operasional, analisis bahaya, dan evaluasi pengendalian."
+    items:
+      - eyebrow: "01 · Komunikasi"
+        title: "Informasi sepanjang rantai pangan"
+        description: "Pastikan informasi bahaya, produk, proses, dan persyaratan diteruskan kepada pihak yang relevan."
+      - eyebrow: "02 · Program dasar"
+        title: "Kondisi operasional higienis"
+        description: "Bangun PRP sesuai jenis aktivitas, fasilitas, produk, dan kebutuhan organisasi."
+      - eyebrow: "03 · Analisis bahaya"
+        title: "Tentukan tindakan pengendalian"
+        description: "Gunakan analisis bahaya untuk menentukan tindakan yang sesuai, termasuk PRP, OPRP, atau CCP."
+      - eyebrow: "04 · Evaluasi"
+        title: "Verifikasi dan tingkatkan"
+        description: "Pantau penerapan, verifikasi hasil, tangani penyimpangan, dan tingkatkan sistem."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-iso-22000
+    layout: wide
+    title: "Untuk organisasi di sepanjang rantai pangan"
+    intro: "Penerapan dapat disesuaikan dengan kegiatan produksi primer, pengolahan, pengemasan, penyimpanan, distribusi, hingga penyajian pangan."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-iso-22000
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat kerja disesuaikan dengan produk, proses, fasilitas, dan bahaya yang relevan. Tujuannya membantu pengendalian benar-benar diterapkan dan dapat dievaluasi."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-fsms
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan ditentukan berdasarkan jenis produk, alur proses, fasilitas, serta hasil analisis bahaya."
+    variant: default
+    items:
+      - category: "Konteks dan produk"
+        title: "Menetapkan ruang lingkup"
+        description: "Meninjau konteks organisasi, produk, penggunaan yang dimaksudkan, proses, dan pihak berkepentingan."
+        points:
+          - "Ruang lingkup FSMS"
+          - "Deskripsi produk dan proses"
+      - category: "Informasi proses"
+        title: "Memetakan alur pangan"
+        description: "Menyusun alur proses dan mengumpulkan informasi bahan, fasilitas, peralatan, serta kondisi operasional."
+        points:
+          - "Bahan baku dan kemasan"
+          - "Alur proses dan verifikasi lapangan"
+      - category: "Program dasar"
+        title: "Memperkuat PRP"
+        description: "Meninjau program higiene, sanitasi, pengendalian hama, pemeliharaan, pemasok, dan praktik operasional."
+        points:
+          - "Program persyaratan dasar"
+          - "Kebersihan dan kondisi fasilitas"
+      - category: "Analisis bahaya"
+        title: "Menentukan tindakan pengendalian"
+        description: "Menganalisis bahaya dan menetapkan tindakan pengendalian berdasarkan signifikansi serta kriteria yang sesuai."
+        points:
+          - "Analisis bahaya"
+          - "PRP, OPRP, dan CCP"
+      - category: "Operasional dan ketertelusuran"
+        title: "Menjaga kendali proses"
+        description: "Mendampingi pemantauan, tindakan koreksi, pengendalian produk tidak aman, ketertelusuran, dan penarikan."
+        points:
+          - "Pemantauan dan tindakan koreksi"
+          - "Ketertelusuran dan penarikan produk"
+      - category: "Evaluasi dan peningkatan"
+        title: "Menilai efektivitas FSMS"
+        description: "Mendukung verifikasi, validasi, audit internal, tinjauan manajemen, dan perbaikan sistem."
+        points:
+          - "Verifikasi dan evaluasi"
+          - "Audit, tinjauan, dan perbaikan"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iso-22000
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan ruang lingkup"
+        description: "Memahami produk, aktivitas, fasilitas, proses, pemasok, pelanggan, dan posisi organisasi dalam rantai pangan."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau sistem yang berjalan terhadap persyaratan ISO 22000:2018 beserta Amendment 1:2024."
+      - title: "Pemetaan produk dan proses"
+        description: "Mendampingi penyusunan deskripsi produk, penggunaan yang dimaksudkan, alur proses, dan informasi dasar."
+      - title: "Analisis bahaya"
+        description: "Mengidentifikasi bahaya dan mengevaluasi kebutuhan tindakan pengendalian bersama tim keamanan pangan."
+      - title: "Penetapan PRP, OPRP, dan CCP"
+        description: "Mendampingi peninjauan program dasar serta penentuan tindakan pengendalian berdasarkan hasil analisis."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung pemantauan, tindakan koreksi, ketertelusuran, komunikasi, dan pengendalian produk berpotensi tidak aman."
+      - title: "Evaluasi dan persiapan audit"
+        description: "Mendampingi verifikasi, audit internal, tinjauan manajemen, perbaikan, dan persiapan audit independen bila memilih sertifikasi."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-22000
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO 22000?"
+        answer: "ISO 22000 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Keamanan Pangan bagi organisasi dalam rantai pangan."
+      - question: "Edisi apa yang digunakan sebagai acuan?"
+        answer: "Acuan standar terbit adalah ISO 22000:2018 dengan Amendment 1:2024 tentang perubahan iklim. ISO/DIS 22000 masih dalam pengembangan dan belum menggantikan edisi terbit."
+      - question: "Apakah ISO 22000 hanya untuk pabrik makanan?"
+        answer: "Tidak. Standar ini dapat diterapkan oleh organisasi di berbagai tahap rantai pangan, termasuk produksi primer, pengolahan, pengemasan, penyimpanan, transportasi, distribusi, dan penyajian."
+      - question: "Apa hubungan ISO 22000 dengan HACCP?"
+        answer: "ISO 22000 mengintegrasikan prinsip dan tahapan penerapan HACCP ke dalam sistem manajemen yang lebih luas, termasuk komunikasi, PRP, pengelolaan sistem, evaluasi, dan peningkatan."
+      - question: "Apakah semua organisasi harus memiliki CCP?"
+        answer: "Tidak selalu. Penentuan PRP, OPRP, dan CCP didasarkan pada karakteristik produk, proses, bahaya, serta hasil analisis bahaya organisasi."
+      - question: "Apakah PEI Sinergi melakukan pengujian laboratorium?"
+        answer: "Pengujian laboratorium bukan bagian dari pendampingan sistem manajemen ini. Bila diperlukan, organisasi perlu menggunakan laboratorium yang sesuai dan kompeten."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 22000?"
+        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Audit dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi independen."
+      - question: "Apakah sertifikasi ISO 22000 dijamin setelah pendampingan?"
+        answer: "Tidak. PEI Sinergi membantu organisasi membangun dan mengevaluasi sistem. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
