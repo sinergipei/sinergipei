@@ -15,7 +15,7 @@ Tanggal: 22 Desember 2026
 - Daftar pasangan yang diizinkan berada di `src/content/block-components.ts`. Skema Zod (`src/content.config.ts`) dan renderer harus menolak pasangan yang tidak terdaftar. Renderer harus melempar galat yang menyebut file dan ID blok bila komponen tidak tersedia; jangan diam-diam menghilangkan blok.
 - `hero` selalu `component: shared-hero` agar tinggi dan lebar konsisten di semua halaman. Komponen ini sudah ada di `src/components/SharedHero.astro`.
 - `layout`/`variant` boleh mengatur susunan di dalam komponen yang sama, tetapi tidak boleh bertentangan dengan pasangan `type`/`component` yang diizinkan.
-- Blok isi sederhana di dalam `content-section`, misalnya `paragraph`, tidak perlu field `component` sendiri karena dirender oleh komponen bagian induknya.
+- Item isi sederhana di dalam `content-section`, misalnya `paragraph`, tidak perlu field `component` sendiri karena dirender oleh komponen bagian induknya. Registry `paragraph: rich-paragraph` disediakan untuk pemakaian mandiri di masa mendatang.
 
 Pasangan yang saat ini terdaftar di `src/content/block-components.ts`:
 
@@ -27,7 +27,8 @@ Pasangan yang saat ini terdaftar di `src/content/block-components.ts`:
 | `scope` | `scope-cards` | Cakupan pendampingan; varian melalui `variant`. |
 | `problems` | `problem-section` | Daftar tantangan; varian split/stacked. |
 | `listing` | `collection-listing` | Daftar entri koleksi terbit. |
-| `content-section` | `editorial-section`, `feature-list` | Bagian konten editorial/daftar fitur. |
+| `content-section` | `editorial-section`, `feature-list` | Bagian konten editorial/daftar fitur. Memuat paragraf sebagai item konten. |
+| `paragraph` | `rich-paragraph` | Paragraf mandiri dengan teks dan segmen tautan; dapat dipakai dalam blok konten yang mendukung item paragraf. |
 | `howto` | `numbered-steps` | Langkah/tahapan. |
 | `faq` | `faq-accordion` | Pertanyaan umum. |
 | `cta` | `call-to-action` | Ajakan tindakan akhir bagian. |
