@@ -46,8 +46,8 @@ const image = block.image?.src ? block.image : null;
   <div class="shared-hero__veil" aria-hidden="true"></div>
   <div class:list={['shared-hero__inner', block.art?.length === 3 && 'shared-hero__inner--art']}>
     <div class="shared-hero__copy">
-      {block.eyebrow && <p class="shared-hero__eyebrow">{block.eyebrow}</p>}
       <h1 id={headingId} class="shared-hero__title">{block.title}{block.titleAccent && <> <em>{block.titleAccent}</em></>}</h1>
+      {block.eyebrow && <p class="shared-hero__eyebrow">{block.eyebrow}</p>}
       <p class="shared-hero__description">{block.description}</p>
       {(block.primaryAction?.href || block.secondaryAction?.href) && (
         <div class="shared-hero__actions">
@@ -117,7 +117,7 @@ const image = block.image?.src ? block.image : null;
     padding-block: 5rem;
   }
 
-  .shared-hero__copy { max-width: 46rem; }
+  .shared-hero__copy { display: flex; flex-direction: column; max-width: 46rem; }
   .shared-hero__inner--art { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(2rem, 5vw, 6rem); }
   .shared-hero__inner--art .shared-hero__copy { max-width: 38rem; }
   .shared-hero__inner--art .shared-hero__title { font-size: clamp(3.4rem, 6vw, 6.7rem); line-height: .94; letter-spacing: -.07em; }
@@ -129,6 +129,8 @@ const image = block.image?.src ? block.image : null;
   .shared-hero__art-title { position: relative; z-index: 1; max-width: 10ch; margin-top: auto; font-size: clamp(1.6rem, 2.7vw, 3.1rem); font-weight: 780; line-height: 1; letter-spacing: -.055em; }
   .shared-hero__art-orb { position: absolute; right: -2rem; bottom: -2rem; width: 11rem; aspect-ratio: 1; border: 1px solid currentColor; border-radius: 50%; opacity: .23; box-shadow: 0 0 0 1.5rem transparent, 0 0 0 1.6rem currentColor, 0 0 0 3rem transparent, 0 0 0 3.1rem currentColor; }
   .shared-hero__eyebrow {
+    align-self: flex-start;
+    order: -1;
     display: inline-flex;
     align-items: center;
     gap: .5rem;

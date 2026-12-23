@@ -8,8 +8,8 @@ const headingId = `${block.id}-heading`;
 <section id={block.id} class="split-hero" aria-labelledby={headingId}>
   <div class="split-hero__inner">
     <div class="split-hero__copy">
-      {block.eyebrow && <p class="split-hero__eyebrow">{block.eyebrow}</p>}
       <h1 id={headingId}>{block.title}{block.titleAccent && <> <em>{block.titleAccent}</em></>}</h1>
+      {block.eyebrow && <p class="split-hero__eyebrow">{block.eyebrow}</p>}
       <p class="split-hero__description">{block.description}</p>
       {(block.primaryAction?.href || block.secondaryAction?.href) && <div class="split-hero__actions">
         {block.primaryAction?.href && <a class="split-hero__primary" href={block.primaryAction.href}>{block.primaryAction.label}</a>}
@@ -22,7 +22,7 @@ const headingId = `${block.id}-heading`;
 <style>
 .split-hero{position:relative;overflow:hidden;background:var(--md-sys-color-surface-container,#fff3e6);color:var(--md-sys-color-on-surface,#291d18)}
 .split-hero__inner{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(2rem,5vw,5.5rem);width:min(100%,var(--layout-wide));margin:auto;padding:clamp(4rem,8vw,7rem) var(--layout-gutter)}
-.split-hero__copy{max-width:43rem}.split-hero__eyebrow{display:inline-flex;margin:0 0 1.2rem;padding:.4rem .85rem;border-radius:999px;background:var(--brand-contrast-container);color:var(--brand-contrast);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.split-hero__copy{display:flex;flex-direction:column;max-width:43rem}.split-hero__eyebrow{align-self:flex-start;order:-1;display:inline-flex;margin:0 0 1.2rem;padding:.4rem .85rem;border-radius:999px;background:var(--brand-contrast-container);color:var(--brand-contrast);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .split-hero h1{max-width:16ch;margin:0;color:var(--brand-contrast-deep);font-size:clamp(3rem,5.5vw,5.5rem);font-weight:820;line-height:.98;letter-spacing:-.065em;text-wrap:balance}
 .split-hero h1 em{color:var(--brand-orange);font-style:normal}.split-hero__description{max-width:62ch;margin:1.5rem 0 0;font-size:clamp(1rem,1.3vw,1.18rem);line-height:1.7}
 .split-hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:2rem}.split-hero__primary,.split-hero__secondary{display:inline-flex;align-items:center;justify-content:center;min-height:2.9rem;text-decoration:none;font-weight:750}.split-hero__primary{padding:.7rem 1.25rem;border-radius:999px;background:var(--md-sys-color-primary);color:white}.split-hero__secondary{color:var(--brand-contrast-deep)}
