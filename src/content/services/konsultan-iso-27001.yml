@@ -96,7 +96,7 @@ faq:
   - question: "Apakah sertifikasi ISO 27001 dijamin setelah pendampingan?"
     answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T06:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -227,6 +227,11 @@ blocks:
     layout: wide
     title: "Dapat diterapkan oleh organisasi lintas sektor"
     intro: "Kebutuhan ISMS tidak terbatas pada perusahaan teknologi. Ruang lingkup ditentukan berdasarkan informasi yang dikelola, proses bisnis, layanan, lokasi, dan risiko organisasi."
+    lead:
+      - >-
+        Ruang lingkup Sistem Manajemen Keamanan Informasi tidak hanya berkaitan dengan departemen TI. Organisasi perlu melihat informasi yang dibuat, diterima, diproses, disimpan, dan dibagikan melalui proses bisnisnya, termasuk data pelanggan, dokumen operasional, layanan digital, infrastruktur, serta hubungan dengan penyedia eksternal. Karena itu, ISMS dapat dirancang untuk perusahaan teknologi maupun organisasi keuangan, kesehatan, pendidikan, manufaktur, logistik, dan layanan profesional.
+      - >-
+        Penilaian risiko menjadi dasar untuk menentukan bagaimana informasi dilindungi dari ancaman terhadap kerahasiaan, integritas, dan ketersediaannya. Hasilnya digunakan untuk memilih kontrol yang diperlukan, menyusun rencana perlakuan risiko, dan mendokumentasikan alasan penerapannya dalam Statement of Applicability (SoA). Pendampingan juga menghubungkan kebijakan, tanggung jawab personel, pengendalian fisik, dan pengamanan teknologi tanpa menganggap bahwa dokumen saja dapat menggantikan pengelolaan risiko yang berjalan.
     source: audience
   - type: content-section
     component: deliverables-panel

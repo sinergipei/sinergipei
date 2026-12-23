@@ -100,7 +100,7 @@ faq:
   - question: "Apakah sertifikasi ISO 22000 dijamin setelah pendampingan?"
     answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T06:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -231,6 +231,11 @@ blocks:
     layout: wide
     title: "Untuk organisasi di sepanjang rantai pangan"
     intro: "Penerapan dapat disesuaikan dengan kegiatan produksi primer, pengolahan, pengemasan, penyimpanan, distribusi, hingga penyajian pangan."
+    lead:
+      - >-
+        Keamanan pangan perlu dikelola sepanjang rantai pangan, bukan hanya di area produksi akhir. Kebutuhan setiap organisasi bergantung pada perannya, seperti produksi primer, pengolahan, pembuatan bahan atau kemasan, penyimpanan, transportasi, distribusi, jasa boga, maupun penyajian. Pemetaan produk, bahan, alur proses, pemasok, dan penggunaan produk membantu menetapkan batas sistem serta hubungan pengendalian antar-tahap yang dapat memengaruhi keamanan pangan.
+      - >-
+        Analisis bahaya menilai potensi bahaya biologis, kimia, fisik, alergen, dan bahaya relevan lainnya pada setiap tahapan proses. Berdasarkan hasil analisis tersebut, organisasi menetapkan program persyaratan dasar (PRP) dan menentukan tindakan pengendalian yang sesuai, termasuk OPRP atau CCP bila diperlukan. Pemantauan, tindakan koreksi, verifikasi, ketertelusuran, dan kesiapan penarikan produk kemudian perlu dijalankan sebagai satu rangkaian; pendampingan tidak menggantikan pengujian laboratorium atau keputusan sertifikasi.
     source: audience
   - type: content-section
     component: deliverables-panel

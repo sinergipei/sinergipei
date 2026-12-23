@@ -102,7 +102,7 @@ faq:
   - question: "Apakah PP 50 Tahun 2012 masih menjadi acuan?"
     answer: "JDIH Kementerian Ketenagakerjaan menampilkan PP 50 Tahun 2012 sebagai peraturan berstatus berlaku. UU Nomor 27 Tahun 2026 juga memuat ketentuan SMK3 dan mengamanatkan pengaturan lebih lanjut dengan Peraturan Pemerintah. Karena itu, perusahaan perlu memantau peraturan pelaksana terbaru dan meninjau kewajibannya secara berkala."
 pubDate: "2026-12-24T00:00:00Z"
-updatedDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T06:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -236,6 +236,11 @@ blocks:
     layout: wide
     title: "Untuk perusahaan dengan beragam aktivitas kerja"
     intro: "Pendampingan disesuaikan dengan sektor, lokasi, jumlah pekerja, proses, kontraktor, dan karakteristik bahaya serta risiko K3 perusahaan."
+    lead:
+      - >-
+        Karakteristik penerapan SMK3 perlu mengikuti profil perusahaan, mulai dari pekerjaan konstruksi dan proyek, kegiatan manufaktur, pertambangan, energi, hingga pengelolaan fasilitas. Jumlah pekerja, tingkat potensi bahaya, lokasi, penggunaan kontraktor, serta perubahan aktivitas menjadi bagian penting dalam menentukan ruang lingkup dan prioritas pendampingan. Dengan demikian, pemenuhan unsur SMK3 dibangun dari kondisi kerja yang nyata, bukan hanya dari daftar periksa yang seragam.
+      - >-
+        PP 50 Tahun 2012 menempatkan kebijakan, perencanaan, pelaksanaan, pemantauan dan evaluasi, serta peninjauan dan peningkatan sebagai satu siklus pengelolaan. Pendampingan membantu perusahaan menyiapkan bukti penerapan dan mengevaluasi kesenjangan terhadap kriteria yang relevan. Audit eksternal resmi dan keputusan hasil penilaian tetap menjadi kewenangan lembaga audit SMK3 sesuai ketentuan pemerintah.
     source: audience
   - type: content-section
     component: deliverables-panel
