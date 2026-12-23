@@ -140,6 +140,9 @@ const heroBlock = z.strictObject({
   if (block.visualVariant === 'environmental' && block.component !== 'split-hero') {
     ctx.addIssue({ code: 'custom', message: 'visualVariant environmental hanya dapat digunakan oleh split-hero.', path: ['visualVariant'] });
   }
+  if (block.visualVariant === 'safety' && block.component !== 'split-hero') {
+    ctx.addIssue({ code: 'custom', message: 'visualVariant safety hanya dapat digunakan oleh split-hero.', path: ['visualVariant'] });
+  }
   const hasSlideshowSettings = Boolean(block.descriptionSlides?.length || block.descriptionEffect || block.descriptionInterval);
   if (hasSlideshowSettings && block.component !== 'split-hero') {
     ctx.addIssue({ code: 'custom', message: 'Slideshow deskripsi hanya didukung oleh split-hero.', path: ['component'] });
