@@ -7,12 +7,13 @@ export interface ProblemItem {
 interface Props {
   intro?: string | null;
   items: ProblemItem[];
+  variant?: 'split' | 'stacked';
 }
 
-const { intro, items } = Astro.props;
+const { intro, items, variant = 'split' } = Astro.props;
 ---
 
-<div class="problem-section">
+<div class:list={["problem-section", `problem-section--${variant}`]}>
   <div class="problem-section__lead">
     <span class="problem-section__marker" aria-hidden="true">!</span>
     {intro && <p class="problem-section__intro">{intro}</p>}
@@ -82,6 +83,9 @@ const { intro, items } = Astro.props;
     padding: 1.25rem 0;
     border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
   }
+
+  .problem-section--stacked { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .problem-section--stacked .problem-section__lead { position: static; max-width: 52rem; }
 
   .problem-section__number {
     padding-top: .2rem;
