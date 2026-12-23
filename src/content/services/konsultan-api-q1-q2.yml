@@ -1,0 +1,322 @@
+schemaVersion: 1
+type: service
+id: 10012
+slug: konsultan-api-q1-q2
+path: /services/konsultan-api-q1-q2/
+lang: id
+translationKey: service-konsultan-api-q1-q2
+title: "Konsultan API Q1 & API Q2"
+intro: "PEI Sinergi mendampingi organisasi industri minyak dan gas bumi membangun serta menerapkan sistem manajemen mutu sesuai ruang lingkup API Specification Q1 atau API Specification Q2."
+description: "Konsultasi dan pendampingan penerapan API Spec Q1 dan API Spec Q2 untuk organisasi penyedia produk maupun layanan well-site di industri migas."
+metaDescription: "Konsultan API Q1 & API Q2 untuk analisis kesenjangan, sistem manajemen mutu, pengendalian proses, dokumentasi, audit internal, dan persiapan APIQR."
+excerpt: "Pendampingan sistem manajemen mutu untuk penyedia produk dan layanan well-site di industri minyak dan gas bumi."
+serviceType: konsultansi sistem manajemen mutu industri migas
+standard:
+  code: "API Specification Q1 & API Specification Q2"
+  edition: "Q1: 10th Edition; Q2: 3rd Edition"
+  title: "Quality Management System Requirements for Organizations Providing Products and Service Supply Organizations for the Petroleum and Natural Gas Industries"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Produsen peralatan, komponen, dan produk untuk industri minyak dan gas bumi"
+  - "Organisasi engineering, desain, dan realisasi produk terkait industri migas"
+  - "Penyedia proses terkait produk seperti welding, heat treatment, coating, inspection, dan testing"
+  - "Perusahaan repair, servicing, distribusi, dan logistik produk migas yang sesuai ruang lingkup API Q1"
+  - "Perusahaan penyedia layanan well-site untuk kegiatan well construction, intervention, production, dan abandonment"
+  - "Organisasi penyedia layanan upstream yang aktivitasnya sesuai ruang lingkup API Q2 edisi ketiga"
+scope:
+  included:
+    - "Diskusi aktivitas, output, pelanggan, ruang lingkup, dan tujuan organisasi untuk membantu menentukan spesifikasi API yang relevan."
+    - "Analisis kesenjangan terhadap API Spec Q1 edisi ke-10 beserta addenda dan errata yang berlaku, atau API Spec Q2 edisi ketiga."
+    - "Pemetaan proses, risiko, tanggung jawab, sumber daya, dan pengendalian mutu sesuai spesifikasi serta ruang lingkup organisasi."
+    - "Pendampingan pengembangan kebijakan, sasaran mutu, prosedur, instruksi kerja, formulir, dan rekaman."
+    - "Pendampingan pengendalian pemasok, proses eksternal, perubahan, ketidaksesuaian, dan tindakan korektif."
+    - "Pendampingan pengendalian realisasi produk atau pelaksanaan layanan well-site sesuai spesifikasi yang dipilih."
+    - "Pendampingan pemantauan kinerja, audit internal, tinjauan manajemen, dan evaluasi kesiapan APIQR."
+  excluded:
+    - "Penerbitan sertifikat API Q1/API Q2, sertifikat registrasi APIQR, atau lisensi API Monogram."
+    - "Pelaksanaan audit sertifikasi APIQR, audit API Monogram, atau keputusan registrasi dan lisensi."
+    - "Jaminan kelulusan audit, perolehan sertifikasi APIQR, lisensi API Monogram, atau penerimaan produk oleh pelanggan."
+    - "Penetapan otomatis bahwa semua perusahaan migas harus atau dapat menggunakan API Q1 maupun API Q2."
+    - "Anggapan bahwa pemenuhan API Q1 otomatis memberikan lisensi API Monogram."
+    - "Pengambilalihan tanggung jawab manajemen, pemilik proses, fungsi mutu, atau personel teknis organisasi."
+    - "Jaminan hasil kontrak, kinerja operasional, atau hasil bisnis tertentu."
+deliverables:
+  - "Ringkasan peninjauan awal ruang lingkup dan rekomendasi spesifikasi yang perlu dikaji lebih lanjut."
+  - "Laporan analisis kesenjangan terhadap edisi dan pembaruan API Q1 atau API Q2 yang relevan."
+  - "Pemetaan proses, risiko, tanggung jawab, dan pengendalian mutu."
+  - "Rancangan atau penyesuaian kebijakan, sasaran, prosedur, instruksi, formulir, dan rekaman."
+  - "Matriks pengendalian proses, pemasok, perubahan, ketidaksesuaian, dan tindakan korektif."
+  - "Perangkat pemantauan kinerja serta evaluasi efektivitas sistem manajemen mutu."
+  - "Rencana audit internal, bahan tinjauan manajemen, dan daftar evaluasi kesiapan APIQR."
+process:
+  - "Diskusi aktivitas, produk atau layanan, pelanggan, lokasi, dan tujuan organisasi."
+  - "Peninjauan ruang lingkup untuk membantu mengidentifikasi relevansi API Q1 atau API Q2."
+  - "Analisis kesenjangan terhadap spesifikasi beserta addenda dan errata yang berlaku."
+  - "Pemetaan proses, risiko, tanggung jawab, pemasok, dan pengendalian mutu."
+  - "Penyusunan atau penyesuaian dokumentasi serta perangkat pengendalian."
+  - "Pendampingan penerapan, pengembangan kompetensi, dan pemantauan kinerja."
+  - "Evaluasi melalui audit internal, tinjauan manajemen, dan tindakan korektif."
+  - "Persiapan organisasi untuk mengikuti proses audit APIQR sesuai ketentuan API."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan API Q1"
+  - "Konsultan API Q2"
+  - "API Specification Q1"
+  - "API Specification Q2"
+  - "API 10th Edition"
+  - "API Q2 3rd Edition"
+  - "APIQR"
+  - "Sistem Manajemen Mutu Industri Migas"
+relatedServiceIds:
+  - 9001
+  - 17025
+  - 13485
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu API Q1?"
+    answer: "API Specification Q1 adalah spesifikasi sistem manajemen mutu untuk organisasi yang menyediakan produk bagi industri minyak dan gas bumi. Edisi ke-10 juga mencakup sejumlah aktivitas terkait produk, seperti engineering dan desain, realisasi produk, proses khusus, inspeksi, pengujian, servicing, distribusi, dan logistik sesuai ruang lingkup spesifikasi."
+  - question: "Apa itu API Q2?"
+    answer: "API Specification Q2 adalah spesifikasi sistem manajemen mutu bagi organisasi penyedia layanan untuk industri petroleum dan natural gas. Edisi ketiga yang diterbitkan pada September 2026 memperjelas fokus pada penyedia layanan well-site yang berkaitan dengan well construction, intervention, production, dan abandonment."
+  - question: "Apa perbedaan API Q1 dan API Q2?"
+    answer: "API Q1 berfokus pada organisasi yang menyediakan produk dan aktivitas terkait produk untuk industri migas. API Q2 edisi ketiga berfokus lebih spesifik pada organisasi penyedia layanan well-site. Penentuan spesifikasi perlu mempertimbangkan output, aktivitas aktual, ruang lingkup, dan ketentuan API yang berlaku."
+  - question: "Edisi API Q1 apa yang menjadi acuan?"
+    answer: "API Q1 edisi ke-10 diterbitkan pada September 2023 dan efektif pada September 2024. Organisasi perlu memperhatikan pembaruan resmi API, termasuk Addendum 1 dan 2 serta errata yang berlaku."
+  - question: "Edisi API Q2 apa yang menjadi acuan?"
+    answer: "API Q2 edisi ketiga diumumkan pada 10 September 2026. Edisi ini memperjelas cakupan untuk organisasi penyedia layanan well-site. Organisasi perlu menggunakan publikasi resmi API terbaru untuk memastikan persyaratan yang berlaku."
+  - question: "Apakah API Q1 hanya untuk pabrik atau manufaktur?"
+    answer: "Tidak. API Q1 edisi ke-10 memperluas cakupan untuk organisasi yang menyediakan produk dan aktivitas terkait produk, termasuk sejumlah kegiatan engineering, realisasi produk, inspeksi, pengujian, servicing, distribusi, dan logistik sesuai ketentuan spesifikasi."
+  - question: "Apakah API Q2 berlaku untuk semua perusahaan jasa migas?"
+    answer: "Tidak otomatis. Edisi ketiga API Q2 memperjelas fokus pada organisasi penyedia layanan well-site terkait well construction, intervention, production, dan abandonment. Kesesuaian perlu ditinjau berdasarkan aktivitas dan ruang lingkup organisasi."
+  - question: "Apa perbedaan APIQR dan API Monogram?"
+    answer: "APIQR merupakan program API untuk registrasi atau sertifikasi sistem manajemen seperti API Q1 dan API Q2. API Monogram adalah program lisensi produk yang berbeda. Pemenuhan API Q1 tidak dengan sendirinya memberikan lisensi API Monogram."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat API Q1 atau API Q2?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping, bukan API atau APIQR. Audit dan keputusan registrasi atau sertifikasi dilakukan melalui program API yang berwenang."
+  - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikasi API?"
+    answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan registrasi atau sertifikasi ditetapkan oleh API melalui proses audit dan evaluasi program yang berlaku."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Sistem Manajemen Mutu Industri Migas"
+  title: "Siapkan sistem mutu sesuai aktivitas dan ruang lingkup bisnis migas"
+  description: "Diskusikan produk, layanan, proses, dan kebutuhan pelanggan untuk meninjau apakah API Q1 atau API Q2 relevan bagi organisasi."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20API%20Q1%20dan%20API%20Q2"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-api-q1-q2
+    eyebrow: "Sistem Manajemen Mutu Industri Migas"
+    title: "Konsultan"
+    titleAccent: "API Q1 & API Q2"
+    description: >-
+      Konsultan API Q1 & API Q2 adalah tenaga profesional yang mendampingi
+      organisasi memahami persyaratan, membangun, menerapkan, dan mengevaluasi
+      sistem manajemen mutu berdasarkan spesifikasi API yang sesuai dengan
+      aktivitas penyediaan produk atau layanan di industri minyak dan gas bumi.
+    descriptionSlides:
+      - >-
+        API Q1 ditujukan bagi organisasi penyedia produk dan aktivitas terkait
+        produk untuk industri migas, termasuk ruang lingkup engineering,
+        realisasi produk, inspeksi, pengujian, servicing, distribusi, dan
+        logistik sesuai spesifikasi.
+      - >-
+        API Q2 edisi ketiga berfokus pada organisasi penyedia layanan well-site
+        terkait well construction, intervention, production, dan abandonment.
+        Pemilihan spesifikasi perlu mengikuti aktivitas serta ruang lingkup
+        aktual organisasi.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual pengendalian mutu produk dan layanan industri migas"
+    primaryAction:
+      label: "Diskusikan kebutuhan API Q1 atau API Q2"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20API%20Q1%20dan%20API%20Q2"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-sistem-mutu-industri-migas
+    title: "Mutu produk dan layanan migas memerlukan pengendalian yang konsisten"
+    intro:
+      - "Persyaratan pelanggan, risiko operasional, ketertelusuran, kompetensi, pemasok, dan pengendalian proses saling memengaruhi kemampuan organisasi menyediakan produk atau layanan."
+      - "Sistem manajemen mutu perlu disesuaikan dengan karakter aktivitas. Kebutuhan organisasi penyedia produk tidak selalu sama dengan kebutuhan penyedia layanan well-site."
+    variant: stacked
+    items:
+      - title: "Spesifikasi yang tepat belum dipastikan"
+        description: "Organisasi perlu memahami perbedaan ruang lingkup API Q1 dan API Q2 sebelum menentukan pendekatan penerapan."
+      - title: "Pengendalian proses belum terintegrasi"
+        description: "Proses, risiko, pemasok, perubahan, inspeksi, pengujian, dan rekaman belum selalu dikelola dalam satu sistem."
+      - title: "Ketertelusuran dan bukti mutu belum konsisten"
+        description: "Informasi produk atau layanan, hasil pemeriksaan, persetujuan, dan rekaman proses perlu dikendalikan sesuai kebutuhan."
+      - title: "Kompetensi dan tanggung jawab perlu diperjelas"
+        description: "Personel, fungsi mutu, pemilik proses, dan penyedia eksternal memerlukan peran serta kompetensi yang sesuai."
+      - title: "Kesiapan audit belum dievaluasi"
+        description: "Audit internal, tinjauan manajemen, dan tindak lanjut ketidaksesuaian perlu menjadi bagian dari siklus evaluasi."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-api-q1-q2
+    title: "Sistem mutu disusun mengikuti karakter aktivitas"
+    description: "Pendampingan membantu organisasi menerjemahkan persyaratan spesifikasi API yang relevan menjadi proses, tanggung jawab, pengendalian, dan rekaman."
+    variant: featured
+    items:
+      - eyebrow: "Penentuan ruang lingkup"
+        title: "Spesifikasi dikaji sejak awal"
+        description: "Aktivitas, output, dan kebutuhan pelanggan ditinjau untuk membantu mengidentifikasi relevansi Q1 atau Q2."
+        detail: "Penetapan akhir ruang lingkup sertifikasi tetap mengikuti ketentuan API."
+      - eyebrow: "Pengendalian proses"
+        title: "Proses mutu lebih terstruktur"
+        description: "Risiko, pemasok, perubahan, pemeriksaan, dan bukti penerapan dihubungkan."
+      - eyebrow: "Konsistensi operasional"
+        title: "Tanggung jawab lebih jelas"
+        description: "Peran, kompetensi, prosedur, dan rekaman disesuaikan dengan aktivitas organisasi."
+      - eyebrow: "Evaluasi sistem"
+        title: "Kesiapan dapat ditinjau"
+        description: "Audit internal, tinjauan manajemen, dan tindakan korektif digunakan untuk mengevaluasi sistem."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-api-q1-q2
+    layout: wide
+    title: "Mengenal API Specification Q1 dan Q2"
+    intro: "API Specification Q1 dan Q2 adalah spesifikasi sistem manajemen mutu yang diterbitkan American Petroleum Institute untuk konteks industri petroleum dan natural gas. Keduanya memiliki sasaran organisasi dan ruang lingkup aktivitas yang berbeda."
+    source: standard
+    facts:
+      - id: api-q1
+        label: "API Q1"
+        text: "Edisi ke-10 untuk organisasi penyedia produk dan aktivitas terkait produk bagi industri minyak dan gas bumi; perhatikan addenda serta errata yang berlaku."
+      - id: api-q2
+        label: "API Q2"
+        text: "Edisi ketiga, diterbitkan September 2026, dengan fokus lebih spesifik pada organisasi penyedia layanan well-site."
+      - id: apiqr
+        label: "Program API"
+        text: "APIQR menangani registrasi/sertifikasi sistem manajemen; API Monogram merupakan program lisensi produk yang terpisah."
+  - type: bento
+    component: bento-2x2-editorial
+    id: area-penerapan-api-q1-q2
+    eyebrow: "Fokus pendampingan"
+    title: "Empat area untuk membangun sistem mutu yang dapat dievaluasi"
+    description: "Pendampingan menghubungkan pemahaman ruang lingkup dengan proses, pengendalian, dan evaluasi sistem."
+    items:
+      - eyebrow: "01 · Ruang lingkup"
+        title: "Pahami aktivitas dan output"
+        description: "Tinjau produk, layanan, lokasi, proses, pelanggan, dan spesifikasi yang relevan."
+      - eyebrow: "02 · Risiko dan proses"
+        title: "Petakan pengendalian mutu"
+        description: "Hubungkan risiko, tanggung jawab, pemasok, perubahan, dan proses operasional."
+      - eyebrow: "03 · Dokumentasi"
+        title: "Bangun bukti penerapan"
+        description: "Kembangkan prosedur, instruksi, formulir, dan rekaman sesuai kebutuhan sistem."
+      - eyebrow: "04 · Evaluasi"
+        title: "Pantau dan tingkatkan"
+        description: "Lakukan pemantauan, audit internal, tinjauan manajemen, dan tindakan korektif."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-api-q1-q2
+    layout: wide
+    title: "Untuk penyedia produk dan layanan industri migas"
+    intro: "API Q1 dan API Q2 tidak dipilih hanya berdasarkan label industri. Kesesuaian perlu ditinjau dari produk atau layanan yang disediakan, aktivitas aktual, lokasi, kebutuhan pelanggan, dan ruang lingkup program API."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-api-q1-q2
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat pengendalian disesuaikan dengan spesifikasi, aktivitas, risiko, dan kompleksitas organisasi. Hasil pendampingan bukan sertifikat APIQR atau lisensi API Monogram."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-api-q1-q2
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area kerja ditetapkan setelah meninjau spesifikasi yang relevan dan ruang lingkup aktivitas organisasi."
+    variant: default
+    items:
+      - category: "Penentuan spesifikasi"
+        title: "Meninjau relevansi Q1 atau Q2"
+        description: "Memahami output, aktivitas, pelanggan, dan batas sistem sebelum menyusun rencana penerapan."
+        points:
+          - "Pemetaan produk atau layanan"
+          - "Peninjauan ruang lingkup API yang relevan"
+      - category: "Kepemimpinan dan perencanaan"
+        title: "Menetapkan arah sistem mutu"
+        description: "Mendampingi kebijakan, sasaran, tanggung jawab, risiko, dan perencanaan mutu."
+        points:
+          - "Kebijakan, sasaran, dan peran"
+          - "Risiko serta rencana pengendalian"
+      - category: "Pengendalian proses"
+        title: "Mengendalikan aktivitas operasional"
+        description: "Meninjau proses penyediaan produk atau layanan sesuai karakteristik spesifikasi yang dipilih."
+        points:
+          - "Proses realisasi produk atau layanan"
+          - "Pengendalian perubahan dan proses eksternal"
+      - category: "Pemasok dan sumber daya"
+        title: "Mengelola dukungan operasional"
+        description: "Meninjau kompetensi, sumber daya, evaluasi pemasok, dan informasi terdokumentasi."
+        points:
+          - "Kompetensi dan tanggung jawab"
+          - "Pengendalian pemasok dan rekaman"
+      - category: "Pemeriksaan dan ketidaksesuaian"
+        title: "Menjaga bukti kesesuaian"
+        description: "Mendampingi pengendalian inspeksi, pengujian, penerimaan, ketidaksesuaian, dan tindakan korektif sesuai ruang lingkup."
+        points:
+          - "Pemeriksaan dan bukti penerimaan"
+          - "Ketidaksesuaian dan tindakan korektif"
+      - category: "Evaluasi dan peningkatan"
+        title: "Menilai efektivitas sistem"
+        description: "Menghubungkan pemantauan, audit internal, tinjauan manajemen, dan peningkatan."
+        points:
+          - "Indikator dan pemantauan kinerja"
+          - "Audit internal dan tinjauan manajemen"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-api-q1-q2
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi aktivitas dan kebutuhan"
+        description: "Memahami produk atau layanan, pelanggan, lokasi, proses, serta tujuan organisasi."
+      - title: "Peninjauan ruang lingkup"
+        description: "Mengkaji apakah API Q1 atau API Q2 relevan berdasarkan aktivitas dan ketentuan API yang berlaku."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau kondisi sistem terhadap edisi, addenda, dan errata spesifikasi yang dipilih."
+      - title: "Penyusunan sistem dan dokumentasi"
+        description: "Mendampingi pengembangan kebijakan, proses, prosedur, instruksi, formulir, dan rekaman."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung pengendalian proses, kompetensi, pemasok, pemantauan, dan tindak lanjut."
+      - title: "Audit internal dan tinjauan manajemen"
+        description: "Mengevaluasi kesesuaian serta efektivitas sistem dan menindaklanjuti temuan."
+      - title: "Persiapan proses APIQR"
+        description: "Membantu organisasi meninjau kesiapan sebelum mengikuti proses audit dan evaluasi oleh API."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-api-q1-q2
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu API Q1?"
+        answer: "API Q1 adalah spesifikasi sistem manajemen mutu bagi organisasi penyedia produk untuk industri minyak dan gas bumi, termasuk sejumlah aktivitas terkait produk sesuai ruang lingkup edisi ke-10."
+      - question: "Apa itu API Q2?"
+        answer: "API Q2 adalah spesifikasi sistem manajemen mutu bagi penyedia layanan industri migas. Edisi ketiga yang diterbitkan pada September 2026 memperjelas fokus pada layanan well-site."
+      - question: "Bagaimana menentukan apakah organisasi memerlukan Q1 atau Q2?"
+        answer: "Penentuan perlu mempertimbangkan output, aktivitas, lokasi, pelanggan, dan ruang lingkup program API. Q1 berorientasi pada produk dan aktivitas terkait produk, sedangkan Q2 edisi ketiga berfokus pada layanan well-site."
+      - question: "Apakah API Q1 sama dengan ISO 9001?"
+        answer: "Tidak. API Q1 merupakan spesifikasi sistem manajemen mutu untuk konteks produk industri petroleum dan natural gas. Persyaratannya memiliki penyesuaian dan ketentuan khusus industri, meskipun edisi ke-10 selaras dengan struktur ISO 9001:2015."
+      - question: "Apakah API Q1 otomatis memberikan lisensi API Monogram?"
+        answer: "Tidak. Registrasi sistem manajemen melalui APIQR dan lisensi produk melalui API Monogram merupakan dua program yang berbeda."
+      - question: "Apakah PEI Sinergi melakukan audit sertifikasi API?"
+        answer: "Tidak. PEI Sinergi menyediakan konsultansi dan pendampingan. Audit serta keputusan registrasi atau sertifikasi dilakukan oleh API melalui program yang berlaku."
+      - question: "Apakah pendampingan menjamin sertifikasi API Q1 atau API Q2?"
+        answer: "Tidak. Pendampingan membantu organisasi membangun dan mengevaluasi sistem. Keputusan registrasi atau sertifikasi mengikuti audit dan evaluasi API."
