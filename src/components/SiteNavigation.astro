@@ -5,6 +5,7 @@ export interface NavigationItem {
   key: 'home' | 'services' | 'trainings' | 'schedules' | 'articles';
   label: string;
   href: string;
+  children?: { label: string; href: string }[];
 }
 
 interface Props {
@@ -21,7 +22,8 @@ const isActive = (href: string) => href === '/' ? path === '/' : path === href |
   <ul class="site-navigation__list">
     {items.map((item) => (
       <li class:list={['site-navigation__item', `site-navigation__item--${item.key}`]} data-nav-key={item.key}>
-        <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined} class:list={['site-navigation__link', `site-navigation__link--${item.key}`]}>
+        <div class:list={['site-navigation__entry', { 'site-navigation__entry--has-children': item.children?.length }]}>
+        <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined} aria-haspopup={item.children?.length ? 'true' : undefined} class:list={['site-navigation__link', `site-navigation__link--${item.key}`]}>
           <span class="site-navigation__icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               {item.key === 'home' && <><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></>}
@@ -32,7 +34,16 @@ const isActive = (href: string) => href === '/' ? path === '/' : path === href |
             </svg>
           </span>
           <span class="site-navigation__label">{item.label}</span>
+          {item.children?.length > 0 && <span class="site-navigation__chevron" aria-hidden="true">⌄</span>}
         </a>
+        {item.children?.length > 0 && (
+          <ul class="site-navigation__submenu" aria-label={`Daftar ${item.label}`}>
+            {item.children.map((child) => (
+              <li><a href={child.href} aria-current={isActive(child.href) ? 'page' : undefined}>{child.label}</a></li>
+            ))}
+          </ul>
+        )}
+        </div>
       </li>
     ))}
   </ul>
@@ -47,6 +58,8 @@ const isActive = (href: string) => href === '/' ? path === '/' : path === href |
     padding: 0;
     list-style: none;
   }
+  .site-navigation__item { position: relative; }
+  .site-navigation__entry { position: relative; }
   .site-navigation__link {
     display: inline-flex;
     min-height: 2.75rem;
@@ -69,6 +82,40 @@ const isActive = (href: string) => href === '/' ? path === '/' : path === href |
     outline-offset: 2px;
   }
   .site-navigation__icon { display: none; }
+  .site-navigation__chevron { margin-left: .3rem; font-size: .8rem; }
+  .site-navigation__submenu {
+    position: absolute;
+    top: calc(100% + .55rem);
+    left: 0;
+    z-index: 60;
+    display: none;
+    min-width: 15rem;
+    max-width: min(22rem, 80vw);
+    max-height: min(70vh, 28rem);
+    overflow: auto;
+    margin: 0;
+    padding: .45rem;
+    list-style: none;
+    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+    border-radius: 1rem;
+    background: var(--md-sys-color-surface, #fffbf7);
+    box-shadow: var(--elevation-3, 0 12px 28px rgb(41 29 24 / .12));
+  }
+  .site-navigation__entry--has-children:hover .site-navigation__submenu,
+  .site-navigation__entry--has-children:focus-within .site-navigation__submenu { display: grid; gap: .15rem; }
+  .site-navigation__submenu a {
+    display: block;
+    border-radius: .65rem;
+    padding: .65rem .8rem;
+    color: var(--md-sys-color-on-surface, #291d18);
+    font-size: .875rem;
+    text-decoration: none;
+  }
+  .site-navigation__submenu a:hover,
+  .site-navigation__submenu a[aria-current='page'] {
+    background: var(--md-sys-color-secondary-container, #ffedd5);
+    color: var(--md-sys-color-on-secondary-container, #431407);
+  }
 
   @media (max-width: 767px) {
     .site-navigation {
@@ -84,6 +131,8 @@ const isActive = (href: string) => href === '/' ? path === '/' : path === href |
     }
     .site-navigation__list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; }
     .site-navigation__item { min-width: 0; }
+    .site-navigation__entry { display: contents; }
+    .site-navigation__submenu, .site-navigation__chevron { display: none !important; }
     .site-navigation__link {
       display: flex;
       min-height: 3.75rem;
