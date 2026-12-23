@@ -21,16 +21,17 @@ const headingId = `${block.id}-heading`;
 </section>
 <style>
 .split-hero{position:relative;overflow:hidden;background:var(--md-sys-color-surface-container,#fff3e6);color:var(--md-sys-color-on-surface,#291d18)}
-.split-hero--environmental{background:linear-gradient(125deg,#e8f1eb 0%,#fff3e6 72%)}
-.split-hero--environmental .split-hero__media{transform:none;border-radius:2rem 2rem 7rem 2rem;box-shadow:0 24px 60px #0b355b20}
-.split-hero--environmental .split-hero__media::after{inset:.75rem;border-radius:1.5rem 1.5rem 6rem 1.5rem;border-color:#0f4c8140}
-.split-hero--environmental :global(.hero-media__fallback){background:radial-gradient(ellipse at 72% 26%,#ffedd5 0 8%,transparent 34%),linear-gradient(145deg,#dcebf3,#eef3e8 58%,#fff0df)}
-.split-hero--environmental :global(.hero-media__fallback::before){position:absolute;inset:5% 0;content:"";background:repeating-radial-gradient(ellipse at 62% 52%,transparent 0 18px,#0f4c8120 19px 20px,transparent 21px 36px);transform:rotate(-14deg)}
-.split-hero--environmental :global(.hero-media__ring--one){width:76%;right:-12%;top:1%;border-radius:42% 58% 63% 37%;transform:rotate(-18deg);border-color:#0f4c8140}
-.split-hero--environmental :global(.hero-media__ring--two){width:38%;right:17%;top:26%;border-radius:50%;border-color:#c2410c66}
-.split-hero--environmental :global(.hero-media__orb){width:15%;right:27%;top:37%;background:linear-gradient(135deg,#c2410c,#ffb066);box-shadow:0 0 0 1rem #c2410c12,0 18px 36px #0b355b30}
-.split-hero--environmental :global(.hero-media__caption){color:#0b355b}
-.split-hero__inner{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(2rem,5vw,5.5rem);width:min(100%,var(--layout-wide));margin:auto;padding:clamp(4rem,8vw,7rem) var(--layout-gutter)}
+.split-hero--environmental{background:linear-gradient(118deg,#cfe3f2 0%,#eaf3fb 58%,#f6faff 100%)}
+.split-hero--environmental::before{position:absolute;right:-8rem;top:-13rem;width:34rem;aspect-ratio:1;border:1px solid #17659b20;border-radius:50%;box-shadow:0 0 0 2rem #17659b08,0 0 0 4rem #17659b06;content:"";pointer-events:none}
+.split-hero--environmental .split-hero__media{transform:none;border-radius:2rem 2rem 7rem 2rem;box-shadow:0 24px 60px #102c4726}
+.split-hero--environmental .split-hero__media::after{inset:.75rem;border-radius:1.5rem 1.5rem 6rem 1.5rem;border-color:#102c4740}
+.split-hero--environmental :global(.hero-media__fallback){background:radial-gradient(ellipse at 72% 26%,#fff0dc 0 8%,transparent 34%),linear-gradient(145deg,#b5d5e9,#eaf3fb 58%,#fff0dc)}
+.split-hero--environmental :global(.hero-media__fallback::before){position:absolute;inset:5% 0;content:"";background:repeating-radial-gradient(ellipse at 62% 52%,transparent 0 18px,#17659b24 19px 20px,transparent 21px 36px);transform:rotate(-14deg)}
+.split-hero--environmental :global(.hero-media__ring--one){width:76%;right:-12%;top:1%;border-radius:42% 58% 63% 37%;transform:rotate(-18deg);border-color:#17659b55}
+.split-hero--environmental :global(.hero-media__ring--two){width:38%;right:17%;top:26%;border-radius:50%;border-color:#d84c1980}
+.split-hero--environmental :global(.hero-media__orb){width:15%;right:27%;top:37%;background:linear-gradient(135deg,#d84c19,#ffb066);box-shadow:0 0 0 1rem #d84c1918,0 18px 36px #102c4730}
+.split-hero--environmental :global(.hero-media__caption){color:#102c47}
+.split-hero__inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(2rem,5vw,5.5rem);width:min(100%,var(--layout-wide));margin:auto;padding:clamp(4rem,8vw,7rem) var(--layout-gutter)}
 .split-hero__copy{display:flex;flex-direction:column;max-width:43rem}.split-hero__eyebrow{align-self:flex-start;order:-1;display:inline-flex;margin:0 0 1.2rem;padding:.4rem .85rem;border-radius:999px;background:var(--brand-contrast-container);color:var(--brand-contrast);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .split-hero h1{max-width:16ch;margin:0;color:var(--brand-contrast-deep);font-size:clamp(3rem,5.5vw,5.5rem);font-weight:820;line-height:.98;letter-spacing:-.065em;text-wrap:balance}
 .split-hero h1 em{color:var(--brand-orange);font-style:normal}.split-hero__description{max-width:62ch;margin:1.5rem 0 0;font-size:clamp(1rem,1.3vw,1.18rem);line-height:1.7}
