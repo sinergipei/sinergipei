@@ -1,0 +1,26 @@
+---
+interface Segment {
+  text: string;
+  href?: string;
+}
+interface Props {
+  text?: string;
+  segments?: Segment[];
+}
+const { text, segments } = Astro.props;
+---
+
+<p class="rich-paragraph">
+  {segments?.length
+    ? segments.map((segment) => segment.href
+      ? <a href={segment.href}>{segment.text}</a>
+      : segment.text)
+    : text}
+</p>
+
+<style>
+  .rich-paragraph { margin: 0; color: var(--md-sys-color-on-surface, #291d18); line-height: 1.75; }
+  .rich-paragraph a { color: var(--brand-contrast, #0f4c81); font-weight: 700; text-decoration: underline; text-decoration-thickness: .08em; text-underline-offset: .18em; }
+  .rich-paragraph a:hover { color: var(--brand-orange-deep, #9a3412); }
+  .rich-paragraph a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: .15rem; }
+</style>
