@@ -170,7 +170,7 @@ for (const block of renderableBlocks) {
         )}
 
         {block.type === 'content-section' && block.component === 'audience-mosaic' && (
-          <AudienceMosaic title={block.title} titleId={titleId} intro={block.intro} items={contentSources.audience!} />
+          <AudienceMosaic title={block.title} titleId={titleId} intro={block.intro} lead={block.lead} items={contentSources.audience!} />
         )}
 
         {block.type === 'content-section' && block.component === 'deliverables-panel' && (

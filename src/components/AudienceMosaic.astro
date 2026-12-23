@@ -3,16 +3,18 @@ interface Props {
   title: string;
   titleId: string;
   intro: string;
+  lead?: string[];
   items: string[];
 }
 
-const { title, titleId, intro, items } = Astro.props;
+const { title, titleId, intro, lead = [], items } = Astro.props;
 ---
 
 <div class="audience-mosaic">
   <div class="audience-mosaic__lead">
     <h2 id={titleId} class="block-title audience-mosaic__title">{title}</h2>
     <p class="audience-mosaic__intro">{intro}</p>
+    {lead.map((paragraph) => <p class="audience-mosaic__intro">{paragraph}</p>)}
   </div>
   <ul class="audience-mosaic__list">
     {items.map((item, index) => (
@@ -40,6 +42,7 @@ const { title, titleId, intro, items } = Astro.props;
     font-size: clamp(1rem, 1.45vw, 1.18rem);
     line-height: 1.7;
   }
+  .audience-mosaic__intro + .audience-mosaic__intro { margin-top: 1rem; }
   .audience-mosaic__list {
     display: grid;
     margin: 0;

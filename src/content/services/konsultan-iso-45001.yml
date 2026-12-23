@@ -220,6 +220,11 @@ blocks:
     layout: wide
     title: "Dapat diterapkan lintas sektor dan ukuran organisasi"
     intro: "Ruang lingkup pendampingan ditentukan berdasarkan aktivitas, lokasi, pekerja, kontraktor, bahaya, serta risiko K3 yang relevan."
+    lead:
+      - >-
+        Kebutuhan pengelolaan K3 ditentukan oleh karakter pekerjaan dan kondisi tempat kerja. Penilaian perlu memperhatikan aktivitas rutin maupun nonrutin, perubahan proses, pekerja dan kontraktor, pengadaan, serta keadaan darurat yang relevan. Dengan begitu, pengendalian tidak berhenti pada prosedur tertulis, tetapi terhubung dengan pekerjaan yang benar-benar dilakukan.
+      - >-
+        Pekerja perlu dilibatkan dalam konsultasi, komunikasi, pelaporan, dan evaluasi pengendalian yang berkaitan dengan pekerjaannya. Hasil pemantauan, investigasi insiden, audit internal, dan tinjauan manajemen kemudian dapat digunakan untuk menilai efektivitas tindakan serta menentukan perbaikan berikutnya.
     source: audience
   - type: content-section
     component: deliverables-panel

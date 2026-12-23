@@ -219,6 +219,7 @@ const contentSectionBlock = z.strictObject({
   layout: z.string().min(1).optional(),
   title: z.string().min(1).optional(),
   intro: z.string().min(1).optional(),
+  lead: z.array(z.string().min(1)).min(1).max(2).optional(),
   source: z.enum(['standard', 'audience', 'deliverables']).optional(),
   facts: z.array(z.strictObject({
     id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
@@ -232,6 +233,9 @@ const contentSectionBlock = z.strictObject({
     : block.component === 'deliverables-panel' ? 'deliverables' : undefined;
   if (block.source !== expectedSource) {
     ctx.addIssue({ code: 'custom', message: `Komponen ${block.component} memerlukan source ${expectedSource ?? 'kosong'}.`, path: ['source'] });
+  }
+  if (block.lead && block.component !== 'audience-mosaic') {
+    ctx.addIssue({ code: 'custom', message: 'Lead tambahan hanya didukung oleh komponen audience-mosaic.', path: ['lead'] });
   }
   if (expectedSource && (!block.title || !block.intro || block.content.length)) {
     ctx.addIssue({ code: 'custom', message: 'Komponen visual memerlukan title dan intro tanpa content duplikat.' });

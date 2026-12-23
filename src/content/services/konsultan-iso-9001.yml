@@ -70,7 +70,7 @@ faq:
   - question: "Apakah PEI Sinergi menjamin organisasi akan memperoleh sertifikat?"
     answer: "Tidak. PEI Sinergi membantu organisasi menyiapkan dan memperbaiki sistem manajemennya. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
 pubDate: "2026-12-23T00:00:00Z"
-updatedDate: "2026-12-23T00:00:00Z"
+updatedDate: "2026-12-24T06:00:00Z"
 reviewedAt: null
 contentStatus: published-copy
 draft: false
@@ -179,6 +179,11 @@ blocks:
     layout: wide
     title: "Siapa yang dapat menggunakan layanan ini?"
     intro: "Pendampingan disesuaikan dengan proses, ukuran, dan kondisi awal organisasi, baik yang baru membangun Sistem Manajemen Mutu maupun yang sedang meninjau penerapan edisi sebelumnya."
+    lead:
+      - >-
+        Pada organisasi jasa, mutu terlihat dari kejelasan alur layanan dan konsistensi pengalaman pelanggan. Pada manufaktur, perhatian juga mencakup pengendalian proses, kriteria penerimaan, serta pengelolaan penyedia eksternal. Karena itu, Sistem Manajemen Mutu perlu mengikuti cara organisasi benar-benar menghasilkan produk atau memberikan layanan, bukan menyalin prosedur dari organisasi lain.
+      - >-
+        Sistem yang efektif menghubungkan kebutuhan pelanggan dengan sasaran, tanggung jawab, pemantauan proses, dan tindak lanjut ketika hasil tidak sesuai. Organisasi dapat meninjau bagian-bagian tersebut berdasarkan kondisi yang berjalan, lalu memprioritaskan perbaikan yang paling relevan bagi mutu produk atau layanan.
     source: audience
   - type: content-section
     component: deliverables-panel

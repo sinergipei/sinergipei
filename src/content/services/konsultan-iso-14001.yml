@@ -87,7 +87,7 @@ faq:
   - question: "Apakah semua organisasi harus menerapkan ISO 14001?"
     answer: "Tidak semua organisasi diwajibkan memiliki sertifikasi ISO 14001. Organisasi dapat mempertimbangkan penerapan SML berdasarkan konteks, dampak lingkungan, kebutuhan pelanggan atau pasar, strategi, dan kewajiban yang berlaku."
 pubDate: "2026-12-23T00:00:00Z"
-updatedDate: "2026-12-23T00:00:00Z"
+updatedDate: "2026-12-24T06:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: false
@@ -222,6 +222,11 @@ blocks:
     layout: wide
     title: "Organisasi dari berbagai sektor dapat menerapkan SML"
     intro: "Pendekatan dan ruang lingkup pendampingan ditentukan berdasarkan aktivitas, lokasi, skala, aspek lingkungan, kewajiban penaatan, serta kondisi awal organisasi."
+    lead:
+      - >-
+        Kebutuhan pengelolaan lingkungan berbeda menurut kegiatan dan lokasi organisasi. Pada manufaktur, misalnya, perhatian dapat mencakup penggunaan sumber daya, proses produksi, penyimpanan, transportasi, dan pengelolaan sisa proses. Pada konstruksi, logistik, energi, maupun jasa, aspek yang perlu dikendalikan akan mengikuti aktivitas serta dampak lingkungan yang benar-benar terkait.
+      - >-
+        Identifikasi aspek dan dampak perlu diterjemahkan menjadi prioritas pengendalian, tanggung jawab, pemantauan, serta evaluasi kewajiban penaatan. Pendampingan Sistem Manajemen Lingkungan membantu menata mekanisme tersebut sesuai ruang lingkup organisasi; layanan ini tidak menggantikan proses perizinan atau penerbitan persetujuan lingkungan.
     source: audience
   - type: content-section
     component: deliverables-panel
