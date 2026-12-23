@@ -2,6 +2,7 @@ const menuKeys = new Set(['home', 'services', 'trainings', 'schedules', 'article
 
 /** Build SiteNavigation props from pages.yml, site.yml, and service entries. */
 export function prepareNavigationData({ site, pageEntries, serviceEntries = [], includeDraftServices = false }) {
+  const menuOrderByKey = new Map(pageEntries.map(({ data }) => [data.menuKey, data.menuOrder ?? Number.MAX_SAFE_INTEGER]));
   const pages = pageEntries
     .filter(({ data }) => data.draft === false && menuKeys.has(data.menuKey)
       && typeof data.menuLabel === 'string' && typeof data.path === 'string')
@@ -18,6 +19,8 @@ export function prepareNavigationData({ site, pageEntries, serviceEntries = [], 
       href: servicesPage?.data.path ?? '/services/',
     });
   }
+
+  pages.sort((a, b) => (menuOrderByKey.get(a.key) ?? Number.MAX_SAFE_INTEGER) - (menuOrderByKey.get(b.key) ?? Number.MAX_SAFE_INTEGER));
 
   const serviceLinks = serviceEntries
     .filter(({ data }) => (includeDraftServices || data.draft === false)
