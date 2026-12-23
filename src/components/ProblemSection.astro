@@ -5,7 +5,7 @@ export interface ProblemItem {
 }
 
 interface Props {
-  intro?: string | null;
+  intro?: string[];
   items: ProblemItem[];
   variant?: 'split' | 'stacked';
 }
@@ -16,7 +16,7 @@ const { intro, items, variant = 'split' } = Astro.props;
 <div class:list={["problem-section", `problem-section--${variant}`]}>
   <div class="problem-section__lead">
     <span class="problem-section__marker" aria-hidden="true">!</span>
-    {intro && <p class="problem-section__intro">{intro}</p>}
+    {intro && <div class="problem-section__intro">{intro.map((paragraph) => <p>{paragraph}</p>)}</div>}
   </div>
   <ul class="problem-section__list">
     {items.map((item, index) => (
@@ -61,11 +61,12 @@ const { intro, items, variant = 'split' } = Astro.props;
   }
 
   .problem-section__intro {
-    margin: 0;
     color: var(--md-sys-color-on-surface-variant, #6b5349);
     font-size: 1.05rem;
     line-height: 1.7;
   }
+  .problem-section__intro p { margin: 0; }
+  .problem-section__intro p + p { margin-top: 1rem; }
 
   .problem-section__list {
     display: grid;

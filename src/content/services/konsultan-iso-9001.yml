@@ -110,7 +110,9 @@ blocks:
     component: problem-section
     id: tantangan-mutu
     title: "Tantangan mutu yang sering dihadapi organisasi"
-    intro: "Ketika proses belum dikelola secara konsisten, kualitas hasil kerja dapat bergantung pada kebiasaan individu, bukan sistem yang dipahami bersama."
+    intro:
+      - "Ketika proses belum dikelola secara konsisten, kualitas hasil kerja dapat bergantung pada kebiasaan individu, bukan sistem yang dipahami bersama."
+      - "Akibatnya, cara kerja antarbagian bisa berbeda, masalah berulang tanpa perbaikan yang tuntas, dan kinerja proses sulit dievaluasi dengan dasar yang sama."
     variant: split
     items:
       - title: "Proses kerja belum seragam"

@@ -172,7 +172,7 @@ const problemsBlock = z.strictObject({
   component: z.literal('problem-section'),
   ...blockBase,
   title: z.string().min(1).optional(),
-  intro: z.string().min(1).nullable().optional(),
+  intro: z.array(z.string().min(1)).min(1).max(3).optional(),
   variant: z.enum(['split', 'stacked']).default('split'),
   items: z.array(problemItem).default([]),
 });

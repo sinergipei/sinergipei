@@ -82,6 +82,26 @@ export function createPageGraph({ siteUrl, siteName, siteLanguage, organization,
   };
   graph.push(webpage);
 
+  for (const block of page.blocks ?? []) {
+    if (block.type !== 'faq' || !Array.isArray(block.items) || block.items.length === 0) continue;
+    const faqId = `${url}#faq-${requiredText(block.id, 'faq.id')}`;
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': faqId,
+      name: requiredText(block.title, 'faq.title'),
+      mainEntity: block.items.map((item, index) => ({
+        '@type': 'Question',
+        name: requiredText(item.question, `faq.items[${index}].question`),
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: requiredText(item.answer, `faq.items[${index}].answer`),
+        },
+      })),
+      mainEntityOfPage: reference(webpageId),
+      ...(entityId ? { about: reference(entityId) } : {}),
+    });
+  }
+
   if (page.type === 'service') {
     graph.push({
       '@type': 'Service', '@id': entityId, name: title,
@@ -90,6 +110,34 @@ export function createPageGraph({ siteUrl, siteName, siteLanguage, organization,
       provider: reference(organizationId), mainEntityOfPage: reference(webpageId),
       ...(page.featuredImage?.src ? { image: new URL(page.featuredImage.src, origin).href } : {}),
     });
+    const hero = page.blocks?.find((block) => block.type === 'hero');
+    if (hero?.description) {
+      graph.push({
+        '@type': 'DefinedTerm',
+        '@id': `${url}#defined-term`,
+        name: requiredText(hero.title, 'service.hero.title'),
+        description: requiredText(hero.description, 'service.hero.description'),
+        url: `${url}#${requiredText(hero.id, 'service.hero.id')}`,
+        mainEntityOfPage: reference(webpageId),
+      });
+    }
+    for (const block of page.blocks ?? []) {
+      if (block.type !== 'howto' || !Array.isArray(block.steps) || block.steps.length === 0) continue;
+      const howToId = `${url}#howto-${requiredText(block.id, 'howto.id')}`;
+      graph.push({
+        '@type': 'HowTo',
+        '@id': howToId,
+        name: requiredText(block.title, 'howto.title'),
+        step: block.steps.map((step, index) => ({
+          '@type': 'HowToStep',
+          position: index + 1,
+          name: requiredText(step.title, `howto.steps[${index}].title`),
+          ...(step.description ? { text: requiredText(step.description, `howto.steps[${index}].description`) } : {}),
+        })),
+        mainEntityOfPage: reference(webpageId),
+        about: reference(entityId),
+      });
+    }
   } else if (page.type === 'training') {
     graph.push({
       '@type': 'Course', '@id': entityId, name: title,
