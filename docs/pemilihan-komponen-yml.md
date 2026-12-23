@@ -28,7 +28,7 @@ Pasangan yang saat ini terdaftar di `src/content/block-components.ts`:
 | `problems` | `problem-section` | Daftar tantangan; varian split/stacked. |
 | `listing` | `collection-listing` | Daftar entri koleksi terbit. |
 | `content-section` | `editorial-section`, `feature-list` | Bagian konten editorial/daftar fitur. Memuat paragraf sebagai item konten. |
-| `paragraph` | `rich-paragraph` | Paragraf mandiri dengan teks dan segmen tautan; dapat dipakai dalam blok konten yang mendukung item paragraf. |
+| `paragraph` | `rich-paragraph` | Paragraf mandiri dengan teks dan segmen tautan. Di dalam `content-section`, paragraf tetap menjadi item konten dan dirender oleh komponen yang sama. |
 | `howto` | `numbered-steps` | Langkah/tahapan. |
 | `faq` | `faq-accordion` | Pertanyaan umum. |
 | `cta` | `call-to-action` | Ajakan tindakan akhir bagian. |
