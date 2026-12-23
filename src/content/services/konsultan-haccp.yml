@@ -1,0 +1,321 @@
+schemaVersion: 1
+type: service
+id: 6
+slug: konsultan-haccp
+path: /services/konsultan-haccp/
+lang: id
+translationKey: service-konsultan-haccp
+title: "Konsultan HACCP"
+intro: "PEI Sinergi mendampingi organisasi pangan dalam menganalisis bahaya, menetapkan pengendalian yang sesuai, serta membangun dan mengevaluasi sistem HACCP berdasarkan karakteristik produk dan proses."
+description: "Konsultasi dan pendampingan penerapan Hazard Analysis and Critical Control Point (HACCP) untuk pengendalian bahaya keamanan pangan."
+metaDescription: "Konsultan HACCP untuk analisis bahaya, penetapan CCP, penyusunan rencana HACCP, pemantauan, tindakan koreksi, verifikasi, dan persiapan audit independen."
+excerpt: "Pendampingan sistem HACCP untuk mengenali bahaya keamanan pangan, menetapkan titik kendali kritis berdasarkan analisis, dan memperkuat penerapan pengendalian di setiap proses."
+serviceType: konsultansi sistem HACCP
+standard:
+  code: "HACCP"
+  edition: "Codex CXC 1-1969 (Revisi 2022)"
+  title: "General Principles of Food Hygiene — Good Hygiene Practices and the HACCP System"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Produsen dan pengolah makanan serta minuman"
+  - "Usaha produksi primer dan penanganan hasil pertanian, peternakan, serta perikanan"
+  - "Produsen bahan baku, bahan tambahan, dan kemasan pangan"
+  - "Organisasi penyimpanan, pergudangan, transportasi, dan distribusi pangan"
+  - "Jasa boga, katering, dapur produksi, restoran, hotel, dan penyedia makanan"
+  - "Organisasi lain yang menangani pangan dan membutuhkan pengendalian bahaya sesuai aktivitasnya"
+scope:
+  included:
+    - "Diskusi kebutuhan, aktivitas, produk, proses, fasilitas, dan penetapan ruang lingkup pendampingan HACCP."
+    - "Analisis kesenjangan terhadap acuan HACCP yang disepakati dan persyaratan keamanan pangan yang relevan."
+    - "Peninjauan Good Hygiene Practices (GHP) dan program prasyarat (PRP) sebagai fondasi penerapan HACCP."
+    - "Pendampingan pembentukan tim HACCP, peningkatan pemahaman, dan pengumpulan informasi produk serta proses."
+    - "Penyusunan deskripsi produk, penggunaan yang dimaksudkan, diagram alir, dan konfirmasi diagram alir di lapangan."
+    - "Identifikasi dan analisis bahaya biologis, kimia, fisik, alergen, serta bahaya relevan lainnya."
+    - "Penentuan tindakan pengendalian dan Critical Control Point (CCP) berdasarkan hasil analisis bahaya."
+    - "Penyusunan rencana HACCP yang mencakup batas kritis, pemantauan, tindakan koreksi, validasi, verifikasi, dokumentasi, dan rekaman."
+    - "Pendampingan penerapan, evaluasi, dan persiapan menghadapi audit pihak independen bila dibutuhkan."
+  excluded:
+    - "Penerbitan sertifikat HACCP, pelaksanaan audit sertifikasi, atau keputusan sertifikasi."
+    - "Jaminan bahwa organisasi pasti memperoleh sertifikat atau bahwa produk bebas dari seluruh risiko keamanan pangan."
+    - "Pengujian laboratorium, pengambilan sampel resmi, atau penerbitan hasil uji."
+    - "Inspeksi resmi, persetujuan regulator, atau opini hukum atas seluruh ketentuan pangan."
+    - "Pelaksanaan operasional harian sanitasi, pengendalian hama, jasa kalibrasi, atau pemeliharaan fasilitas."
+    - "Desain dan rekayasa fasilitas, mesin, maupun lini produksi kecuali disepakati sebagai layanan terpisah."
+deliverables:
+  - "Hasil analisis kesenjangan dan rekomendasi rencana kerja penerapan HACCP."
+  - "Dokumen ruang lingkup, pembentukan tim HACCP, dan pembagian tanggung jawab."
+  - "Deskripsi produk, penggunaan yang dimaksudkan, diagram alir, dan hasil konfirmasi proses."
+  - "Dokumen identifikasi bahaya, analisis bahaya, dan dasar penentuan tindakan pengendalian."
+  - "Rencana HACCP yang relevan, termasuk penetapan CCP dan batas kritis bila diperlukan berdasarkan analisis."
+  - "Prosedur pemantauan, tindakan koreksi, penanganan produk terdampak, validasi, dan verifikasi."
+  - "Format dokumentasi dan rekaman untuk membuktikan pelaksanaan pengendalian."
+  - "Rekomendasi evaluasi, perbaikan, dan kesiapan menghadapi audit independen."
+process:
+  - "Diskusi kebutuhan, jenis produk, aktivitas, fasilitas, dan ruang lingkup organisasi."
+  - "Analisis kesenjangan serta peninjauan kesiapan GHP dan program prasyarat."
+  - "Pembentukan tim HACCP serta pengumpulan informasi produk, proses, dan penggunaan yang dimaksudkan."
+  - "Penyusunan dan konfirmasi diagram alir proses bersama personel terkait."
+  - "Identifikasi bahaya, penilaian signifikansi, dan penentuan tindakan pengendalian."
+  - "Penetapan CCP dan batas kritis berdasarkan hasil analisis serta kriteria yang sesuai."
+  - "Penyusunan sistem pemantauan, tindakan koreksi, validasi, verifikasi, dan dokumentasi."
+  - "Pendampingan penerapan, evaluasi, perbaikan, dan persiapan audit independen bila dibutuhkan."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan HACCP"
+  - "HACCP"
+  - "Hazard Analysis and Critical Control Point"
+  - "Analisis Bahaya"
+  - "Critical Control Point"
+  - "Keamanan Pangan"
+  - "Codex CXC 1-1969"
+relatedServiceIds:
+  - 22000
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu HACCP?"
+    answer: "HACCP (Hazard Analysis and Critical Control Point) adalah pendekatan sistematis untuk mengidentifikasi, mengevaluasi, dan mengendalikan bahaya keamanan pangan yang signifikan pada tahapan proses yang relevan."
+  - question: "Apakah HACCP merupakan standar ISO?"
+    answer: "Bukan. HACCP adalah sistem atau pendekatan pengendalian bahaya. Acuan internasionalnya antara lain terdapat dalam Codex CXC 1-1969. ISO 22000 adalah standar sistem manajemen keamanan pangan yang mengintegrasikan prinsip dan tahapan HACCP bersama elemen sistem manajemen lainnya."
+  - question: "Apa acuan penerapan HACCP?"
+    answer: "Salah satu acuan internasional utama adalah General Principles of Food Hygiene (Codex CXC 1-1969), termasuk bagian Good Hygiene Practices dan panduan sistem HACCP. Persyaratan sektoral dan ketentuan otoritas yang berlaku juga perlu ditinjau sesuai jenis produk dan aktivitas."
+  - question: "Apakah GHP atau PRP perlu diterapkan sebelum HACCP?"
+    answer: "Ya. Praktik higiene yang baik dan program prasyarat yang sesuai perlu dibangun dan dijalankan sebagai fondasi. HACCP tidak menggantikan higiene dasar, tetapi berfokus pada pengendalian bahaya signifikan yang memerlukan kendali lebih lanjut."
+  - question: "Apakah setiap proses harus memiliki CCP?"
+    answer: "Tidak. CCP ditetapkan berdasarkan analisis bahaya dan kriteria yang sesuai. Tidak semua bahaya atau tahapan proses otomatis menjadi CCP; tindakan pengendalian dapat dikelola melalui program prasyarat atau cara pengendalian lain yang tepat."
+  - question: "Apa saja yang disiapkan dalam rencana HACCP?"
+    answer: "Rencana HACCP disusun sesuai hasil analisis dan dapat mencakup bahaya signifikan, CCP, batas kritis, sistem pemantauan, tindakan koreksi, kegiatan validasi dan verifikasi, serta dokumentasi dan rekaman."
+  - question: "Apakah HACCP hanya untuk industri manufaktur makanan?"
+    answer: "Tidak. Pendekatan HACCP dapat disesuaikan untuk berbagai organisasi dalam rantai pangan, mulai dari produksi primer, pengolahan, pengemasan, penyimpanan, transportasi, distribusi, hingga penyajian makanan."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat HACCP?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem keamanan pangan, bukan lembaga sertifikasi. Audit atau penilaian sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh pihak independen sesuai skema yang digunakan."
+  - question: "Apakah sertifikasi HACCP dijamin setelah pendampingan?"
+    answer: "Tidak. PEI Sinergi membantu organisasi memahami acuan, membangun sistem, dan mengevaluasi kesiapan. Hasil penilaian atau keputusan sertifikasi berada di luar kewenangan konsultan."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Konsultasi Sistem HACCP"
+  title: "Bangun pengendalian bahaya pangan yang tepat"
+  description: "Diskusikan jenis produk, proses, fasilitas, dan kebutuhan organisasi bersama tim PEI Sinergi untuk menentukan ruang lingkup pendampingan HACCP yang relevan."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20HACCP"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-haccp
+    visualVariant: food-safety
+    eyebrow: "Analisis Bahaya dan Pengendalian Titik Kritis"
+    title: "Konsultan"
+    titleAccent: "HACCP"
+    description: >-
+      Konsultan HACCP adalah tenaga profesional yang mendampingi organisasi
+      pangan dalam mengidentifikasi dan menganalisis bahaya, menentukan tindakan
+      pengendalian yang sesuai, serta menyusun dan menerapkan sistem HACCP
+      berdasarkan karakteristik produk, proses, fasilitas, dan risiko keamanan
+      pangan yang relevan.
+    descriptionSlides:
+      - >-
+        Pendampingan HACCP membantu organisasi mengenali bahaya biologis, kimia,
+        fisik, alergen, dan bahaya lain yang relevan pada tahapan proses,
+        kemudian menetapkan cara pengendalian berdasarkan hasil analisis.
+      - >-
+        Penerapan HACCP dibangun di atas praktik higiene yang baik dan program
+        prasyarat yang berjalan, lalu diperkuat dengan pemantauan, tindakan
+        koreksi, verifikasi, dan pencatatan yang konsisten.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual analisis bahaya dan pengendalian keamanan pangan"
+    primaryAction:
+      label: "Diskusikan kebutuhan HACCP"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20HACCP"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-penerapan-haccp
+    title: "Bahaya pangan perlu dikendalikan berdasarkan proses nyata"
+    intro:
+      - "Bahaya dapat muncul dari bahan baku, formulasi, personel, peralatan, lingkungan, pengolahan, pengemasan, penyimpanan, hingga distribusi."
+      - "Pengendalian yang tidak didasarkan pada analisis menyeluruh dapat membuat titik kendali, batas kritis, pemantauan, dan tindakan koreksi tidak tepat sasaran."
+    variant: stacked
+    items:
+      - title: "Bahaya belum dipetakan"
+        description: "Sumber bahaya biologis, kimia, fisik, alergen, dan kontaminasi silang belum diidentifikasi pada setiap tahapan proses yang relevan."
+      - title: "Fondasi higiene belum kuat"
+        description: "Praktik kebersihan, sanitasi, pengendalian hama, pemeliharaan, dan pengelolaan pemasok belum berjalan konsisten sebagai program prasyarat."
+      - title: "CCP ditetapkan tanpa dasar memadai"
+        description: "Titik kendali kritis belum ditentukan melalui analisis bahaya dan kriteria yang sesuai dengan karakteristik proses."
+      - title: "Pemantauan dan koreksi belum jelas"
+        description: "Batas kritis, metode pemantauan, penanggung jawab, dan tindakan ketika terjadi penyimpangan belum ditetapkan secara memadai."
+      - title: "Dokumentasi belum mendukung evaluasi"
+        description: "Rekaman proses, hasil pemantauan, verifikasi, dan tindak lanjut belum cukup untuk menilai efektivitas pengendalian."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-haccp
+    title: "Sistem pengendalian disusun sesuai bahaya dan proses"
+    description: "Pendampingan membantu organisasi membangun penerapan HACCP yang relevan, dapat dijalankan, dan dapat dievaluasi."
+    variant: featured
+    items:
+      - eyebrow: "Analisis"
+        title: "Bahaya dikenali secara sistematis"
+        description: "Tim organisasi meninjau bahaya pada setiap tahapan proses dan menilai signifikansinya sebagai dasar pengendalian."
+        detail: "Keputusan pengendalian tidak sekadar menyalin contoh dokumen."
+      - eyebrow: "Fondasi"
+        title: "Program higiene diperkuat"
+        description: "GHP dan program prasyarat ditinjau agar kondisi operasional mendukung penerapan HACCP."
+      - eyebrow: "Pengendalian"
+        title: "CCP ditetapkan berdasarkan analisis"
+        description: "Tindakan pengendalian, batas kritis, dan pemantauan dirancang sesuai bahaya signifikan dan proses aktual."
+      - eyebrow: "Evaluasi"
+        title: "Pelaksanaan dapat diverifikasi"
+        description: "Rekaman, tindakan koreksi, validasi, dan verifikasi membantu organisasi menilai efektivitas sistem."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-acuan-haccp
+    layout: wide
+    title: "Mengenal acuan HACCP"
+    intro: "HACCP merupakan pendekatan pengendalian bahaya keamanan pangan. Codex CXC 1-1969 memuat prinsip higiene pangan dan panduan penerapan HACCP; acuan sektoral serta ketentuan otoritas yang relevan tetap perlu diperiksa sesuai aktivitas organisasi."
+    source: standard
+    facts:
+      - id: acuan-internasional
+        label: "Acuan internasional"
+        text: "Codex CXC 1-1969 — General Principles of Food Hygiene, revisi 2022."
+      - id: fondasi-penerapan
+        label: "Fondasi"
+        text: "Good Hygiene Practices (GHP) dan program prasyarat yang sesuai perlu berjalan sebelum HACCP diterapkan."
+      - id: struktur-penerapan
+        label: "Struktur penerapan"
+        text: "Dua belas langkah persiapan dan penerapan yang mengoperasionalkan tujuh prinsip HACCP."
+  - type: bento
+    component: bento-2x2-editorial
+    id: prinsip-haccp
+    eyebrow: "Tujuh prinsip HACCP"
+    title: "Tujuh prinsip untuk pengendalian bahaya"
+    description: "Prinsip HACCP menjadi kerangka untuk menetapkan, menjalankan, dan mengevaluasi pengendalian bahaya signifikan."
+    items:
+      - eyebrow: "01 · Prinsip 1"
+        title: "Analisis bahaya"
+        description: "Identifikasi bahaya dan tentukan tindakan pengendalian yang diperlukan."
+      - eyebrow: "02 · Prinsip 2–3"
+        title: "CCP dan batas kritis"
+        description: "Tentukan titik kendali kritis serta batas kritis yang tervalidasi."
+      - eyebrow: "03 · Prinsip 4–5"
+        title: "Pemantauan dan koreksi"
+        description: "Tetapkan pemantauan CCP dan tindakan koreksi ketika terjadi penyimpangan."
+      - eyebrow: "04 · Prinsip 6–7"
+        title: "Verifikasi dan dokumentasi"
+        description: "Validasi dan verifikasi sistem, lalu tetapkan dokumentasi serta rekaman yang diperlukan."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-haccp
+    layout: wide
+    title: "Untuk berbagai organisasi dalam rantai pangan"
+    intro: "Pendekatan HACCP disesuaikan dengan produk, proses, fasilitas, penggunaan yang dimaksudkan, dan posisi organisasi dalam rantai pangan."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-haccp
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat kerja disusun berdasarkan bahaya serta proses aktual. Organisasi tetap bertanggung jawab menjalankan pengendalian dan memelihara rekamannya."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-haccp
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Ruang lingkup ditetapkan berdasarkan karakteristik produk, tahapan proses, fasilitas, serta hasil analisis bahaya."
+    variant: default
+    items:
+      - category: "Persiapan"
+        title: "Menetapkan ruang lingkup dan tim"
+        description: "Meninjau kebutuhan, batas penerapan, tanggung jawab, dan kesiapan personel organisasi."
+        points:
+          - "Ruang lingkup HACCP"
+          - "Tim dan tanggung jawab"
+      - category: "Fondasi higiene"
+        title: "Meninjau GHP dan PRP"
+        description: "Mengevaluasi program kebersihan, sanitasi, pengendalian hama, pemeliharaan, dan praktik operasional."
+        points:
+          - "Praktik higiene yang baik"
+          - "Program prasyarat"
+      - category: "Informasi produk"
+        title: "Memetakan produk dan proses"
+        description: "Menyusun deskripsi produk, penggunaan yang dimaksudkan, diagram alir, dan konfirmasi lapangan."
+        points:
+          - "Deskripsi produk dan penggunaan"
+          - "Diagram alir proses"
+      - category: "Analisis bahaya"
+        title: "Menilai bahaya dan pengendalian"
+        description: "Mengidentifikasi bahaya, menilai signifikansi, dan menentukan tindakan pengendalian yang tepat."
+        points:
+          - "Analisis bahaya"
+          - "Dasar penentuan CCP"
+      - category: "Rencana HACCP"
+        title: "Menetapkan kendali operasional"
+        description: "Menyusun batas kritis, pemantauan, tindakan koreksi, validasi, dan verifikasi sesuai kebutuhan."
+        points:
+          - "Batas kritis dan pemantauan"
+          - "Tindakan koreksi dan verifikasi"
+      - category: "Dokumentasi dan evaluasi"
+        title: "Menjaga bukti penerapan"
+        description: "Menyiapkan rekaman, evaluasi, dan tindak lanjut agar efektivitas pengendalian dapat ditinjau."
+        points:
+          - "Dokumentasi dan rekaman"
+          - "Evaluasi dan perbaikan"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-haccp
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan ruang lingkup"
+        description: "Memahami produk, aktivitas, fasilitas, proses, dan acuan keamanan pangan yang relevan."
+      - title: "Analisis kesenjangan dan kesiapan GHP"
+        description: "Meninjau kondisi program prasyarat sebagai fondasi penerapan HACCP."
+      - title: "Pembentukan tim dan pemetaan proses"
+        description: "Mendampingi pembentukan tim, deskripsi produk, penggunaan yang dimaksudkan, serta diagram alir."
+      - title: "Analisis bahaya"
+        description: "Mengidentifikasi bahaya dan menilai signifikansinya pada tahapan proses yang relevan."
+      - title: "Penentuan CCP dan batas kritis"
+        description: "Menentukan CCP serta batas kritis berdasarkan analisis bahaya dan kriteria yang sesuai."
+      - title: "Penyusunan sistem pemantauan"
+        description: "Menetapkan pemantauan, tindakan koreksi, validasi, verifikasi, dokumentasi, dan rekaman."
+      - title: "Pendampingan penerapan dan evaluasi"
+        description: "Mendukung implementasi, peninjauan bukti, perbaikan, dan persiapan audit independen bila dibutuhkan."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-haccp
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu HACCP?"
+        answer: "HACCP (Hazard Analysis and Critical Control Point) adalah pendekatan sistematis untuk mengidentifikasi, mengevaluasi, dan mengendalikan bahaya keamanan pangan yang signifikan pada tahapan proses yang relevan."
+      - question: "Apakah HACCP merupakan standar ISO?"
+        answer: "Bukan. HACCP adalah sistem atau pendekatan pengendalian bahaya. ISO 22000 adalah standar sistem manajemen keamanan pangan yang mengintegrasikan prinsip dan tahapan HACCP bersama elemen sistem manajemen lainnya."
+      - question: "Mengapa GHP dan PRP harus diperhatikan?"
+        answer: "GHP dan program prasyarat membentuk kondisi dasar yang higienis dan mendukung keamanan pangan. HACCP tidak menggantikan fondasi tersebut, melainkan menambahkan pengendalian terarah terhadap bahaya signifikan."
+      - question: "Apakah semua organisasi harus memiliki CCP?"
+        answer: "Tidak. CCP ditetapkan berdasarkan hasil analisis bahaya dan kriteria yang sesuai dengan produk serta proses. Tidak semua tahapan proses otomatis menjadi CCP."
+      - question: "Apakah HACCP hanya untuk pabrik makanan?"
+        answer: "Tidak. Penerapan dapat disesuaikan untuk produksi primer, pengolahan, pengemasan, penyimpanan, transportasi, distribusi, jasa boga, dan berbagai aktivitas lain dalam rantai pangan."
+      - question: "Apakah PEI Sinergi melakukan pengujian laboratorium?"
+        answer: "Pengujian laboratorium dan penerbitan hasil uji bukan bagian dari jasa konsultansi HACCP ini. Bila diperlukan, organisasi perlu menggunakan laboratorium yang sesuai dan kompeten."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat HACCP?"
+        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem keamanan pangan, bukan lembaga sertifikasi. Penilaian atau keputusan sertifikasi dilakukan oleh pihak independen sesuai skema yang digunakan."
+      - question: "Apakah sertifikasi HACCP dijamin setelah pendampingan?"
+        answer: "Tidak. PEI Sinergi membantu organisasi membangun dan mengevaluasi sistem. Hasil penilaian atau keputusan sertifikasi berada di luar kewenangan konsultan."
