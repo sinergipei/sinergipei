@@ -14,6 +14,9 @@ export interface HeroBlock {
   title: string;
   titleAccent?: string | null;
   description: string;
+  descriptionSlides?: string[];
+  descriptionEffect?: 'fade' | 'slide-left' | 'slide-up' | 'blur-in' | 'fade-up';
+  descriptionInterval?: number;
   image?: { src: string | null; alt: string | null } | null;
   mediaLabel?: string | null;
   visualVariant?: 'environmental' | null;
