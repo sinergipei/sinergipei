@@ -6,13 +6,15 @@ Tanggal riset: 24 Desember 2026
 
 Acuan standar yang tercantum pada publikasi resmi IATF adalah **IATF 16949:2016**, edisi pertama, diterbitkan 1 Oktober 2016. Standar ini menetapkan persyaratan sistem manajemen mutu untuk organisasi dalam rantai pasok otomotif dan diterapkan bersama ISO 9001:2015 serta persyaratan khusus pelanggan (Customer-Specific Requirements/CSR) yang relevan.
 
-Hingga tanggal riset, publikasi resmi IATF masih mencantumkan IATF 16949:2016 sebagai standar yang tersedia. Halaman resmi IATF juga memuat Sanctioned Interpretations (SIs) IATF 16949, termasuk SI #27–30 yang diterbitkan November 2025. Karena itu, penerapan perlu memperhatikan standar, interpretasi resmi, FAQ, dan CSR terkini, bukan hanya salinan standar tahun 2016.
+Hingga tanggal riset, publikasi resmi IATF masih mencantumkan IATF 16949:2016 sebagai standar yang tersedia. Proses revisi IATF 16949:2016 (Revision 2) telah diumumkan IATF pada Oktober 2024. Namun, pada tanggal riset, halaman publikasi resmi IATF masih mencantumkan IATF 16949:2016 dan belum menampilkan edisi pengganti yang telah diterbitkan. IATF terus menerbitkan pembaruan SI/FAQ dan pembaruan CSR pelanggan; misalnya Ford memperbarui CSR IATF 16949 dan PPAP dengan tanggal efektif 9 November 2026. Karena itu, penerapan perlu memperhatikan publikasi resmi dan CSR terkini, bukan hanya salinan standar tahun 2016.
 
 **Pembedaan penting:** IATF Rules 6th Edition adalah aturan skema untuk mencapai dan mempertahankan pengakuan IATF bagi lembaga sertifikasi dan proses sertifikasi. Rules edisi ke-6 diterbitkan April 2024 dan berlaku 1 Januari 2025. Rules bukan edisi baru dari standar IATF 16949:2016.
 
 Sumber utama:
 - IATF, IATF Publications: https://www.iatfglobaloversight.org/iatf-publications/
 - IATF, IATF 16949:2016 Sanctioned Interpretations: https://www.iatfglobaloversight.org/iatf-169492016/iatf-169492016-sis/
+- IATF, Stakeholder Communiqué SC-2024-006 (IATF 16949 Revision 2): https://www.iatfglobaloversight.org/news/24-october-2024-stakeholder-communique-sc-2024-006/
+- IATF, Latest News and CSR updates (including Ford CSR effective 9 November 2026): https://www.iatfglobaloversight.org/
 - IATF, Rules 6th Edition publication: https://www.iatfglobaloversight.org/news/1-april-2024-rules-6th-publication/
 - IATF, Rules 6th Edition Sanctioned Interpretations (November 2025): https://www.iatfglobaloversight.org/wp/wp-content/uploads/2025/11/IATF-Rules-6th-Edition_Sanctioned-Interpretations-November-2025.pdf
 - AIAG, IATF 16949:2016 overview: https://www.aiag.org/expertise-areas/quality/iatf-16949-2016
@@ -82,7 +84,8 @@ Halaman layanan sebaiknya menjelaskan:
 - Jelaskan bahwa standar diterapkan bersama ISO 9001:2015 dan CSR relevan.
 - Jangan menyebut Rules 6th Edition sebagai edisi baru standar IATF 16949.
 - Cantumkan bahwa Rules 6th Edition berlaku sejak 1 Januari 2025.
-- Rujuk SI/FAQ IATF terbaru; pada tanggal riset halaman resmi memuat SI #27–30 (November 2025).
+- Proses revisi IATF 16949 Revision 2 telah diumumkan; jangan menyebut edisi pengganti telah terbit sebelum tercantum pada publikasi resmi.
+- Periksa SI/FAQ dan CSR terbaru secara berkala; CSR pelanggan dapat berubah dan memiliki tanggal efektif masing-masing. Pada November 2026 IATF memuat pembaruan Ford CSR dengan tanggal efektif 9 November 2026.
 - Jangan menyatakan semua perusahaan otomotif otomatis eligible untuk sertifikasi.
 - Jangan menyamakan pemasok logistik, dealer, bengkel, atau distributor dengan ruang lingkup manufaktur otomotif yang eligible.
 - Bedakan persyaratan standar dari manual pendukung industri (APQP, PPAP, FMEA, Control Plan, MSA, SPC) dan CSR pelanggan.
