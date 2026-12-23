@@ -1,0 +1,308 @@
+schemaVersion: 1
+type: service
+id: 37001
+slug: konsultan-iso-37001
+path: /services/konsultan-iso-37001/
+lang: id
+translationKey: service-konsultan-iso-37001
+title: "Konsultan ISO 37001"
+intro: "PEI Sinergi mendampingi organisasi membangun dan menerapkan Sistem Manajemen Anti-Penyuapan yang proporsional terhadap konteks, aktivitas, dan risiko penyuapan yang dihadapi."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Anti-Penyuapan berdasarkan ISO 37001:2025."
+metaDescription: "Konsultan ISO 37001:2025 untuk pendampingan Sistem Manajemen Anti-Penyuapan, penilaian risiko, uji tuntas, pengendalian, kebijakan, dan persiapan audit independen."
+excerpt: "Pendampingan Sistem Manajemen Anti-Penyuapan untuk membantu organisasi mencegah, mendeteksi, dan merespons risiko penyuapan melalui kontrol yang proporsional."
+serviceType: konsultansi sistem manajemen anti-penyuapan
+standard:
+  code: "ISO 37001"
+  edition: "2025"
+  title: "Anti-bribery management systems — Requirements with guidance for use"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Instansi pemerintah dan organisasi sektor publik"
+  - "Perusahaan swasta dari berbagai sektor dan skala"
+  - "Badan usaha milik negara dan badan usaha milik daerah"
+  - "Organisasi nirlaba, yayasan, dan lembaga sosial"
+  - "Perusahaan yang berinteraksi dengan mitra bisnis, pemasok, agen, atau perantara"
+  - "Organisasi yang mengikuti pengadaan, tender, kemitraan, atau proyek berisiko penyuapan"
+scope:
+  included:
+    - "Analisis konteks organisasi, pihak berkepentingan, ruang lingkup, dan kewajiban anti-penyuapan yang relevan."
+    - "Pemetaan aktivitas, proses, lokasi, transaksi, dan hubungan bisnis yang memiliki paparan risiko penyuapan."
+    - "Pendampingan penilaian risiko penyuapan serta penentuan kontrol yang wajar dan proporsional."
+    - "Penyusunan atau peninjauan kebijakan anti-penyuapan, sasaran, peran, tanggung jawab, dan fungsi kepatuhan."
+    - "Pengembangan mekanisme uji tuntas berbasis risiko terhadap personel, rekan bisnis, proyek, dan transaksi."
+    - "Peninjauan pengendalian keuangan dan non-keuangan, termasuk hadiah, jamuan, donasi, sponsor, dan konflik kepentingan sesuai konteks."
+    - "Pendampingan komunikasi, pelatihan, kanal pelaporan, penanganan kekhawatiran, dan tindak lanjut ketidaksesuaian."
+    - "Pendampingan pemantauan, audit internal, tinjauan manajemen, tindakan koreksi, dan persiapan audit independen."
+  excluded:
+    - "Penerbitan sertifikat ISO 37001, pelaksanaan audit sertifikasi, atau keputusan sertifikasi."
+    - "Jaminan bahwa organisasi bebas dari penyuapan, korupsi, pelanggaran, atau risiko hukum."
+    - "Jaminan keberhasilan tender, penerimaan sebagai pemasok, atau persetujuan dari pihak ketiga."
+    - "Investigasi forensik, audit investigatif, pengumpulan bukti untuk proses pidana, atau penegakan hukum."
+    - "Opini hukum dan pengganti penasihat hukum mengenai kewajiban atau perkara anti-penyuapan."
+    - "Pengambilalihan tanggung jawab pimpinan, fungsi kepatuhan, atau kewajiban hukum organisasi."
+deliverables:
+  - "Hasil analisis kesenjangan dan rencana kerja penerapan ISO 37001:2025."
+  - "Pemetaan konteks, ruang lingkup, proses, pihak berkepentingan, dan paparan risiko penyuapan."
+  - "Metodologi dan register penilaian risiko penyuapan sesuai konteks organisasi."
+  - "Kebijakan, prosedur, dan informasi terdokumentasi Sistem Manajemen Anti-Penyuapan."
+  - "Perangkat uji tuntas dan pengendalian keuangan maupun non-keuangan berbasis risiko."
+  - "Materi komunikasi dan pelatihan serta mekanisme pelaporan dan tindak lanjut."
+  - "Rencana pemantauan, audit internal, tinjauan manajemen, dan evaluasi kesiapan."
+process:
+  - "Diskusi konteks, aktivitas, hubungan bisnis, dan tujuan penerapan Sistem Manajemen Anti-Penyuapan."
+  - "Analisis kesenjangan terhadap ISO 37001:2025 dan pemetaan kewajiban yang relevan."
+  - "Identifikasi serta penilaian risiko penyuapan berdasarkan proses dan hubungan bisnis."
+  - "Perancangan kebijakan, peran, uji tuntas, serta pengendalian yang proporsional."
+  - "Pendampingan penerapan kontrol, komunikasi, pelatihan, dan mekanisme pelaporan."
+  - "Evaluasi melalui pemantauan, audit internal, tinjauan manajemen, dan tindakan perbaikan."
+  - "Persiapan organisasi menghadapi audit atau evaluasi oleh pihak independen."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO 37001"
+  - "ISO 37001:2025"
+  - "Sistem Manajemen Anti-Penyuapan"
+  - "SMAP"
+  - "ABMS"
+  - "Manajemen Risiko Penyuapan"
+relatedServiceIds:
+  - 9001
+  - 27001
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO 37001?"
+    answer: "ISO 37001 adalah standar internasional yang menetapkan persyaratan dan panduan Sistem Manajemen Anti-Penyuapan untuk membantu organisasi mencegah, mendeteksi, dan merespons penyuapan."
+  - question: "Edisi ISO 37001 apa yang menjadi acuan saat ini?"
+    answer: "Acuan terbaru adalah ISO 37001:2025 edisi kedua yang diterbitkan pada Februari 2025. Edisi ISO 37001:2016 telah berstatus withdrawn pada katalog resmi ISO."
+  - question: "Siapa yang dapat menerapkan ISO 37001?"
+    answer: "Standar ini dapat diterapkan organisasi publik, swasta, maupun nirlaba dari berbagai ukuran dan sektor. Ruang lingkup dan kontrol ditentukan berdasarkan konteks serta risiko penyuapan organisasi."
+  - question: "Apakah ISO 37001 hanya mengatur penyuapan yang dilakukan oleh organisasi?"
+    answer: "Tidak. Sistem juga memperhatikan risiko penyuapan yang dilakukan terhadap organisasi atau personelnya, termasuk risiko langsung maupun tidak langsung melalui pihak ketiga dalam konteks kegiatan organisasi."
+  - question: "Apakah ISO 37001 menjamin organisasi bebas dari korupsi atau penyuapan?"
+    answer: "Tidak. Sistem membantu organisasi membangun kebijakan dan kontrol untuk mencegah, mendeteksi, serta merespons risiko penyuapan. Penerapan standar tidak menghapus seluruh risiko atau menjamin tidak akan terjadi pelanggaran."
+  - question: "Apakah ISO 37001 wajib bagi semua perusahaan?"
+    answer: "Tidak ada anggapan bahwa setiap organisasi wajib memperoleh sertifikasi ISO 37001. Kebutuhan penerapan ditentukan oleh konteks, risiko, komitmen, dan kewajiban organisasi."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 37001?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Audit sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
+  - question: "Apakah pendampingan menjamin hasil audit sertifikasi?"
+    answer: "Tidak. PEI Sinergi membantu organisasi membangun sistem dan mengevaluasi kesiapan. Keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Sistem Manajemen Anti-Penyuapan"
+  title: "Perkuat integritas melalui sistem yang terukur"
+  description: "Diskusikan konteks, aktivitas, dan risiko penyuapan organisasi untuk menentukan ruang lingkup pendampingan ISO 37001:2025 yang tepat."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2037001"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iso-37001
+    eyebrow: "Sistem Manajemen Anti-Penyuapan"
+    title: "Konsultan"
+    titleAccent: "ISO 37001"
+    description: >-
+      Konsultan ISO 37001 adalah tenaga profesional yang mendampingi organisasi
+      dalam membangun, menerapkan, memelihara, dan meningkatkan Sistem Manajemen
+      Anti-Penyuapan berdasarkan ISO 37001:2025, dengan memperhatikan konteks,
+      aktivitas, hubungan bisnis, serta risiko penyuapan yang relevan.
+    descriptionSlides:
+      - >-
+        Pendampingan membantu organisasi menerjemahkan komitmen integritas
+        menjadi kebijakan, penilaian risiko, uji tuntas, dan pengendalian
+        keuangan maupun non-keuangan yang dapat diterapkan.
+      - >-
+        Sistem dirancang secara proporsional untuk membantu mencegah,
+        mendeteksi, dan merespons risiko penyuapan, termasuk risiko yang
+        melibatkan personel dan rekan bisnis.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual integritas, tata kelola, dan pengendalian risiko penyuapan"
+    primaryAction:
+      label: "Diskusikan kebutuhan SMAP"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2037001"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-pengendalian-penyuapan
+    title: "Komitmen integritas perlu didukung pengendalian yang nyata"
+    intro:
+      - "Risiko penyuapan dapat muncul dalam proses pengadaan, perizinan, penjualan, pemberian hadiah, hubungan dengan perantara, hingga interaksi dengan mitra bisnis."
+      - "Tanpa pembagian tanggung jawab, uji tuntas, dan mekanisme pelaporan yang jelas, organisasi dapat kesulitan mengenali paparan risiko serta memastikan tindakan pengendalian berjalan."
+    variant: stacked
+    items:
+      - title: "Risiko belum dipetakan"
+        description: "Aktivitas, lokasi, transaksi, dan hubungan bisnis berisiko belum dinilai secara terstruktur."
+      - title: "Uji tuntas belum konsisten"
+        description: "Pemeriksaan personel, pemasok, agen, atau mitra belum disesuaikan dengan tingkat risiko."
+      - title: "Kontrol belum terintegrasi"
+        description: "Pengendalian keuangan dan non-keuangan belum selalu terhubung dengan proses persetujuan serta pengawasan."
+      - title: "Konflik kepentingan tidak terkelola"
+        description: "Hadiah, jamuan, donasi, sponsor, dan potensi konflik kepentingan belum memiliki mekanisme penanganan yang jelas."
+      - title: "Pelaporan dan tindak lanjut lemah"
+        description: "Saluran pelaporan, penanganan kekhawatiran, investigasi internal, dan tindakan koreksi belum berjalan sebagai satu mekanisme."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-iso-37001
+    title: "Integritas diperkuat melalui sistem yang dapat dievaluasi"
+    description: "Pendampingan membantu organisasi mengubah komitmen anti-penyuapan menjadi proses, tanggung jawab, dan kontrol yang sesuai dengan profil risikonya."
+    variant: featured
+    items:
+      - eyebrow: "Pencegahan"
+        title: "Risiko dikenali lebih awal"
+        description: "Penilaian risiko membantu menentukan proses dan hubungan bisnis yang memerlukan perhatian."
+        detail: "Prioritas kontrol disesuaikan dengan konteks organisasi."
+      - eyebrow: "Uji tuntas"
+        title: "Pihak ketiga dinilai proporsional"
+        description: "Mekanisme pemeriksaan dirancang berdasarkan risiko personel, rekan bisnis, proyek, atau transaksi."
+      - eyebrow: "Pengendalian"
+        title: "Kontrol lebih terarah"
+        description: "Pengendalian keuangan dan non-keuangan dipetakan ke proses operasional."
+      - eyebrow: "Akuntabilitas"
+        title: "Pelaporan ditindaklanjuti"
+        description: "Peran, kanal pelaporan, evaluasi, dan tindakan koreksi disusun lebih jelas."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iso-37001
+    layout: wide
+    title: "Mengenal ISO 37001:2025"
+    intro: "ISO 37001:2025 menetapkan persyaratan dan panduan untuk membangun, menerapkan, memelihara, serta meningkatkan Sistem Manajemen Anti-Penyuapan bagi organisasi dari berbagai sektor."
+    source: standard
+    facts:
+      - id: edisi-acuan
+        label: "Edisi acuan"
+        text: "ISO 37001:2025, edisi kedua, diterbitkan pada 28 Februari 2025."
+      - id: cakupan
+        label: "Sektor"
+        text: "Organisasi publik, swasta, dan nirlaba dengan ruang lingkup yang ditentukan berdasarkan konteks serta aktivitasnya."
+      - id: fokus
+        label: "Fokus"
+        text: "Pencegahan, deteksi, dan respons terhadap risiko penyuapan melalui kebijakan, uji tuntas, kontrol, pelaporan, dan evaluasi."
+  - type: bento
+    component: bento-2x2-editorial
+    id: pilar-sistem-manajemen-anti-penyuapan
+    eyebrow: "Fokus penerapan"
+    title: "Empat area penting dalam pengendalian anti-penyuapan"
+    description: "Sistem yang efektif menghubungkan penilaian risiko dengan kontrol, tanggung jawab, dan mekanisme evaluasi."
+    items:
+      - eyebrow: "01 · Kepemimpinan"
+        title: "Bangun komitmen dan akuntabilitas"
+        description: "Tetapkan kebijakan, peran, tanggung jawab, dan fungsi kepatuhan anti-penyuapan."
+      - eyebrow: "02 · Penilaian risiko"
+        title: "Kenali paparan penyuapan"
+        description: "Petakan proses, transaksi, lokasi, serta hubungan bisnis yang relevan."
+      - eyebrow: "03 · Pengendalian"
+        title: "Terapkan uji tuntas dan kontrol"
+        description: "Rancang pemeriksaan pihak terkait serta kontrol keuangan dan non-keuangan yang proporsional."
+      - eyebrow: "04 · Evaluasi"
+        title: "Pantau dan tindak lanjuti"
+        description: "Kelola pelaporan, pemantauan, audit, tindakan koreksi, dan peningkatan."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-iso-37001
+    layout: wide
+    title: "Untuk organisasi publik, swasta, dan nirlaba"
+    intro: "ISO 37001 dapat diterapkan pada berbagai jenis organisasi. Fokus dan kedalaman pengendalian disesuaikan dengan konteks, aktivitas, hubungan bisnis, dan tingkat risiko penyuapan."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-iso-37001
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat pengendalian disesuaikan dengan profil risiko serta proses organisasi. Hasil pendampingan tidak menggantikan nasihat hukum atau investigasi."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-iso-37001
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan ditentukan berdasarkan konteks, aktivitas, hubungan bisnis, dan risiko penyuapan organisasi."
+    variant: default
+    items:
+      - category: "Konteks dan kepemimpinan"
+        title: "Menetapkan arah sistem"
+        description: "Memahami konteks, pihak berkepentingan, kebijakan, ruang lingkup, dan tanggung jawab anti-penyuapan."
+        points:
+          - "Konteks dan ruang lingkup SMAP"
+          - "Kebijakan serta peran kepatuhan"
+      - category: "Penilaian risiko"
+        title: "Memetakan paparan penyuapan"
+        description: "Menilai aktivitas, transaksi, lokasi, dan hubungan bisnis yang dapat menimbulkan risiko."
+        points:
+          - "Metodologi penilaian risiko"
+          - "Register dan prioritas risiko"
+      - category: "Uji tuntas"
+        title: "Menilai personel dan rekan bisnis"
+        description: "Menyusun pemeriksaan berbasis risiko sesuai hubungan, proyek, dan transaksi organisasi."
+        points:
+          - "Uji tuntas pihak terkait"
+          - "Evaluasi risiko hubungan bisnis"
+      - category: "Pengendalian operasional"
+        title: "Menerapkan kontrol yang proporsional"
+        description: "Meninjau kontrol keuangan dan non-keuangan serta pengelolaan situasi rawan penyuapan."
+        points:
+          - "Kontrol persetujuan dan transaksi"
+          - "Hadiah, jamuan, donasi, dan konflik kepentingan"
+      - category: "Komunikasi dan pelaporan"
+        title: "Membangun kesadaran dan respons"
+        description: "Mengembangkan pelatihan, komunikasi, kanal pelaporan, serta tindak lanjut kekhawatiran."
+        points:
+          - "Komunikasi dan pelatihan"
+          - "Mekanisme pelaporan dan tindak lanjut"
+      - category: "Evaluasi dan perbaikan"
+        title: "Menilai efektivitas sistem"
+        description: "Menghubungkan pemantauan, audit internal, tinjauan manajemen, tindakan koreksi, dan peningkatan."
+        points:
+          - "Audit internal dan tinjauan manajemen"
+          - "Tindakan koreksi dan evaluasi efektivitas"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iso-37001
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi konteks dan kebutuhan"
+        description: "Memahami aktivitas, hubungan bisnis, komitmen, dan tujuan penerapan Sistem Manajemen Anti-Penyuapan."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau kondisi sistem terhadap ISO 37001:2025 serta kewajiban yang relevan."
+      - title: "Penilaian risiko penyuapan"
+        description: "Memetakan proses, transaksi, lokasi, dan pihak terkait untuk menentukan prioritas pengendalian."
+      - title: "Perancangan kebijakan dan kontrol"
+        description: "Menyusun kebijakan, peran, uji tuntas, serta pengendalian keuangan dan non-keuangan."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung komunikasi, pelatihan, pelaksanaan kontrol, dan mekanisme pelaporan."
+      - title: "Evaluasi dan persiapan audit"
+        description: "Mendampingi pemantauan, audit internal, tinjauan manajemen, tindakan perbaikan, dan evaluasi kesiapan."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-37001
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO 37001?"
+        answer: "ISO 37001 adalah standar internasional untuk Sistem Manajemen Anti-Penyuapan yang membantu organisasi mencegah, mendeteksi, dan merespons risiko penyuapan."
+      - question: "Apakah acuan terbaru ISO 37001:2025?"
+        answer: "Ya. ISO 37001:2025 edisi kedua diterbitkan pada Februari 2025 dan menggantikan edisi 2016 yang kini berstatus withdrawn pada katalog ISO."
+      - question: "Apakah ISO 37001 berlaku untuk perusahaan swasta saja?"
+        answer: "Tidak. Standar ini dapat digunakan organisasi publik, swasta, maupun nirlaba dari berbagai ukuran dan sektor."
+      - question: "Apakah sertifikasi menjamin organisasi bebas penyuapan?"
+        answer: "Tidak. Sistem membantu membangun kontrol untuk mengelola risiko, tetapi tidak menghapus seluruh risiko atau menjamin tidak terjadi pelanggaran."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 37001?"
+        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping sistem manajemen, bukan lembaga sertifikasi. Sertifikasi dilakukan oleh lembaga sertifikasi independen."
+      - question: "Apakah pendampingan menjamin hasil audit?"
+        answer: "Tidak. PEI Sinergi mendampingi penerapan dan evaluasi kesiapan. Keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."
