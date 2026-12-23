@@ -79,6 +79,12 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
           </div>
         )}
 
+        {block.type === 'paragraph' && (
+          <div class="block-paragraph">
+            <RichParagraph text={block.text} segments={block.segments} />
+          </div>
+        )}
+
         {block.type === 'benefits' && (
           <div class="block-benefits">
             {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
