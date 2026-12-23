@@ -1,7 +1,7 @@
 # Rencana Produksi Konten Layanan ISO PEI Sinergi
 
 > Dokumen kerja: acuan awal produksi konten layanan ISO.  
- > Status: perencanaan dan produksi pilot; inventaris serta edisi standar tetap wajib diverifikasi sebelum publikasi.
+> Status: perencanaan dan produksi pilot; inventaris serta edisi standar tetap wajib diverifikasi sebelum publikasi.
 
 ## Tujuan
 
