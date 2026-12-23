@@ -18,7 +18,6 @@ const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((
 const footer = prepareFooterData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })) });
 const page = pages.find((e) => e.data.path === '/services/');
 const published = page?.data.draft === false;
-const preview = published || import.meta.env.DEV;
 const title = published ? page.data.title : 'Layanan Konsultansi';
 const description = published ? page.data.metaDescription : 'Jelajahi layanan konsultansi dan pendampingan sistem manajemen PEI Sinergi.';
 const hero = published ? page.data.blocks.find((block) => block.type === 'hero') : undefined;
