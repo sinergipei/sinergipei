@@ -90,7 +90,7 @@ pubDate: "2026-12-23T00:00:00Z"
 updatedDate: "2026-12-23T00:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
-draft: true
+draft: false
 cta:
   enabled: true
   variant: split
