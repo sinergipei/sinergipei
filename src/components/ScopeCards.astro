@@ -111,6 +111,10 @@ const { items, variant = 'default' } = Astro.props;
   .scope-card--featured { padding: 1.25rem; border: 1px solid var(--brand-orange, #c2410c); border-radius: var(--radius-lg, 1.25rem); background: var(--brand-orange-soft, #fff3e6); }
   .scope-card--featured .scope-card__number { background: var(--brand-orange-container, #ffedd5); border-color: var(--brand-orange-deep, #9a3412); }
 
+  @media (max-width: 1023px) {
+    .scope-cards--compact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
   @media (max-width: 767px) {
     .scope-cards,
     .scope-cards--compact { grid-template-columns: minmax(0, 1fr); }
