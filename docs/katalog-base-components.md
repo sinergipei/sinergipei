@@ -127,3 +127,28 @@ Integrasi:
 | Process Steps | Ya | Ya, untuk blok `howto` | Grid, Vertical |
 
 Base components sudah dibuat, tetapi belum seluruhnya divalidasi melalui build lokal dalam sesi ini. Pemilik repository menyampaikan bahwa build lokal sebelumnya lulus; setelah perubahan komponen ini, build/check perlu dijalankan kembali untuk memverifikasi integrasi terbaru.
+
+
+## 5. CTA
+
+File: `src/components/CTA.astro`
+
+Tujuan: menyediakan satu keluarga ajakan tindakan yang dapat digunakan sebagai CTA inline maupun CTA global halaman.
+
+Sumber data:
+- CTA inline: blok `type: cta`, `component: call-to-action`; field `action` dipetakan ke `primaryAction`.
+- CTA global: field tingkat halaman `cta` pada frontmatter/YAML. Ditampilkan setelah seluruh blok konten dan sebelum footer jika tersedia dan tidak dinonaktifkan.
+
+Varian: `primary`, `split`, `compact`. Kedua mode memakai komponen yang sama.
+
+## 6. Rich Paragraph
+
+File: `src/components/RichParagraph.astro`
+
+Tujuan: merender paragraf editorial dengan teks biasa maupun segmen tautan internal/eksternal.
+
+Kontrak:
+- Format lama `text` tetap didukung.
+- Format baru memakai `segments`, berupa array objek `text` dan `href?`.
+- Path internal harus absolut dari root (contoh `/services/konsultan-iso-9001/`); URL eksternal dibatasi ke `https://`, `mailto:`, atau `tel:`.
+- Teks link berasal dari segmen yang sama dengan href; tidak menggunakan pencocokan string yang rawan salah sasaran.
