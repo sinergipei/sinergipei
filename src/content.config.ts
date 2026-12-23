@@ -42,9 +42,38 @@ const actionValue = z.strictObject({
   href: z.string().min(1).nullable(),
 }).nullable();
 
+const ctaConfig = z.strictObject({
+  enabled: z.boolean().default(true),
+  variant: z.enum(['primary', 'split', 'compact']).default('primary'),
+  eyebrow: z.string().min(1).nullable().optional(),
+  title: z.string().min(1),
+  description: z.string().min(1).nullable().optional(),
+  primaryAction: actionValue,
+  secondaryAction: actionValue.optional(),
+});
+
+const paragraphSegment = z.strictObject({
+  text: z.string().min(1),
+  href: z.string().min(1).optional(),
+});
+
 const paragraphContent = z.strictObject({
   type: z.literal('paragraph'),
-  text: z.string().min(1),
+  text: z.string().min(1).optional(),
+  segments: z.array(paragraphSegment).min(1).optional(),
+}).superRefine((value, ctx) => {
+  if (!value.text && !value.segments?.length) {
+    ctx.addIssue({ code: 'custom', message: 'Paragraf harus memiliki text atau segments.' });
+  }
+  for (const [index, segment] of (value.segments ?? []).entries()) {
+    if (segment.href && !/^(\/|https:\/\/|mailto:|tel:)/.test(segment.href)) {
+      ctx.addIssue({
+        code: 'custom',
+        message: 'Tautan paragraf harus berupa path internal absolut atau URL https/mailto/tel.',
+        path: ['segments', index, 'href'],
+      });
+    }
+  }
 });
 
 const contentItem = z.discriminatedUnion('type', [paragraphContent]);
@@ -248,6 +277,7 @@ const baseMeta = {
   pubDate: utcDateString,
   updatedDate: optionalUtcDateString,
   draft: z.boolean(),
+  cta: ctaConfig.nullable().optional(),
 };
 
 function withDateOrder<T extends z.ZodTypeAny>(schema: T) {
