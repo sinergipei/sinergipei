@@ -1,0 +1,324 @@
+schemaVersion: 1
+type: service
+id: 55001
+slug: konsultan-iso-55001
+path: /services/konsultan-iso-55001/
+lang: id
+translationKey: service-konsultan-iso-55001
+title: "Konsultan ISO 55001"
+intro: "PEI Sinergi mendampingi organisasi membangun dan menerapkan Sistem Manajemen Aset yang menghubungkan tujuan organisasi, pengambilan keputusan, risiko, dan pengelolaan aset sepanjang siklus hidupnya."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Aset berdasarkan ISO 55001:2024."
+metaDescription: "Konsultan ISO 55001:2024 untuk pendampingan Asset Management System: analisis kesenjangan, SAMP, risiko aset, siklus hidup, data, kinerja aset, audit internal, dan persiapan sertifikasi."
+excerpt: "Pendampingan sistem manajemen aset untuk membantu organisasi merealisasikan nilai aset, mengelola risiko, dan meningkatkan kinerja sepanjang siklus hidup."
+serviceType: konsultansi sistem manajemen aset
+standard:
+  code: "ISO 55001"
+  edition: "2024"
+  title: "Asset management — Asset management system — Requirements"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Perusahaan manufaktur dengan portofolio mesin, fasilitas, dan infrastruktur produksi"
+  - "Organisasi energi, utilitas, dan pengelola infrastruktur"
+  - "Operator transportasi, pelabuhan, bandara, dan jaringan"
+  - "Pemerintah daerah dan badan publik yang mengelola aset layanan publik"
+  - "Perusahaan properti, pengelola gedung, dan fasilitas"
+  - "Organisasi yang mengelola aset fisik, digital, atau aset lain yang penting bagi tujuan organisasi"
+scope:
+  included:
+    - "Analisis konteks, pihak berkepentingan, portofolio aset, dan ruang lingkup Asset Management System (AMS)."
+    - "Analisis kesenjangan terhadap ISO 55001:2024 dan penetapan prioritas penerapan."
+    - "Pendampingan kebijakan, sasaran, peran, tanggung jawab, dan tata kelola manajemen aset."
+    - "Penyelarasan tujuan organisasi, Strategic Asset Management Plan (SAMP), dan rencana manajemen aset."
+    - "Pengembangan kerangka pengambilan keputusan dan kriteria penciptaan nilai dari aset."
+    - "Pendampingan identifikasi risiko dan peluang serta perencanaan pengelolaan siklus hidup aset."
+    - "Peninjauan pengelolaan data, informasi, pengetahuan, kompetensi, dan pengendalian operasional."
+    - "Pendampingan pemantauan kinerja aset, audit internal, tinjauan manajemen, dan evaluasi kesiapan sertifikasi."
+  excluded:
+    - "Penerbitan sertifikat ISO 55001, pelaksanaan audit sertifikasi, atau keputusan sertifikasi."
+    - "Jaminan kelulusan audit sertifikasi atau jaminan pencapaian target finansial dan kinerja aset."
+    - "Jaminan penghematan biaya, peningkatan nilai aset, atau penghapusan seluruh risiko."
+    - "Inspeksi, pengujian, atau penilaian kondisi teknis seluruh aset sebagai pengganti kajian teknis spesialis."
+    - "Penetapan metode teknis, akuntansi, atau keuangan yang berlaku universal untuk semua jenis aset."
+    - "Pengambilalihan tanggung jawab pemilik aset, pimpinan, dan pengelola aset."
+    - "Jaminan pemenuhan otomatis seluruh kewajiban hukum dan regulasi terkait setiap kategori aset."
+deliverables:
+  - "Laporan analisis kesenjangan ISO 55001:2024 dan rekomendasi prioritas penerapan."
+  - "Pemetaan konteks, pihak berkepentingan, portofolio aset, dan ruang lingkup AMS."
+  - "Rancangan kebijakan, sasaran, struktur peran, dan tata kelola manajemen aset."
+  - "Kerangka Strategic Asset Management Plan (SAMP) dan keterkaitannya dengan tujuan organisasi."
+  - "Pemetaan risiko dan peluang serta rencana pengelolaan siklus hidup aset."
+  - "Dokumentasi proses, prosedur, instruksi, dan rekaman sesuai kebutuhan organisasi."
+  - "Indikator pemantauan kinerja aset dan sistem manajemen aset."
+  - "Rencana audit internal, bahan tinjauan manajemen, dan evaluasi kesiapan audit sertifikasi."
+process:
+  - "Diskusi tujuan organisasi, portofolio aset, tantangan, dan kebutuhan penerapan."
+  - "Penentuan ruang lingkup awal dan analisis kesenjangan terhadap ISO 55001:2024."
+  - "Pemetaan konteks, pihak berkepentingan, aset, risiko, dan peluang."
+  - "Penyelarasan sasaran, kerangka keputusan, SAMP, dan rencana manajemen aset."
+  - "Penyusunan atau penyesuaian proses, dokumentasi, data, informasi, dan pengendalian operasional."
+  - "Pendampingan penerapan serta pemantauan kinerja aset dan AMS."
+  - "Evaluasi melalui audit internal, tinjauan manajemen, dan tindakan peningkatan."
+  - "Persiapan organisasi menghadapi audit sertifikasi oleh lembaga sertifikasi independen."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO 55001"
+  - "ISO 55001:2024"
+  - "Asset Management System"
+  - "Sistem Manajemen Aset"
+  - "Strategic Asset Management Plan"
+  - "SAMP"
+  - "Asset Lifecycle Management"
+relatedServiceIds:
+  - 9001
+  - 14001
+  - 45001
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO 55001?"
+    answer: "ISO 55001 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Aset (Asset Management System/AMS) untuk membantu organisasi mengelola aset dan merealisasikan nilai sepanjang siklus hidupnya."
+  - question: "Edisi ISO 55001 apa yang menjadi acuan saat ini?"
+    answer: "Acuan terbaru adalah ISO 55001:2024 edisi kedua yang diterbitkan pada Juli 2024. Edisi ini menggantikan ISO 55001:2014."
+  - question: "Apa perbedaan ISO 55001:2024 dengan edisi 2014?"
+    answer: "Edisi 2024 memperjelas pengambilan keputusan dan nilai aset, memperkenalkan penekanan pada Strategic Asset Management Plan (SAMP), memisahkan penanganan risiko dan peluang, memperkuat pengelolaan data serta pengetahuan, dan menegaskan pengelolaan siklus hidup aset."
+  - question: "Apakah ISO 55001 hanya untuk mesin dan peralatan?"
+    answer: "Tidak. Standar ini dapat diterapkan pada berbagai jenis aset. Organisasi menentukan portofolio aset yang masuk dalam ruang lingkup AMS sesuai konteks dan tujuan pengelolaannya."
+  - question: "Organisasi apa yang dapat menerapkan ISO 55001?"
+    answer: "Berbagai organisasi yang mengandalkan aset untuk mencapai tujuan dapat menerapkannya, termasuk manufaktur, utilitas, transportasi, infrastruktur, badan publik, dan pengelola fasilitas. Ruang lingkupnya ditentukan sesuai konteks organisasi."
+  - question: "Apa itu Strategic Asset Management Plan (SAMP)?"
+    answer: "SAMP adalah rencana strategis manajemen aset yang menghubungkan tujuan organisasi dengan tujuan dan arah pengelolaan aset. Rencana ini membantu memastikan keputusan dan rencana manajemen aset selaras dengan sasaran organisasi."
+  - question: "Apakah ISO 55001 sama dengan program pemeliharaan aset?"
+    answer: "Tidak. Pemeliharaan merupakan salah satu bagian pengelolaan aset. ISO 55001 mencakup sistem yang lebih luas, termasuk tujuan, keputusan, risiko, perencanaan, pengelolaan siklus hidup, data, kinerja, dan peningkatan."
+  - question: "Apakah ISO 55001 menetapkan metode teknis untuk setiap jenis aset?"
+    answer: "Tidak. ISO 55001 menetapkan persyaratan sistem manajemen aset, bukan spesifikasi teknis, akuntansi, atau keuangan untuk setiap jenis aset. Organisasi tetap menentukan metode teknis sesuai kebutuhan dan standar terkait."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 55001?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping sistem manajemen, bukan lembaga sertifikasi. Audit sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
+  - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat ISO 55001?"
+    answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun AMS, dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan oleh lembaga sertifikasi independen berdasarkan hasil audit."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Sistem Manajemen Aset"
+  title: "Kelola aset untuk menciptakan nilai jangka panjang"
+  description: "Diskusikan portofolio aset, tujuan organisasi, dan tantangan pengelolaan siklus hidup untuk menentukan pendampingan ISO 55001 yang relevan."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2055001"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iso-55001
+    eyebrow: "Sistem Manajemen Aset"
+    title: "Konsultan"
+    titleAccent: "ISO 55001"
+    description: >-
+      Konsultan ISO 55001 adalah tenaga profesional yang mendampingi organisasi
+      memahami persyaratan, membangun, menerapkan, dan mengevaluasi Sistem
+      Manajemen Aset berdasarkan ISO 55001:2024 untuk menghubungkan tujuan
+      organisasi, keputusan, risiko, dan penciptaan nilai aset sepanjang
+      siklus hidupnya.
+    descriptionSlides:
+      - >-
+        Pendampingan membantu organisasi menyelaraskan kebijakan, sasaran,
+        Strategic Asset Management Plan, pengambilan keputusan, serta rencana
+        pengelolaan aset dengan tujuan organisasi.
+      - >-
+        Sistem manajemen aset tidak berhenti pada pemeliharaan mesin. Penerapan
+        mencakup portofolio aset, risiko, siklus hidup, data, pengetahuan,
+        kinerja, dan peningkatan sesuai konteks organisasi.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual pengelolaan portofolio dan siklus hidup aset"
+    primaryAction:
+      label: "Diskusikan kebutuhan manajemen aset"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2055001"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-manajemen-aset
+    title: "Aset perlu dikelola berdasarkan nilai dan siklus hidupnya"
+    intro:
+      - "Keputusan mengenai aset memengaruhi biaya, risiko, kinerja layanan, keselamatan, kepatuhan, dan keberlanjutan organisasi."
+      - "Tanpa arah dan pengendalian yang terhubung, keputusan investasi, operasi, pemeliharaan, pembaruan, dan penghentian aset dapat berjalan terpisah dari tujuan organisasi."
+    variant: stacked
+    items:
+      - title: "Arah pengelolaan aset belum selaras"
+        description: "Sasaran organisasi, keputusan investasi, dan prioritas pengelolaan aset belum selalu terhubung dalam satu arah strategis."
+      - title: "Portofolio aset belum terpetakan"
+        description: "Informasi mengenai aset, kondisi, fungsi, nilai, risiko, dan ketergantungannya belum terkelola secara konsisten."
+      - title: "Keputusan belum berbasis kriteria yang jelas"
+        description: "Pilihan perolehan, operasi, pemeliharaan, pembaruan, atau penghentian aset belum selalu menggunakan kerangka keputusan yang disepakati."
+      - title: "Risiko siklus hidup belum terintegrasi"
+        description: "Risiko dan peluang pada berbagai tahap siklus hidup aset belum sepenuhnya menjadi dasar rencana pengelolaan."
+      - title: "Data dan pengetahuan tersebar"
+        description: "Data, informasi, pengalaman operasional, dan pengetahuan penting belum selalu tersedia untuk mendukung keputusan."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-iso-55001
+    title: "Pengelolaan aset lebih terarah dan terukur"
+    description: "Pendampingan membantu organisasi menghubungkan tujuan, risiko, keputusan, dan kinerja aset dalam sistem yang konsisten."
+    variant: featured
+    items:
+      - eyebrow: "Keselarasan strategis"
+        title: "Arah aset lebih jelas"
+        description: "Tujuan organisasi, sasaran manajemen aset, dan rencana strategis dihubungkan."
+        detail: "SAMP membantu menjembatani strategi organisasi dan pengelolaan aset."
+      - eyebrow: "Pengambilan keputusan"
+        title: "Kriteria keputusan disepakati"
+        description: "Kerangka keputusan membantu mempertimbangkan nilai, biaya, risiko, dan kinerja aset."
+      - eyebrow: "Siklus hidup"
+        title: "Tahapan aset terhubung"
+        description: "Perencanaan, perolehan, operasi, pemeliharaan, pembaruan, dan penghentian dipertimbangkan secara sistematis."
+      - eyebrow: "Informasi dan kinerja"
+        title: "Data mendukung evaluasi"
+        description: "Informasi, pengetahuan, indikator, dan pemantauan digunakan untuk mendukung keputusan serta peningkatan."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iso-55001
+    layout: wide
+    title: "Mengenal ISO 55001:2024"
+    intro: "ISO 55001:2024 menetapkan persyaratan untuk Sistem Manajemen Aset (AMS). Standar ini membantu organisasi merealisasikan nilai dari aset sepanjang siklus hidupnya, mencapai sasaran manajemen aset, memenuhi persyaratan yang berlaku, dan meningkatkan kinerja secara berkelanjutan."
+    source: standard
+    facts:
+      - id: edisi-acuan
+        label: "Edisi acuan"
+        text: "ISO 55001:2024, edisi kedua, diterbitkan pada Juli 2024 dan menggantikan edisi 2014."
+      - id: ruang-lingkup
+        label: "Penerapan"
+        text: "Dapat digunakan berbagai jenis organisasi dan jenis aset; organisasi menetapkan portofolio aset yang termasuk dalam ruang lingkup AMS."
+      - id: fokus
+        label: "Fokus"
+        text: "Penciptaan nilai, keputusan, risiko dan peluang, SAMP, siklus hidup, data, pengetahuan, kinerja, dan peningkatan."
+  - type: bento
+    component: bento-2x2-editorial
+    id: area-utama-manajemen-aset
+    eyebrow: "Fokus penerapan"
+    title: "Empat area pengelolaan aset yang saling terhubung"
+    description: "AMS menghubungkan strategi organisasi dengan keputusan dan pelaksanaan pengelolaan aset sehari-hari."
+    items:
+      - eyebrow: "01 · Strategi"
+        title: "Selaraskan tujuan dan SAMP"
+        description: "Hubungkan sasaran organisasi, kebijakan, sasaran manajemen aset, dan rencana strategis."
+      - eyebrow: "02 · Keputusan"
+        title: "Tentukan dasar pengambilan keputusan"
+        description: "Gunakan kriteria yang mempertimbangkan nilai, biaya, risiko, kinerja, dan kebutuhan pemangku kepentingan."
+      - eyebrow: "03 · Siklus hidup"
+        title: "Kelola aset secara menyeluruh"
+        description: "Pertimbangkan kebutuhan, perolehan, operasi, pemeliharaan, pembaruan, dan penghentian aset."
+      - eyebrow: "04 · Kinerja"
+        title: "Pantau dan tingkatkan hasil"
+        description: "Manfaatkan data, informasi, pengetahuan, indikator, audit, dan tinjauan untuk peningkatan."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-iso-55001
+    layout: wide
+    title: "Untuk organisasi yang mengandalkan aset"
+    intro: "ISO 55001 dapat digunakan oleh berbagai jenis organisasi. Penerapan ditentukan berdasarkan konteks, tujuan, portofolio aset, serta batas dan keberlakuan sistem manajemen aset yang ditetapkan organisasi."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-iso-55001
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat kerja disesuaikan dengan portofolio aset, tingkat kompleksitas, proses, dan tujuan organisasi. Hasil pendampingan bukan sertifikat atau penilaian teknis menyeluruh atas kondisi aset."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-iso-55001
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan disusun berdasarkan portofolio aset, tujuan organisasi, risiko, serta proses pengelolaan siklus hidup."
+    variant: default
+    items:
+      - category: "Konteks dan kepemimpinan"
+        title: "Menetapkan arah AMS"
+        description: "Memahami konteks, pihak berkepentingan, portofolio aset, ruang lingkup, kebijakan, dan tanggung jawab."
+        points:
+          - "Konteks, ruang lingkup, dan portofolio aset"
+          - "Kebijakan, sasaran, dan peran manajemen"
+      - category: "Strategi dan keputusan"
+        title: "Menyelaraskan tujuan aset"
+        description: "Menghubungkan sasaran organisasi, SAMP, rencana manajemen aset, dan kerangka pengambilan keputusan."
+        points:
+          - "Strategic Asset Management Plan"
+          - "Kriteria dan kerangka pengambilan keputusan"
+      - category: "Risiko dan peluang"
+        title: "Mengelola ketidakpastian"
+        description: "Meninjau risiko dan peluang yang memengaruhi pencapaian sasaran serta kinerja aset."
+        points:
+          - "Identifikasi dan evaluasi risiko aset"
+          - "Rencana penanganan risiko dan peluang"
+      - category: "Siklus hidup aset"
+        title: "Mengendalikan tahapan aset"
+        description: "Meninjau perencanaan, perolehan, operasi, pemeliharaan, pembaruan, dan penghentian aset."
+        points:
+          - "Rencana pengelolaan siklus hidup"
+          - "Pengendalian kegiatan dan penyedia eksternal"
+      - category: "Data dan pengetahuan"
+        title: "Memperkuat dasar informasi"
+        description: "Meninjau kebutuhan data, informasi, kompetensi, dan pengetahuan untuk mendukung keputusan."
+        points:
+          - "Pengelolaan data dan informasi aset"
+          - "Pemeliharaan pengetahuan organisasi"
+      - category: "Kinerja dan peningkatan"
+        title: "Mengevaluasi efektivitas AMS"
+        description: "Membangun pemantauan, pengukuran, audit, tinjauan manajemen, dan tindakan peningkatan."
+        points:
+          - "Indikator kinerja aset dan AMS"
+          - "Audit internal dan tinjauan manajemen"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iso-55001
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi tujuan dan portofolio aset"
+        description: "Memahami tujuan organisasi, jenis aset, proses, tantangan, dan kebutuhan pengelolaan."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau kondisi organisasi terhadap ISO 55001:2024 dan menentukan prioritas pengembangan AMS."
+      - title: "Pemetaan konteks, aset, dan risiko"
+        description: "Mengidentifikasi ruang lingkup, pihak berkepentingan, portofolio, risiko, peluang, dan ketergantungan aset."
+      - title: "Penyelarasan strategi dan rencana"
+        description: "Mendampingi penyusunan sasaran, kerangka keputusan, SAMP, dan rencana manajemen aset."
+      - title: "Pengembangan sistem dan penerapan"
+        description: "Menyusun atau menyesuaikan dokumentasi, proses, pengendalian operasional, data, dan pengetahuan."
+      - title: "Pemantauan dan evaluasi"
+        description: "Mengevaluasi kinerja aset dan AMS melalui pemantauan, audit internal, serta tinjauan manajemen."
+      - title: "Persiapan audit sertifikasi"
+        description: "Menilai kesiapan organisasi sebelum menghadapi audit oleh lembaga sertifikasi independen."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-55001
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO 55001?"
+        answer: "ISO 55001 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Aset (Asset Management System/AMS) untuk membantu organisasi mengelola aset dan merealisasikan nilai sepanjang siklus hidupnya."
+      - question: "Edisi ISO 55001 apa yang menjadi acuan saat ini?"
+        answer: "Acuan terbaru adalah ISO 55001:2024 edisi kedua yang diterbitkan pada Juli 2024. Edisi ini menggantikan ISO 55001:2014."
+      - question: "Apakah ISO 55001 hanya untuk mesin dan peralatan?"
+        answer: "Tidak. Standar ini dapat diterapkan pada berbagai jenis aset. Organisasi menentukan portofolio aset yang masuk dalam ruang lingkup AMS sesuai konteks dan tujuan pengelolaannya."
+      - question: "Apa perbedaan ISO 55001 dengan program pemeliharaan?"
+        answer: "Pemeliharaan merupakan salah satu bagian pengelolaan aset. ISO 55001 mencakup sistem yang lebih luas, termasuk tujuan, keputusan, risiko, perencanaan, pengelolaan siklus hidup, data, kinerja, dan peningkatan."
+      - question: "Apa itu Strategic Asset Management Plan (SAMP)?"
+        answer: "SAMP adalah rencana strategis manajemen aset yang menghubungkan tujuan organisasi dengan tujuan dan arah pengelolaan aset agar keputusan dan rencana manajemen aset selaras dengan sasaran organisasi."
+      - question: "Apakah ISO 55001 menetapkan metode teknis untuk setiap jenis aset?"
+        answer: "Tidak. ISO 55001 menetapkan persyaratan sistem manajemen aset, bukan spesifikasi teknis, akuntansi, atau keuangan untuk setiap jenis aset. Organisasi menentukan metode teknis sesuai kebutuhan dan standar terkait."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 55001?"
+        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping sistem manajemen, bukan lembaga sertifikasi. Audit sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
+      - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat ISO 55001?"
+        answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun AMS, dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan oleh lembaga sertifikasi independen berdasarkan hasil audit."
