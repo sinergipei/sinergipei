@@ -1,0 +1,31 @@
+---
+interface Props {
+  image?: { src: string | null; alt: string | null } | null;
+  label?: string | null;
+  class?: string;
+}
+const { image, label = 'Visual sistem manajemen', class: className = '' } = Astro.props;
+const hasImage = Boolean(image?.src);
+---
+<div class:list={['hero-media', className, !hasImage && 'hero-media--fallback']} aria-label={hasImage ? undefined : label ?? undefined} role={hasImage ? undefined : 'img'}>
+  <div class="hero-media__fallback" aria-hidden="true">
+    <span class="hero-media__grid"></span>
+    <span class="hero-media__ring hero-media__ring--one"></span>
+    <span class="hero-media__ring hero-media__ring--two"></span>
+    <span class="hero-media__orb"></span>
+    <span class="hero-media__caption">{label}</span>
+  </div>
+  {hasImage && <img src={image!.src!} alt={image!.alt ?? ''} width="1536" height="1024" loading="eager" fetchpriority="high" decoding="async" onerror="this.hidden = true; this.parentElement?.classList.add('hero-media--fallback')" />}
+</div>
+<style>
+.hero-media{position:relative;isolation:isolate;display:block;min-width:0;overflow:hidden;aspect-ratio:4/3;border:1px solid color-mix(in srgb,var(--brand-contrast) 16%,transparent);border-radius:var(--radius-2xl,2rem);background:linear-gradient(145deg,#e6f0fa,#fff3e6 58%,#f8d9c3);box-shadow:var(--elevation-3)}
+.hero-media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-media__fallback{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 75% 24%,#fff9 0,transparent 35%),linear-gradient(135deg,#d9e9f6,#fff0df 58%,#f5c8a9)}
+.hero-media:not(.hero-media--fallback) .hero-media__fallback{display:none}
+.hero-media__grid{position:absolute;inset:0;background-image:linear-gradient(#0f4c8114 1px,transparent 1px),linear-gradient(90deg,#0f4c8114 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(135deg,#000,transparent 85%)}
+.hero-media__ring{position:absolute;width:62%;aspect-ratio:1;border:1px solid #0f4c8140;border-radius:50%;right:-8%;top:4%;box-shadow:0 0 0 22px #0f4c8108,0 0 0 46px #0f4c8108}
+.hero-media__ring--two{width:36%;right:12%;top:22%;border-color:#c2410c66;box-shadow:0 0 0 18px #c2410c0d}
+.hero-media__orb{position:absolute;width:23%;aspect-ratio:1;right:24%;top:28%;border-radius:50%;background:linear-gradient(135deg,#0f4c81,#4b91bc);box-shadow:inset -18px -18px 30px #092b4a66,0 22px 50px #0b355b30}
+.hero-media__caption{position:absolute;left:1.5rem;bottom:1.25rem;color:#0b355b;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+@media(prefers-reduced-motion:no-preference){.hero-media__orb{animation:hero-orb-drift 8s ease-in-out infinite alternate}@keyframes hero-orb-drift{to{transform:translate3d(0,-10px,0)}}}
+</style>
