@@ -96,7 +96,7 @@ Token bersama tambahan untuk radius, border, elevation, grid gap, emphasis motio
 4. Varian visual belum memiliki sistem penamaan/kontrak yang diterapkan secara konsisten di semua keluarga.
 5. Konten `src/content/services/` saat ini hanya berisi `_template.yml`; halaman layanan nyata belum tersedia untuk menguji komponen secara menyeluruh.
 6. `src/content/pages/home.yml` masih draft dengan placeholder, sehingga bukan sumber konten final untuk penilaian visual.
-7. Repository memiliki route indeks dan detail layanan, tetapi status build/test belum diverifikasi dalam audit ini. Pemeriksaan GitHub file saja tidak menjalankan perintah npm.
+7. Repository memiliki route indeks dan detail layanan. Validasi otomatis melalui GitHub Actions telah dijalankan pada commit `38b97f6`; rincian hasil CI dicatat pada bagian 10.
 8. Acuan warna kini diselaraskan: oranye tua adalah primary, oranye cerah sebagai aksen, krem sebagai surface, dan biru sebagai warna kontras/fokus. `docs/urutan-membangun-tampilan.md` telah diperbaiki agar sesuai dengan `docs/palet-warna.md` dan token CSS aktif.
 
 ## 5. Keputusan kerja setelah audit
@@ -119,14 +119,14 @@ Counter proyek: **7/7**
 | 1/7 Audit repository dan teknologi | Selesai |
 | 2/7 Pemetaan komponen existing dan kebutuhan | Selesai |
 | 3/7 Penetapan design tokens dan identitas visual | Selesai |
-| 4/7 Pembuatan base components | Selesai; perlu validasi build setelah perubahan |
-| 5/7 Pembuatan component variants | Selesai; perlu validasi build setelah perubahan |
+| 4/7 Pembuatan base components | Selesai; pemeriksaan CI lulus |
+| 5/7 Pembuatan component variants | Selesai; pemeriksaan CI lulus |
 | 6/7 Implementasi halaman Konsultan ISO 9001 | Draft implementasi tersedia; menunggu review dan uji browser |
-| 7/7 Pengujian, penyempurnaan, dokumentasi | Berjalan; pemeriksaan lokal dan browser masih menunggu |
+| 7/7 Pengujian, penyempurnaan, dokumentasi | Berjalan; CI lulus, review browser/responsif dan persetujuan konten masih menunggu |
 
 ### Batas audit
 
-Audit ini bersumber dari file dan struktur repository pada branch `main`. Perintah `npm run check`, `npm run test`, dan `npm run build` belum dijalankan, sehingga tidak ada klaim bahwa build atau test telah lulus.
+Audit ini bersumber dari file dan struktur repository pada branch `main`. Pemeriksaan otomatis sudah dijalankan oleh GitHub Actions; pemeriksaan visual browser, responsivitas, aksesibilitas secara manual, dan persetujuan konten masih memerlukan review.
 
 
 ## 7. Hasil tahap 4/7 — Base components
@@ -171,4 +171,4 @@ Tahap 6 dianggap selesai pada tingkat implementasi draft. Persetujuan isi, pemer
 
 Review statis telah dilakukan terhadap registry, skema Zod, SectionShell, BlockRenderer, komponen, data layanan, dan perlakuan draft preview. Perbaikan kontras Benefit Cards Featured dan breakpoint Scope Cards Compact juga telah diterapkan.
 
-Validasi runtime belum selesai. `npm run check:ids`, `npm run check`, `npm run test`, `npm run build`, dan pemeriksaan visual browser harus dijalankan pada working tree lokal setelah sinkronisasi branch. Checklist rinci ada di `docs/validasi-pilot-konsultan-iso-9001.md`.
+Validasi otomatis CI telah lulus pada commit `38b97f671985c192384fcffe5a103cbbef809af5` (GitHub Actions run #3). Job `Validate, test, and build` berhasil menyelesaikan instalasi dependency, `npm run check` (termasuk `check:ids`, `astro sync`, dan TypeScript), `npm test`, serta `npm run build`. Workflow menetapkan `SITE_URL=http://konsultan-iso.lan` agar konfigurasi Astro memiliki origin pada runner CI.\n\nYang belum selesai adalah review visual di browser pada desktop/tablet/mobile, pemeriksaan interaksi dan aksesibilitas manual, serta persetujuan editorial sebelum draft dipublikasikan. Checklist rinci ada di `docs/validasi-pilot-konsultan-iso-9001.md`.
