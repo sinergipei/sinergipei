@@ -111,7 +111,28 @@ blocks:
     eyebrow: "Sistem Manajemen Lingkungan • Edisi 2026"
     title: "Konsultan"
     titleAccent: "ISO 14001"
-    description: "Konsultan ISO 14001 membantu organisasi membangun, menerapkan, dan mengevaluasi Sistem Manajemen Lingkungan (SML) berdasarkan ISO 14001:2026. Pendampingan dapat mencakup identifikasi aspek dan dampak lingkungan, evaluasi kewajiban penaatan, penetapan sasaran lingkungan, pengendalian operasional, pemantauan kinerja, audit internal, serta persiapan transisi dari ISO 14001:2015 dan audit oleh lembaga sertifikasi independen bila organisasi memilih sertifikasi."
+    description: >-
+      Konsultan ISO 14001 merupakan tenaga profesional yang mendampingi organisasi
+      dalam merancang, menerapkan, memelihara, dan mengembangkan Sistem Manajemen
+      Lingkungan (SML) berdasarkan standar ISO 14001, termasuk meninjau kebutuhan
+      penyesuaian terhadap edisi 2026 dan mempersiapkan organisasi menghadapi
+      audit sertifikasi independen bila memilih sertifikasi.
+    descriptionSlides:
+      - >-
+        Konsultan ISO 14001 membantu organisasi membangun, menerapkan, dan
+        mengevaluasi Sistem Manajemen Lingkungan (SML) berdasarkan ISO 14001:2026.
+        Pendampingan dapat mencakup identifikasi aspek dan dampak lingkungan,
+        evaluasi kewajiban penaatan, penetapan sasaran lingkungan, pengendalian
+        operasional, pemantauan kinerja, audit internal, serta persiapan transisi
+        dari ISO 14001:2015.
+      - >-
+        Konsultan ISO 14001 menjadi mitra pendamping organisasi dalam membangun
+        pengelolaan lingkungan yang sistematis. Pekerjaan dapat dimulai dari
+        pemetaan risiko dan peluang lingkungan, penentuan pengendalian yang
+        sesuai, hingga evaluasi efektivitas sistem dan peningkatan kinerja
+        lingkungan secara berkelanjutan.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
     image: null
     mediaLabel: "Alur pengelolaan aspek, dampak, dan kinerja lingkungan"
     primaryAction:
