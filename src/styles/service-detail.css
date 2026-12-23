@@ -358,3 +358,41 @@
 @media (min-width: 768px) and (max-width: 1023px) {
   .site-page--service[data-entry-id="14001"] .page-section--scope .scope-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Checkerboard treatment for ISO 14001 scope cards. */
+.site-page--service[data-entry-id="14001"] .page-section--scope .scope-card {
+  border-color: #cbd4d8;
+  background: #f6faff;
+  color: #102c47;
+}
+.site-page--service[data-entry-id="14001"] .page-section--scope .scope-card:nth-child(odd) {
+  border-color: #c3dff0;
+  background: #c3dff0;
+  color: #102c47;
+}
+.site-page--service[data-entry-id="14001"] .page-section--scope .scope-card:nth-child(even) {
+  border-color: #cbd4d8;
+  background: #f6faff;
+  color: #102c47;
+}
+.site-page--service[data-entry-id="14001"] .page-section--scope .scope-card :is(.scope-card__category, .scope-card__description, .scope-card__points) {
+  color: #40596c;
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .site-page--service[data-entry-id="14001"] .page-section--scope .scope-card:nth-child(odd) {
+    background: #c3dff0;
+  }
+  .site-page--service[data-entry-id="14001"] .page-section--scope .scope-card:nth-child(even) {
+    background: #f6faff;
+  }
+  .site-page--service[data-entry-id="14001"] .page-section--scope .scope-card:nth-child(4n + 1),
+  .site-page--service[data-entry-id="14001"] .page-section--scope .scope-card:nth-child(4n) {
+    border-color: #c3dff0;
+    background: #c3dff0;
+  }
+  .site-page--service[data-entry-id="14001"] .page-section--scope .scope-card:nth-child(4n + 2),
+  .site-page--service[data-entry-id="14001"] .page-section--scope .scope-card:nth-child(4n + 3) {
+    border-color: #cbd4d8;
+    background: #f6faff;
+  }
+}
