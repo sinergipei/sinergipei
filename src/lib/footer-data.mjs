@@ -1,5 +1,15 @@
 import { selectFooterServices } from './footer-services.mjs';
 
+/** Build the complete display title used by the hero and footer. */
+function getServiceDisplayTitle(blocks = []) {
+  const hero = blocks.find((block) => block.type === 'hero');
+  if (!hero) return '';
+  return [hero.title, hero.titleAccent]
+    .filter((part) => typeof part === 'string' && part.trim())
+    .map((part) => part.trim())
+    .join(' ');
+}
+
 /** Prepare display props from YAML collection entries before rendering SiteFooter. */
 export function prepareFooterData({ site, pageEntries, serviceEntries, currentServiceId = null, relatedServiceIds = [] }) {
   const pageItems = pageEntries
@@ -8,7 +18,7 @@ export function prepareFooterData({ site, pageEntries, serviceEntries, currentSe
     .map(({ data }) => ({ id: data.id, path: data.path, menuLabel: data.menuLabel }));
   const relatedIds = [currentServiceId, ...relatedServiceIds].filter((id) => Number.isSafeInteger(id) && id > 0);
   const serviceItems = selectFooterServices(serviceEntries, relatedIds)
-    .map(({ data }) => ({ id: data.id, path: data.path, title: data.blocks.find((block) => block.type === 'hero').title }));
+    .map(({ data }) => ({ id: data.id, path: data.path, title: getServiceDisplayTitle(data.blocks) }));
 
   return {
     brandLabel: site.brandName,
