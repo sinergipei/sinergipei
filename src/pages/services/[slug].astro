@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageShell from '../../components/PageShell.astro';
-import SharedHero from '../../components/SharedHero.astro';
+import SharedHero from '../../components/SharedHero.astro';\nimport SplitHero from '../../components/SplitHero.astro';\nimport EditorialHero from '../../components/EditorialHero.astro';\nimport VisualHero from '../../components/VisualHero.astro';
 import BlockRenderer from '../../components/BlockRenderer.astro';
 import LayoutContainer from '../../components/LayoutContainer.astro';
 import SectionShell from '../../components/SectionShell.astro';
@@ -36,7 +36,7 @@ const graph = entry.data.draft ? null : createPageGraph({
 ---
 <BaseLayout title={entry.data.title} siteName={siteIdentity.siteName} description={entry.data.metaDescription} canonicalPath={entry.data.path} lang={entry.data.lang} navigationItems={nav.items} navigationLabel={nav.ariaLabel} skipToContentLabel={siteIdentity.navigation.skipToContentLabel} footer={footer} graph={graph} noindex={entry.data.draft} visualTheme={entry.data.id === 9001 ? 'service-blue' : undefined}>
   <PageShell entryId={entry.data.id} kind="service">
-    {hero && <SharedHero block={hero} />}
+    {hero && (hero.component === 'split-hero' ? <SplitHero block={hero} /> : hero.component === 'editorial-hero' ? <EditorialHero block={hero} /> : hero.component === 'visual-hero' ? <VisualHero block={hero} /> : <SharedHero block={hero} />)}
     <BlockRenderer
       blocks={entry.data.blocks}
       detailActionLabel={siteIdentity.cards.detailActionLabel}
