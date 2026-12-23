@@ -4,7 +4,7 @@ Urutan ini menjaga desain, renderer, dan `.yml` berkembang bersama. Tujuannya me
 
 ## 1. Tetapkan arah visual
 
-- Gunakan [palet biru](palet-warna.md) sebagai titik awal: primary biru tinta, permukaan biru pucat, dan aksen hangat terbatas. Tentukan tipografi, tingkat formalitas, bentuk card, radius, bayangan, dan gaya foto/ilustrasi.
+- Gunakan [palet oranye](palet-warna.md) sebagai acuan: oranye tua sebagai primary, oranye cerah sebagai aksen, permukaan krem hangat, serta biru tua sebagai warna kontras terbatas. Tentukan tipografi, tingkat formalitas, bentuk card, radius, bayangan, dan gaya foto/ilustrasi.
 - Jadikan Material 3 dasar token/komponen dan RampStack sumber pola susunan bento. Buat satu moodboard atau referensi frame sebelum menyebar styling ke semua komponen.
 - Catat token warna, ukuran teks, jarak, lebar, radius, serta fokus/hover di CSS bersama. Pastikan integrasi `tailwind-material-3` tidak mengeluarkan peringatan import CSS.
 - Kombinasikan bento grid dengan split layout dan komposisi asimetris pada section terpilih. Variasikan span, proporsi teks/gambar, dan posisi kartu; jaga grid tetap responsif dan isi tetap mengikuti urutan baca yang logis.
