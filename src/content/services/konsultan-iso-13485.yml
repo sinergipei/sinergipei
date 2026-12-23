@@ -1,0 +1,308 @@
+schemaVersion: 1
+type: service
+id: 13485
+slug: konsultan-iso-13485
+path: /services/konsultan-iso-13485/
+lang: id
+translationKey: service-konsultan-iso-13485
+title: "Konsultan ISO 13485"
+intro: "PEI Sinergi mendampingi organisasi alat kesehatan membangun, menerapkan, dan mengevaluasi Sistem Manajemen Mutu yang memperhatikan persyaratan pelanggan, risiko produk, serta regulasi yang berlaku."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Mutu alat kesehatan berdasarkan ISO 13485:2016."
+metaDescription: "Konsultan ISO 13485 untuk pendampingan Sistem Manajemen Mutu alat kesehatan, pengelolaan risiko, dokumentasi, pengendalian produksi, ketertelusuran, dan persiapan audit independen."
+excerpt: "Pendampingan Sistem Manajemen Mutu alat kesehatan untuk memperkuat pengendalian proses, pengelolaan risiko, ketertelusuran, dan pemenuhan persyaratan yang relevan."
+serviceType: konsultansi sistem manajemen mutu alat kesehatan
+standard:
+  code: "ISO 13485"
+  edition: "2016"
+  title: "Medical devices — Quality management systems — Requirements for regulatory purposes"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Produsen dan manufaktur alat kesehatan"
+  - "Organisasi yang merancang dan mengembangkan alat kesehatan"
+  - "Importir dan distributor alat kesehatan"
+  - "Organisasi yang melakukan instalasi atau servis alat kesehatan"
+  - "Pemasok bahan, komponen, kemasan, dan produk untuk industri alat kesehatan"
+  - "Penyedia layanan eksternal yang memengaruhi sistem mutu organisasi alat kesehatan"
+scope:
+  included:
+    - "Analisis konteks, peran organisasi dalam rantai pasok alat kesehatan, ruang lingkup, serta persyaratan pelanggan dan regulasi yang relevan."
+    - "Pemetaan proses Sistem Manajemen Mutu dan tanggung jawab organisasi atas proses internal maupun proses yang dialihdayakan."
+    - "Pendampingan pengelolaan risiko yang relevan dengan proses dan produk alat kesehatan."
+    - "Peninjauan pengendalian desain dan pengembangan apabila aktivitas tersebut termasuk dalam ruang lingkup organisasi."
+    - "Penguatan pengendalian pemasok, pembelian, produksi, penyediaan layanan, dan validasi proses sesuai kebutuhan."
+    - "Peninjauan identifikasi, ketertelusuran, preservasi, pemantauan, dan pengendalian produk."
+    - "Pendampingan penanganan umpan balik, keluhan, ketidaksesuaian, tindakan koreksi, dan evaluasi efektivitas."
+    - "Pendampingan kompetensi, informasi terdokumentasi, audit internal, tinjauan manajemen, dan persiapan audit independen."
+  excluded:
+    - "Penerbitan sertifikat ISO 13485, pelaksanaan audit sertifikasi, atau keputusan sertifikasi."
+    - "Penerbitan izin edar, registrasi, persetujuan, atau lisensi alat kesehatan oleh regulator."
+    - "Jaminan bahwa organisasi pasti memperoleh sertifikat, izin edar, atau persetujuan regulator."
+    - "Pengujian laboratorium, pengujian kinerja atau keselamatan produk, evaluasi klinis, dan validasi teknis produk."
+    - "Opini hukum atau jaminan pemenuhan seluruh ketentuan regulasi di setiap negara atau yurisdiksi."
+    - "Pengambilan alih tanggung jawab hukum produsen, importir, distributor, atau pihak lain yang ditetapkan regulasi."
+deliverables:
+  - "Hasil analisis kesenjangan dan rencana kerja penerapan ISO 13485."
+  - "Pemetaan proses, peran organisasi, ruang lingkup, dan tanggung jawab sistem mutu."
+  - "Register risiko proses atau produk sesuai ruang lingkup pendampingan."
+  - "Rancangan atau penyesuaian prosedur dan informasi terdokumentasi yang diperlukan."
+  - "Perangkat pengendalian pemasok, produksi, layanan, ketertelusuran, dan validasi proses sesuai kebutuhan."
+  - "Mekanisme penanganan umpan balik, keluhan, ketidaksesuaian, dan tindakan koreksi."
+  - "Rencana audit internal, tinjauan manajemen, serta evaluasi kesiapan organisasi."
+process:
+  - "Diskusi jenis alat kesehatan, peran organisasi, aktivitas, pasar tujuan, dan kebutuhan sistem mutu."
+  - "Analisis kesenjangan terhadap ISO 13485:2016 dan pemetaan persyaratan yang relevan."
+  - "Pemetaan proses, tanggung jawab, risiko, pemasok, dan proses yang dialihdayakan."
+  - "Perancangan atau penyesuaian sistem, prosedur, serta informasi terdokumentasi."
+  - "Pendampingan penerapan, pengendalian operasional, kompetensi, dan pengumpulan bukti."
+  - "Evaluasi melalui pemantauan, audit internal, tinjauan manajemen, dan tindakan perbaikan."
+  - "Persiapan organisasi menghadapi audit atau evaluasi oleh pihak independen sesuai kebutuhan."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO 13485"
+  - "ISO 13485:2016"
+  - "Sistem Manajemen Mutu Alat Kesehatan"
+  - "Medical Device Quality Management System"
+  - "Alat Kesehatan"
+  - "Manajemen Risiko"
+relatedServiceIds:
+  - 9001
+  - 27001
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO 13485?"
+    answer: "ISO 13485 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Mutu bagi organisasi yang terlibat dalam satu atau lebih tahapan siklus hidup alat kesehatan dan perlu memenuhi persyaratan pelanggan serta regulasi yang berlaku."
+  - question: "Edisi ISO 13485 apa yang menjadi acuan?"
+    answer: "Acuan yang berlaku adalah ISO 13485:2016. Menurut halaman resmi ISO, edisi ini ditinjau dan dikonfirmasi kembali pada 2025 sehingga tetap menjadi versi yang berlaku pada saat halaman ini disusun."
+  - question: "Siapa yang dapat menerapkan ISO 13485?"
+    answer: "Standar ini relevan bagi organisasi yang terlibat dalam desain dan pengembangan, produksi, penyimpanan, distribusi, instalasi, atau servis alat kesehatan. Pemasok dan penyedia layanan eksternal yang mendukung organisasi alat kesehatan juga dapat termasuk dalam ruang lingkup yang relevan."
+  - question: "Apakah ISO 13485 sama dengan ISO 9001?"
+    answer: "Tidak. ISO 13485 dirancang khusus untuk Sistem Manajemen Mutu industri alat kesehatan dan memberi perhatian pada persyaratan regulasi serta keselamatan produk. ISO 9001 memiliki cakupan lintas sektor. Kesesuaian terhadap ISO 13485 tidak otomatis berarti seluruh persyaratan ISO 9001 telah dipenuhi."
+  - question: "Apakah ISO 13485 otomatis memberikan izin edar alat kesehatan?"
+    answer: "Tidak. Penerapan atau sertifikasi ISO 13485 tidak dengan sendirinya menerbitkan izin edar atau menggantikan proses registrasi dan persetujuan regulator. Persyaratan tersebut perlu ditentukan berdasarkan jenis produk, peran organisasi, dan pasar tujuan."
+  - question: "Apakah semua organisasi harus menerapkan pengendalian desain dan pengembangan?"
+    answer: "Penerapannya bergantung pada aktivitas, ruang lingkup, dan persyaratan regulasi yang berlaku bagi organisasi. Jika persyaratan tertentu tidak diterapkan, dasar dan justifikasinya perlu ditinjau serta didokumentasikan sesuai ketentuan standar dan regulasi terkait."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 13485?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Audit sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
+  - question: "Apakah sertifikasi ISO 13485 dijamin setelah pendampingan?"
+    answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Konsultasi Sistem Manajemen Mutu Alat Kesehatan"
+  title: "Bangun sistem mutu yang sesuai dengan peran organisasi"
+  description: "Diskusikan jenis alat kesehatan, aktivitas, proses, dan pasar tujuan bersama tim PEI Sinergi untuk menentukan ruang lingkup pendampingan ISO 13485 yang relevan."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2013485"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iso-13485
+    visualVariant: quality
+    eyebrow: "Sistem Manajemen Mutu Alat Kesehatan"
+    title: "Konsultan"
+    titleAccent: "ISO 13485"
+    description: >-
+      Konsultan ISO 13485 adalah tenaga profesional yang mendampingi organisasi
+      alat kesehatan dalam merancang, menerapkan, memelihara, dan meningkatkan
+      Sistem Manajemen Mutu berdasarkan ISO 13485:2016, dengan memperhatikan
+      peran organisasi, risiko produk, proses, serta persyaratan regulasi yang
+      berlaku.
+    descriptionSlides:
+      - >-
+        Pendampingan ISO 13485 membantu organisasi menghubungkan pengendalian
+        proses, pemasok, produksi, ketertelusuran, penanganan keluhan, dan
+        tindakan perbaikan ke dalam sistem mutu yang terdokumentasi.
+      - >-
+        Ruang lingkup pendampingan disesuaikan dengan aktivitas organisasi,
+        mulai dari desain dan pengembangan hingga produksi, distribusi,
+        instalasi, atau servis alat kesehatan sesuai peran yang dijalankan.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual sistem mutu, ketertelusuran, dan pengendalian alat kesehatan"
+    primaryAction:
+      label: "Diskusikan kebutuhan sistem mutu"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2013485"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-mutu-alat-kesehatan
+    title: "Mutu alat kesehatan perlu dikendalikan sepanjang siklus hidupnya"
+    intro:
+      - "Mutu dan keselamatan alat kesehatan dipengaruhi oleh keputusan desain, bahan dan pemasok, proses produksi, penyimpanan, distribusi, instalasi, hingga layanan setelah produk diserahkan."
+      - "Jika proses dan tanggung jawab tidak terhubung, organisasi dapat kesulitan menelusuri produk, membuktikan pengendalian, menangani keluhan, dan menunjukkan pemenuhan persyaratan yang berlaku."
+    variant: stacked
+    items:
+      - title: "Persyaratan belum diterjemahkan ke proses"
+        description: "Persyaratan pelanggan dan regulasi belum dipetakan secara konsisten ke aktivitas, tanggung jawab, serta bukti penerapan."
+      - title: "Risiko produk belum dikelola terpadu"
+        description: "Risiko pada desain, pemasok, produksi, atau layanan belum selalu menjadi dasar pengendalian dan evaluasi."
+      - title: "Pemasok dan proses eksternal sulit dikendalikan"
+        description: "Kriteria pemilihan, evaluasi, pemantauan, dan pengendalian pihak eksternal belum tersusun sesuai pengaruhnya terhadap mutu produk."
+      - title: "Ketertelusuran dan rekaman belum kuat"
+        description: "Informasi identitas, status, riwayat proses, dan distribusi produk belum selalu tersedia saat dibutuhkan."
+      - title: "Keluhan dan ketidaksesuaian berulang"
+        description: "Umpan balik, investigasi, tindakan koreksi, dan pemeriksaan efektivitas belum membentuk siklus pembelajaran yang konsisten."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-iso-13485
+    title: "Sistem mutu lebih terkendali dan dapat ditelusuri"
+    description: "Pendampingan membantu organisasi menyusun sistem yang selaras dengan peran, proses, karakteristik produk, dan persyaratan yang relevan."
+    variant: featured
+    items:
+      - eyebrow: "Kesesuaian"
+        title: "Persyaratan diterjemahkan ke proses"
+        description: "Persyaratan pelanggan dan regulasi dipetakan ke tanggung jawab, aktivitas, dan bukti yang diperlukan."
+        detail: "Ruang lingkup disesuaikan dengan peran organisasi."
+      - eyebrow: "Risiko"
+        title: "Pengendalian berbasis risiko"
+        description: "Risiko proses dan produk menjadi pertimbangan dalam menentukan pengendalian dan prioritas evaluasi."
+      - eyebrow: "Ketertelusuran"
+        title: "Rekaman lebih terhubung"
+        description: "Identifikasi, status, dan riwayat produk dikelola sesuai kebutuhan ketertelusuran."
+      - eyebrow: "Perbaikan"
+        title: "Keluhan ditindaklanjuti sistematis"
+        description: "Umpan balik, ketidaksesuaian, tindakan koreksi, dan evaluasi efektivitas dihubungkan."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iso-13485
+    layout: wide
+    title: "Mengenal ISO 13485:2016"
+    intro: "ISO 13485 menetapkan persyaratan Sistem Manajemen Mutu bagi organisasi yang terlibat dalam siklus hidup alat kesehatan dan perlu menunjukkan kemampuan memenuhi persyaratan pelanggan serta regulasi yang berlaku."
+    source: standard
+    facts:
+      - id: edisi-acuan
+        label: "Edisi acuan"
+        text: "ISO 13485:2016, edisi ketiga, ditinjau dan dikonfirmasi kembali oleh ISO pada 2025."
+      - id: cakupan
+        label: "Cakupan"
+        text: "Desain dan pengembangan, produksi, penyimpanan, distribusi, instalasi, servis, serta pemasok dan layanan terkait sesuai ruang lingkup."
+      - id: fokus
+        label: "Fokus"
+        text: "Persyaratan pelanggan dan regulasi, pengelolaan risiko, pengendalian proses, ketertelusuran, dan evaluasi sistem mutu."
+  - type: bento
+    component: bento-2x2-editorial
+    id: elemen-sistem-mutu-alat-kesehatan
+    eyebrow: "Fokus penerapan"
+    title: "Empat area pengendalian yang saling terhubung"
+    description: "Sistem mutu perlu menghubungkan persyaratan, proses, bukti, dan respons terhadap masalah sepanjang siklus hidup produk."
+    items:
+      - eyebrow: "01 · Persyaratan"
+        title: "Pahami peran dan kewajiban"
+        description: "Petakan persyaratan pelanggan dan regulasi yang relevan dengan produk serta aktivitas organisasi."
+      - eyebrow: "02 · Risiko dan proses"
+        title: "Kendalikan proses kritis"
+        description: "Tinjau risiko, desain, pemasok, produksi, dan validasi proses sesuai ruang lingkup."
+      - eyebrow: "03 · Ketertelusuran"
+        title: "Jaga identitas dan rekaman"
+        description: "Pastikan identifikasi, status, penanganan, serta riwayat produk dapat ditelusuri."
+      - eyebrow: "04 · Evaluasi"
+        title: "Tindak lanjuti umpan balik"
+        description: "Kelola keluhan, ketidaksesuaian, tindakan koreksi, audit, dan peningkatan."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-iso-13485
+    layout: wide
+    title: "Untuk organisasi dalam rantai pasok alat kesehatan"
+    intro: "ISO 13485 relevan bagi organisasi dengan peran yang berbeda dalam siklus hidup alat kesehatan. Ruang lingkup dan persyaratan yang diterapkan perlu disesuaikan dengan aktivitas masing-masing."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-iso-13485
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat kerja disesuaikan dengan peran organisasi, jenis produk, proses, dan persyaratan yang relevan. Hasil pendampingan bukan pengganti pengujian produk atau persetujuan regulator."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-iso-13485
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan ditentukan berdasarkan peran organisasi dalam siklus hidup alat kesehatan dan proses yang berada dalam kendalinya."
+    variant: default
+    items:
+      - category: "Konteks dan regulasi"
+        title: "Menentukan ruang lingkup sistem"
+        description: "Memahami peran organisasi, jenis produk, pasar tujuan, pihak berkepentingan, dan persyaratan yang relevan."
+        points:
+          - "Konteks dan ruang lingkup QMS"
+          - "Pemetaan persyaratan pelanggan dan regulasi"
+      - category: "Risiko dan desain"
+        title: "Mengelola risiko produk"
+        description: "Meninjau pendekatan risiko serta pengendalian desain dan pengembangan apabila termasuk dalam aktivitas organisasi."
+        points:
+          - "Pengelolaan risiko"
+          - "Pengendalian desain dan perubahan"
+      - category: "Pemasok dan pembelian"
+        title: "Mengendalikan pihak eksternal"
+        description: "Menetapkan kriteria pemilihan, evaluasi, pemantauan, dan pengendalian pemasok sesuai pengaruhnya terhadap produk."
+        points:
+          - "Evaluasi dan pemantauan pemasok"
+          - "Pengendalian produk dan layanan eksternal"
+      - category: "Produksi dan layanan"
+        title: "Menjaga konsistensi proses"
+        description: "Meninjau instruksi kerja, kondisi proses, validasi, identifikasi, preservasi, dan pengendalian produksi atau layanan."
+        points:
+          - "Pengendalian produksi dan layanan"
+          - "Validasi proses sesuai kebutuhan"
+      - category: "Ketertelusuran"
+        title: "Mengelola identitas dan rekaman"
+        description: "Memastikan identifikasi, status, rekaman, dan mekanisme ketertelusuran sesuai karakteristik produk serta persyaratan yang berlaku."
+        points:
+          - "Identifikasi dan status produk"
+          - "Ketertelusuran dan rekaman"
+      - category: "Evaluasi dan perbaikan"
+        title: "Menangani umpan balik dan temuan"
+        description: "Menghubungkan keluhan, ketidaksesuaian, tindakan koreksi, audit internal, tinjauan manajemen, dan evaluasi efektivitas."
+        points:
+          - "Umpan balik dan penanganan keluhan"
+          - "Tindakan koreksi dan peningkatan"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iso-13485
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan peran organisasi"
+        description: "Memahami jenis alat kesehatan, aktivitas, proses, pasar tujuan, serta kondisi sistem mutu yang telah berjalan."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau kesesuaian sistem terhadap ISO 13485:2016 dan memetakan persyaratan pelanggan serta regulasi yang relevan."
+      - title: "Pemetaan risiko dan proses"
+        description: "Mengidentifikasi proses, tanggung jawab, pemasok, proses eksternal, serta risiko yang perlu dikendalikan."
+      - title: "Perancangan sistem dan dokumentasi"
+        description: "Menyusun atau menyesuaikan proses, prosedur, rekaman, serta mekanisme pengendalian sesuai ruang lingkup."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung penerapan pengendalian, kompetensi personel, ketertelusuran, dan pengumpulan bukti pelaksanaan."
+      - title: "Evaluasi dan persiapan audit"
+        description: "Mendampingi audit internal, tinjauan manajemen, tindakan perbaikan, dan evaluasi kesiapan sebelum audit independen."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-13485
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO 13485?"
+        answer: "ISO 13485 adalah standar internasional untuk Sistem Manajemen Mutu organisasi alat kesehatan, dengan perhatian pada persyaratan pelanggan dan regulasi yang berlaku."
+      - question: "Apakah ISO 13485 sama dengan ISO 9001?"
+        answer: "Tidak. ISO 13485 dirancang khusus untuk sektor alat kesehatan, sedangkan ISO 9001 berlaku lintas sektor. Kesesuaian terhadap ISO 13485 tidak otomatis menunjukkan pemenuhan seluruh persyaratan ISO 9001."
+      - question: "Apakah ISO 13485 memberikan izin edar?"
+        answer: "Tidak. ISO 13485 tidak dengan sendirinya menerbitkan izin edar atau menggantikan registrasi dan persetujuan regulator. Persyaratan tersebut bergantung pada produk, peran organisasi, dan pasar tujuan."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 13485?"
+        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Sertifikasi dilakukan oleh lembaga sertifikasi independen."
+      - question: "Apakah sertifikasi dijamin setelah pendampingan?"
+        answer: "Tidak. PEI Sinergi membantu organisasi membangun sistem dan mengevaluasi kesiapan. Keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."
