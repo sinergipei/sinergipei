@@ -8,14 +8,15 @@ export interface ScopeCardItem {
 
 interface Props {
   items: ScopeCardItem[];
+  variant?: 'default' | 'compact' | 'featured';
 }
 
-const { items } = Astro.props;
+const { items, variant = 'default' } = Astro.props;
 ---
 
-<div class="scope-cards">
+<div class:list={["scope-cards", `scope-cards--${variant}`]}>
   {items.map((item, index) => (
-    <article class="scope-card">
+    <article class:list={["scope-card", variant === "featured" && index === 0 && "scope-card--featured"]}>
       <div class="scope-card__rail" aria-hidden="true">
         <span class="scope-card__number">{String(index + 1).padStart(2, '0')}</span>
         <span class="scope-card__line"></span>
@@ -104,7 +105,14 @@ const { items } = Astro.props;
 
   .scope-card__points li { padding-left: .2rem; }
 
+  .scope-cards--compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.25rem; }
+  .scope-cards--compact .scope-card { grid-template-columns: 2.25rem minmax(0, 1fr); gap: .75rem; padding-block: 1rem; }
+  .scope-cards--compact .scope-card__number { width: 2rem; height: 2rem; }
+  .scope-card--featured { padding: 1.25rem; border: 1px solid var(--brand-orange, #c2410c); border-radius: var(--radius-lg, 1.25rem); background: var(--brand-orange-soft, #fff3e6); }
+  .scope-card--featured .scope-card__number { background: var(--brand-orange-container, #ffedd5); border-color: var(--brand-orange-deep, #9a3412); }
+
   @media (max-width: 767px) {
-    .scope-cards { grid-template-columns: minmax(0, 1fr); }
+    .scope-cards,
+    .scope-cards--compact { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
