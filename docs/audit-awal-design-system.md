@@ -112,7 +112,7 @@ Token bersama tambahan untuk radius, border, elevation, grid gap, emphasis motio
 
 ## 6. Status tahapan
 
-Counter proyek: **4/7**
+Counter proyek: **5/7**
 
 | Tahap | Status |
 |---|---|
@@ -120,7 +120,7 @@ Counter proyek: **4/7**
 | 2/7 Pemetaan komponen existing dan kebutuhan | Selesai |
 | 3/7 Penetapan design tokens dan identitas visual | Selesai |
 | 4/7 Pembuatan base components | Selesai; perlu validasi build setelah perubahan |
-| 5/7 Pembuatan component variants | Berikutnya |
+| 5/7 Pembuatan component variants | Selesai; perlu validasi build setelah perubahan |
 | 6/7 Implementasi halaman Konsultan ISO 9001 | Menunggu komponen siap |
 | 7/7 Pengujian, penyempurnaan, dokumentasi | Menunggu implementasi |
 
@@ -139,4 +139,17 @@ Base components berikut telah ditambahkan:
 
 Blok `howto` di `BlockRenderer.astro` telah diarahkan untuk menggunakan `ProcessSteps`; kontrak YAML lama tetap dipertahankan. Tiga keluarga lain telah tersedia sebagai komponen dasar tetapi belum dihubungkan ke registry/renderer karena tahap berikutnya perlu menetapkan kontrak data dan varian yang tepat.
 
-Detail API dan batas penggunaan dicatat pada `docs/katalog-base-components.md`.
+Detail API, varian, dan batas penggunaan dicatat pada `docs/katalog-base-components.md`.
+
+
+## 8. Hasil tahap 5/7 — Component variants
+
+Varian awal ditambahkan melalui prop `variant` pada base component; nama lengkap keluarga tetap dipakai dalam dokumentasi:
+- Benefit Cards: Default, Accent, Compact, Featured.
+- Scope Cards: Default, Compact, Featured.
+- Problem Section: Split, Stacked.
+- Process Steps: Grid, Vertical.
+
+Varian menjaga struktur dan identitas keluarga masing-masing. Perbedaan warna bukan satu-satunya pembeda: komposisi, kepadatan, penekanan, dan orientasi ikut membentuk perbedaan. Varian tambahan tidak dibuat sampai kebutuhan nyata ditemukan.
+
+Build lokal setelah perubahan tahap 4 dan 5 belum dapat dijalankan dari sesi ini. Pemilik repository telah menyampaikan bahwa build lokal sebelumnya lulus, tetapi itu mendahului perubahan komponen terbaru dan bukan bukti validasi untuk commit ini.
