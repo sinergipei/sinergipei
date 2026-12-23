@@ -133,6 +133,10 @@ const heroBlock = z.strictObject({
   })).length(3).optional(),
   primaryAction: actionValue.optional(),
   secondaryAction: actionValue.optional(),
+}).superRefine((block, ctx) => {
+  if (block.visualVariant === 'environmental' && block.component !== 'split-hero') {
+    ctx.addIssue({ code: 'custom', message: 'visualVariant environmental hanya dapat digunakan oleh split-hero.', path: ['visualVariant'] });
+  }
 });
 
 const bentoBlock = z.strictObject({
