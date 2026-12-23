@@ -1,0 +1,74 @@
+---
+export interface ProcessStepItem {
+  title: string;
+  description?: string | null;
+}
+
+interface Props {
+  steps: ProcessStepItem[];
+}
+
+const { steps } = Astro.props;
+---
+
+<ol class="process-steps">
+  {steps.map((step, index) => (
+    <li class="process-step">
+      <div class="process-step__marker" aria-hidden="true">
+        <span>{String(index + 1).padStart(2, '0')}</span>
+      </div>
+      <div class="process-step__content">
+        <h3 class="process-step__title">{step.title}</h3>
+        {step.description && <p class="process-step__description">{step.description}</p>}
+      </div>
+    </li>
+  ))}
+</ol>
+
+<style>
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1.25rem;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: process;
+  }
+
+  .process-step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 2.75rem minmax(0, 1fr);
+    align-content: start;
+    gap: 1rem;
+    min-width: 0;
+    padding: 1.25rem 0;
+    border-top: 2px solid var(--brand-orange, #c2410c);
+  }
+
+  .process-step__marker {
+    display: grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    place-items: center;
+    border-radius: var(--radius-sm, .75rem);
+    background: var(--brand-orange-container, #ffedd5);
+    color: var(--brand-orange-deep, #9a3412);
+    font-size: .8rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .process-step:nth-child(even) .process-step__marker {
+    background: var(--brand-contrast-container, #e6f0fa);
+    color: var(--brand-contrast-deep, #0b355b);
+  }
+
+  .process-step__title { margin: 0; font-size: 1.1rem; line-height: 1.35; }
+  .process-step__description {
+    margin: .55rem 0 0;
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+    line-height: 1.6;
+  }
+</style>
