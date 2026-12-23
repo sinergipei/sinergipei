@@ -1,0 +1,69 @@
+---
+interface Props {
+  entryId: number;
+  kind: 'service' | 'training' | 'schedule' | 'article' | 'page';
+  href: string;
+  title: string;
+  actionLabel: string;
+  description?: string | null;
+  eyebrow?: string | null;
+  meta?: string | null;
+  image?: { src: string; alt: string } | null;
+  headingLevel?: 2 | 3;
+}
+
+const { entryId, kind, href, title, actionLabel, description, eyebrow, meta, image, headingLevel = 3 } = Astro.props;
+const Heading = headingLevel === 2 ? 'h2' : 'h3';
+---
+
+<article class:list={['content-card', `content-card--${kind}`]} data-entry-id={entryId} data-content-kind={kind}>
+  <a class="content-card__link" href={href}>
+    {image?.src && (
+      <div class="content-card__media">
+        <img class="content-card__image" src={image.src} alt={image.alt} loading="lazy" decoding="async" />
+      </div>
+    )}
+    <div class="content-card__body">
+      {eyebrow && <span class="content-card__eyebrow">{eyebrow}</span>}
+      <Heading class="content-card__title">{title}</Heading>
+      {description && <span class="content-card__description">{description}</span>}
+      <div class="content-card__footer">
+        {meta && <span class="content-card__meta">{meta}</span>}
+        <span class="content-card__action" aria-hidden="true">{actionLabel} <span class="content-card__action-icon">↗</span></span>
+      </div>
+    </div>
+  </a>
+</article>
+
+<style>
+  .content-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+    border-radius: 1.5rem;
+    background: var(--md-sys-color-surface-container-low, #fffdf9);
+    color: var(--md-sys-color-on-surface, #291d18);
+  }
+  .content-card__link { display: flex; height: 100%; flex-direction: column; color: inherit; text-decoration: none; }
+  .content-card__link:focus-visible { outline: 3px solid var(--brand-accent, #0f4c81); outline-offset: -3px; }
+  .content-card__media { display: block; overflow: hidden; aspect-ratio: 4 / 3; background: var(--md-sys-color-surface-container, #fff3e6); }
+  .content-card__image { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .content-card__body { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: .75rem; padding: 1.5rem; }
+  .content-card__eyebrow {
+    align-self: flex-start;
+    padding: .2rem .65rem;
+    border-radius: 999px;
+    background: var(--brand-contrast-container, #e6f0fa);
+    color: var(--brand-contrast-deep, #0b355b);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+  }
+  .content-card__title { margin: 0; font-size: clamp(1.15rem, 1.5vw, 1.45rem); line-height: 1.3; text-wrap: balance; }
+  .content-card__description { line-height: 1.6; }
+  .content-card__footer { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-top: auto; padding-top: .5rem; }
+  .content-card__meta { font-size: .85rem; opacity: .7; }
+  .content-card__action { margin-left: auto; color: var(--md-sys-color-primary, #9a3412); font-size: .85rem; font-weight: 700; white-space: nowrap; }
+  .content-card__action-icon { margin-left: .25rem; }
+</style>

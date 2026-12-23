@@ -1,0 +1,16 @@
+---
+interface Props {
+  entryId: number;
+  kind: 'home' | 'page' | 'service' | 'training' | 'schedule' | 'article' | 'listing';
+}
+
+const { entryId, kind } = Astro.props;
+---
+
+<main id="main-content" class:list={['site-page', `site-page--${kind}`]} data-entry-id={entryId} data-page-kind={kind}>
+  <slot />
+</main>
+
+<style>
+  .site-page { min-width: 0; }
+</style>

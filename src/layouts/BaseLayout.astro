@@ -1,0 +1,122 @@
+---
+import '../styles/global.css';
+import SiteNavigation, { type NavigationItem } from '../components/SiteNavigation.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import StructuredData from '../components/StructuredData.astro';
+
+interface FooterProps {
+  brandLabel: string;
+  companyName: string;
+  brandDescription?: string | null;
+  pages: { id: number; path: string; menuLabel: string }[];
+  services: { id: number; path: string; title: string }[];
+  labels: {
+    serviceClaimVerb: string;
+    pagesAriaLabel: string;
+    pagesHeading: string;
+    servicesAriaLabel: string;
+    servicesHeading: string;
+    allServicesLabel: string;
+    allServicesHref: string;
+    contactHeading: string;
+    phoneLabel: string;
+    whatsappLabel: string;
+    copyrightSymbol: string;
+    backToTopLabel: string;
+    backToTopHref: string;
+  };
+  contact?: {
+    email?: string | null;
+    phone?: string | null;
+    phoneHref?: string | null;
+    whatsappHref?: string | null;
+    address?: string | null;
+  };
+}
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  lang?: string;
+  navigationItems: NavigationItem[];
+  navigationLabel: string;
+  skipToContentLabel: string;
+  footer: FooterProps;
+  graph?: Record<string, unknown> | null;
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  lang = 'id',
+  navigationItems,
+  navigationLabel,
+  skipToContentLabel,
+  footer,
+  graph = null,
+  noindex = false,
+} = Astro.props;
+
+const canonical = new URL(canonicalPath, Astro.site).href;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {noindex && <meta name="robots" content="noindex,nofollow" />}
+    {graph && <StructuredData graph={graph} />}
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">{skipToContentLabel}</a>
+    <header class="site-header">
+      <div class="layout-container site-header__inner" data-size="wide">
+        <a class="site-header__brand" href="/">{footer.brandLabel}</a>
+        <SiteNavigation items={navigationItems} ariaLabel={navigationLabel} />
+      </div>
+    </header>
+    <slot />
+    <SiteFooter {...footer} />
+  </body>
+</html>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: color-mix(in srgb, var(--md-sys-color-surface, #fffbf7) 92%, transparent);
+    border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+    backdrop-filter: blur(10px);
+  }
+  .site-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 4.5rem;
+  }
+  .site-header__brand {
+    color: var(--md-sys-color-on-surface, #291d18);
+    font-size: 1rem;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  @media (max-width: 767px) {
+    .site-header__inner { min-height: 4rem; }
+  }
+</style>

@@ -1,0 +1,45 @@
+schemaVersion: 1
+type: page
+id: 4
+slug: schedules
+path: /schedules/
+pageType: standard
+lang: id
+translationKey: page-schedules
+title: "[Judul halaman jadwal pelatihan ISO]"
+intro: "[Ringkasan jadwal pelatihan ISO yang tersedia]"
+metaDescription: "[Deskripsi halaman indeks jadwal pelatihan ISO]"
+menuLabel: Jadwal
+menuOrder: 4
+menuKey: schedules
+featuredImage:
+  src: null
+  alt: null
+pubDate: "2026-12-22T00:00:00Z"
+updatedDate: "2026-12-22T00:00:00Z"
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-jadwal
+    title: "[Judul hero halaman jadwal]"
+    description: "[Pengantar jadwal pelaksanaan pelatihan ISO]"
+    image:
+      src: null
+      alt: null
+    primaryAction:
+      label: "[Tindakan utama]"
+      href: null
+  - type: listing
+    component: collection-listing
+    id: daftar-jadwal
+    source: schedules
+    title: "[Daftar jadwal pelatihan]"
+  - type: cta
+    component: call-to-action
+    id: cta-jadwal
+    title: "[Ajakan pendaftaran jadwal]"
+    description: "[Langkah berikutnya bagi pengunjung]"
+    action:
+      label: "[Label tombol]"
+      href: null

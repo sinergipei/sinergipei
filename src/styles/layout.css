@@ -1,0 +1,16 @@
+:root {
+  --layout-wide: 85rem;
+  --layout-standard: 75rem;
+  --layout-reading: 47.5rem;
+  --layout-aside: 22rem;
+  --layout-column-gap: 3rem;
+  --layout-gutter: 1rem;
+}
+
+@media (min-width: 640px) {
+  :root { --layout-gutter: 1.5rem; }
+}
+
+@media (min-width: 1024px) {
+  :root { --layout-gutter: 2rem; }
+}

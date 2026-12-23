@@ -1,0 +1,17 @@
+---
+interface Props {
+  id: string;
+  kind: 'bento' | 'listing' | 'cta' | 'content-section' | 'faq' | 'howto' | 'training-summary' | 'schedule-summary' | 'schedule-list';
+  labelledby?: string;
+}
+
+const { id, kind, labelledby } = Astro.props;
+---
+
+<section id={id} class:list={['page-section', `page-section--${kind}`]} data-block-id={id} data-block-type={kind} aria-labelledby={labelledby}>
+  <slot />
+</section>
+
+<style>
+  .page-section { min-width: 0; scroll-margin-top: 6rem; }
+</style>

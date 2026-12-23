@@ -1,0 +1,126 @@
+---
+import LayoutContainer from './LayoutContainer.astro';
+
+interface Props {
+  brandLabel: string;
+  companyName: string;
+  brandDescription?: string | null;
+  pages: { id: number; path: string; menuLabel: string }[];
+  services: { id: number; path: string; title: string }[];
+  labels: {
+    serviceClaimVerb: string;
+    pagesAriaLabel: string;
+    pagesHeading: string;
+    servicesAriaLabel: string;
+    servicesHeading: string;
+    allServicesLabel: string;
+    allServicesHref: string;
+    contactHeading: string;
+    phoneLabel: string;
+    whatsappLabel: string;
+    copyrightSymbol: string;
+    backToTopLabel: string;
+    backToTopHref: string;
+  };
+  contact?: {
+    email?: string | null;
+    phone?: string | null;
+    phoneHref?: string | null;
+    whatsappHref?: string | null;
+    address?: string | null;
+  };
+}
+
+const { brandLabel, companyName, brandDescription, pages, services, labels, contact } = Astro.props;
+const highlightedService = services[0];
+const hasContact = Boolean(contact?.email || contact?.phone || contact?.address || contact?.whatsappHref);
+---
+
+<footer class="site-footer">
+  <LayoutContainer size="wide">
+    <div class="site-footer__grid">
+      <div class="site-footer__identity">
+        <a class="site-footer__brand" href="/">{brandLabel}</a>
+        {highlightedService && (
+          <p class="site-footer__service-claim">{companyName} {labels.serviceClaimVerb} <a class="site-footer__service-claim-link" data-service-id={highlightedService.id} href={highlightedService.path}>{highlightedService.title}</a>.</p>
+        )}
+        {brandDescription && <p class="site-footer__description">{brandDescription}</p>}
+      </div>
+
+      {pages.length > 0 && (
+        <nav class="site-footer__pages" aria-label={labels.pagesAriaLabel}>
+          <h2 class="site-footer__heading">{labels.pagesHeading}</h2>
+          <ul class="site-footer__list">{pages.map((page) => <li class="site-footer__item" data-page-id={page.id}><a class="site-footer__link" href={page.path}>{page.menuLabel}</a></li>)}</ul>
+        </nav>
+      )}
+
+      {services.length > 0 && (
+        <nav class="site-footer__services" aria-label={labels.servicesAriaLabel}>
+          <h2 class="site-footer__heading">{labels.servicesHeading}</h2>
+          <ul class="site-footer__list">{services.map((service) => <li class="site-footer__item" data-service-id={service.id}><a class="site-footer__link" href={service.path}>{service.title}</a></li>)}</ul>
+          <a class="site-footer__all-services" href={labels.allServicesHref}>{labels.allServicesLabel} <span aria-hidden="true">→</span></a>
+        </nav>
+      )}
+
+      {hasContact && (
+        <div class="site-footer__contact">
+          <h2 class="site-footer__heading">{labels.contactHeading}</h2>
+          <address class="site-footer__contact-details">
+            {contact?.address && <p class="site-footer__address">{contact.address}</p>}
+            {contact?.email && <a class="site-footer__email" href={`mailto:${contact.email}`}>{contact.email}</a>}
+            {contact?.phone && contact.phoneHref && <a class="site-footer__phone" href={contact.phoneHref}>{labels.phoneLabel}: {contact.phone}</a>}
+            {contact?.phone && contact.whatsappHref && <a class="site-footer__whatsapp" href={contact.whatsappHref}>{labels.whatsappLabel}: {contact.phone}</a>}
+          </address>
+        </div>
+      )}
+    </div>
+    <div class="site-footer__bottom">
+      <p class="site-footer__copyright">{labels.copyrightSymbol} {new Date().getFullYear()} {companyName}</p>
+      <a class="site-footer__back-to-top" href={labels.backToTopHref}>{labels.backToTopLabel} <span aria-hidden="true">↑</span></a>
+    </div>
+  </LayoutContainer>
+</footer>
+
+<style>
+  .site-footer {
+    margin-top: auto;
+    background: var(--md-sys-color-inverse-surface, #2a150d);
+    color: var(--md-sys-color-inverse-on-surface, #fffbf7);
+  }
+  .site-footer__grid {
+    display: grid;
+    grid-template-columns: minmax(14rem, 1.4fr) repeat(3, minmax(10rem, 1fr));
+    gap: 2.5rem;
+    padding-block: 4rem;
+  }
+  .site-footer__identity { max-width: 25rem; }
+  .site-footer__brand { color: inherit; font-size: 1.5rem; font-weight: 700; text-decoration: none; }
+  .site-footer__identity p { max-width: 40ch; line-height: 1.65; }
+  .site-footer h2 { margin: .3rem 0 1rem; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; }
+  .site-footer ul { display: grid; gap: .65rem; margin: 0; padding: 0; list-style: none; }
+  .site-footer a { color: inherit; text-underline-offset: .2em; }
+  .site-footer li a,
+  .site-footer address a { opacity: .82; }
+  .site-footer li a:hover,
+  .site-footer address a:hover { opacity: 1; }
+  .site-footer a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  .site-footer__all-services { display: inline-block; margin-top: 1.25rem; font-weight: 650; }
+  .site-footer address { display: grid; gap: .7rem; font-style: normal; line-height: 1.6; }
+  .site-footer address p { margin: 0; }
+  .site-footer__bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    border-top: 1px solid rgb(255 255 255 / .18);
+    padding-block: 1.25rem 2rem;
+    font-size: .8rem;
+  }
+  .site-footer__bottom p { margin: 0; }
+  @media (max-width: 1023px) {
+    .site-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 639px) {
+    .site-footer__grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; padding-block: 3rem; }
+    .site-footer__bottom { flex-direction: column; }
+  }
+</style>

@@ -1,0 +1,29 @@
+schemaVersion: 1
+brandName: PT. Pei Sinergi Indonesia
+legalName: PT. Pei Sinergi Indonesia
+brandDescription: null
+language: id
+contact:
+  phone: "+62 811-8339-6807"
+  phoneE164: "+6281183396807"
+  phoneHref: "tel:+6281183396807"
+  whatsappHref: "https://wa.me/6281183396807"
+navigation:
+  ariaLabel: Navigasi utama
+  skipToContentLabel: Lewati ke konten utama
+footer:
+  serviceClaimVerb: melayani jasa
+  pagesAriaLabel: Jelajahi situs
+  pagesHeading: Jelajahi
+  servicesAriaLabel: Layanan konsultansi ISO
+  servicesHeading: Layanan
+  allServicesLabel: Semua layanan
+  allServicesHref: /services/
+  contactHeading: Kontak
+  phoneLabel: Telepon
+  whatsappLabel: WhatsApp
+  copyrightSymbol: "©"
+  backToTopLabel: Kembali ke atas
+  backToTopHref: "#"
+cards:
+  detailActionLabel: Lihat detail

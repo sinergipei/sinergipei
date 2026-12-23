@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@import "tailwind-material-3/theme.css";
+@import "tailwind-material-3/components.css";
+@import "./layout.css";
+@import "./navigation.css";
+
+:root {
+  color-scheme: light;
+
+  /* Brand palette: deep burnt orange primary, vibrant orange secondary, contrasting deep blue. */
+  --brand-orange-deep: #9a3412;
+  --brand-orange: #c2410c;
+  --brand-orange-container: #ffedd5;
+  --brand-orange-container-ink: #431407;
+  --brand-contrast: #0f4c81;
+  --brand-contrast-deep: #0b355b;
+  --brand-contrast-container: #e6f0fa;
+  --brand-contrast-container-ink: #0b2945;
+  --brand-accent: var(--brand-contrast);
+  --brand-orange-soft: #fff3e6;
+
+  /* Material 3 semantic color overrides. */
+  --md-sys-color-primary: var(--brand-orange-deep);
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: var(--brand-orange-container);
+  --md-sys-color-on-primary-container: var(--brand-orange-container-ink);
+  --md-sys-color-secondary: var(--brand-orange);
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: var(--brand-orange-container);
+  --md-sys-color-on-secondary-container: var(--brand-orange-container-ink);
+  --md-sys-color-surface: #fffbf7;
+  --md-sys-color-surface-container: #fff3e6;
+  --md-sys-color-surface-container-low: #fffdf9;
+  --md-sys-color-on-surface: #291d18;
+  --md-sys-color-on-surface-variant: #6b5349;
+  --md-sys-color-outline: #9c857a;
+  --md-sys-color-outline-variant: #e7d5c9;
+  --md-sys-color-inverse-surface: #2a150d;
+  --md-sys-color-inverse-on-surface: #fffbf7;
+
+  /* Shared type, spacing, and motion scales. */
+  --type-display: clamp(2.75rem, 6vw, 5.5rem);
+  --type-h1: clamp(2.25rem, 4.5vw, 4rem);
+  --type-h2: clamp(1.75rem, 3vw, 2.75rem);
+  --type-h3: clamp(1.25rem, 2vw, 1.75rem);
+  --type-body: 1rem;
+  --type-label: 0.875rem;
+  --space-section: clamp(4rem, 8vw, 7rem);
+  --space-group: clamp(1.5rem, 3vw, 2.5rem);
+  --space-card: clamp(1.25rem, 2.5vw, 2rem);
+  --motion-fast: 160ms;
+  --motion-standard: 240ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--md-sys-color-surface, #fffbf7);
+  color: var(--md-sys-color-on-surface, #291d18);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.18em;
+  transition: color var(--motion-fast) var(--ease-standard);
+}
+
+a:hover { color: var(--brand-orange); }
+
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--brand-accent);
+  outline-offset: 3px;
+}
+
+:where(h1, h2, h3, h4, p) { text-wrap: pretty; }
+
+h1 { font-size: var(--type-h1); line-height: 1.08; letter-spacing: -0.035em; }
+h1 em, h2 em { font-style: normal; color: var(--brand-orange, #c2410c); }
+h2 { font-size: var(--type-h2); line-height: 1.14; letter-spacing: -0.025em; }
+h3 { font-size: var(--type-h3); line-height: 1.22; letter-spacing: -0.015em; }
+
+img, svg { display: block; }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 100;
+  padding: .75rem 1rem;
+  background: var(--md-sys-color-primary, #9a3412);
+  color: var(--md-sys-color-on-primary, #ffffff);
+  border-radius: .5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,0 +1,77 @@
+schemaVersion: 1
+type: schedule
+id: null
+slug: contoh-jadwal-pelatihan-iso
+path: /schedules/contoh-jadwal-pelatihan-iso/
+lang: id
+trainingId: null
+publisherId: null
+batchNo: null
+title: "[Judul jadwal pelatihan]"
+description: "[Ringkasan tanggal, program, dan lokasi setelah terverifikasi]"
+metaDescription: "[Deskripsi jadwal untuk hasil pencarian]"
+startDate: null
+endDate: null
+timezone: Asia/Jakarta
+dateLabel: "[Rentang tanggal setelah terverifikasi]"
+status: planned
+registration:
+  status: not-open
+  deadline: null
+  capacity: null
+  url: null
+delivery:
+  mode: null
+  attendanceMode: null
+venue:
+  name: null
+  address: null
+  city: null
+  province: null
+  countryCode: ID
+price:
+  amount: null
+  currency: IDR
+  note: null
+participantRequirements: []
+completion:
+  completedDate: null
+  gallery: []
+faq: []
+pubDate: "2026-12-22T00:00:00Z"
+updatedDate: "2026-12-22T00:00:00Z"
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-jadwal
+    title: "[Judul hero jadwal]"
+    description: "[Ringkasan waktu dan tempat bila sudah terverifikasi]"
+    image:
+      src: null
+      alt: null
+    primaryAction:
+      label: "[Label pendaftaran atau informasi]"
+      href: null
+  - type: schedule-summary
+    component: summary-grid
+    id: ringkasan
+    title: Ringkasan jadwal
+    items: []
+  - type: content-section
+    component: editorial-section
+    id: persiapan
+    layout: editorial
+    title: Persiapan peserta
+    content: []
+  - type: faq
+    component: faq-accordion
+    id: pertanyaan
+    items: []
+  - type: cta
+    component: call-to-action
+    id: tindakan
+    title: "[Ajakan pendaftaran atau permintaan informasi]"
+    action:
+      label: "[Label tombol]"
+      href: null

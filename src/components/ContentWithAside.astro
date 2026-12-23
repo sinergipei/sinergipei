@@ -1,0 +1,31 @@
+---
+import LayoutContainer from './LayoutContainer.astro';
+
+interface Props {
+  as?: 'div' | 'section';
+  class?: string;
+}
+
+const { as = 'div', class: className = '' } = Astro.props;
+---
+
+<LayoutContainer size="wide" as={as} class={className}>
+  <div class="content-with-aside">
+    <div class="content-with-aside__main"><slot /></div>
+    <aside class="content-with-aside__aside"><slot name="aside" /></aside>
+  </div>
+</LayoutContainer>
+
+<style>
+  .content-with-aside {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(18rem, var(--layout-aside));
+    align-items: start;
+    gap: var(--layout-column-gap);
+  }
+  .content-with-aside__main,
+  .content-with-aside__aside { min-width: 0; }
+  @media (max-width: 1023px) {
+    .content-with-aside { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  }
+</style>

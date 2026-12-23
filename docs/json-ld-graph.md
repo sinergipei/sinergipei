@@ -1,0 +1,22 @@
+# JSON-LD graph dengan entitas sejajar
+
+Pola diambil dari arsitektur `structured-data.ts` TNV: satu dokumen JSON-LD dengan `@graph`, tetapi entitas memiliki node `@id` sendiri dan saling merujuk. Kita hanya mengambil pola teknis tersebut. Seluruh isi dan jenis layanan situs ini tetap konsultansi ISO.
+
+`src/lib/structured-data.mjs` menyiapkan node berikut untuk **konten terbit**:
+
+| Halaman | Node sejajar dalam `@graph` |
+| --- | --- |
+| Beranda/halaman umum | `Organization`, `WebSite`, `WebPage`, dan `BreadcrumbList` bila ada jejak navigasi |
+| Indeks dengan entri terbit | `Organization`, `WebSite`, `CollectionPage`, `ItemList`, dan `BreadcrumbList` bila ada |
+| Detail layanan konsultansi | `Organization`, `WebSite`, `WebPage`, `Service`, dan `BreadcrumbList` bila ada |
+| Detail pelatihan | `Organization`, `WebSite`, `WebPage`, `Course`, dan `BreadcrumbList` bila ada |
+| Detail jadwal | `Organization`, `WebSite`, `WebPage`, `Event`, dan `BreadcrumbList` bila ada |
+| Artikel | `Organization`, `WebSite`, `WebPage`, `Article`, dan `BreadcrumbList` bila ada |
+
+`WebPage.mainEntity` hanya berisi referensi `@id` ke node utama. `Service.provider`, `Course.provider`, `Article.publisher`, dan `WebSite.publisher` merujuk node `Organization`. Objek utama tidak dibenamkan sebagai semua properti `WebPage`. Nama **PT. Pei Sinergi Indonesia** dan `telephone` berasal dari `src/content/site.yml` melalui `src/site.mjs`; lihat `docs/identitas-organisasi.md`. Domain, alamat, logo, dan detail lain yang belum diberikan tidak diisi.
+
+Tanggal `datePublished` dan `dateModified` mengikuti `pubDate`/`updatedDate` UTC sampai detik pada YAML. Draft tidak menghasilkan JSON-LD. `ItemList` hanya memuat entri terbit. Jadwal memerlukan `startDate` yang valid sebelum node `Event` dibuat. Gambar, lokasi, harga, pengajar, penulis, dan atribut lain hanya ditambahkan jika data serta bentuknya benar-benar terverifikasi. Komponen `StructuredData.astro` menulis satu `<script type="application/ld+json">` dengan escaping aman.
+
+Saat route dan layout dibuat, panggil `createPageGraph` dengan entri yang sama dengan HTML dan `Astro.site` sebagai origin. Jangan membuat graph untuk template atau draft. Periksa kesesuaian `@id`, canonical, breadcrumb, sitemap, dan isi HTML pada output build. Belum ada route/layout pemanggil karena situs masih pada tahap kerangka.
+
+Rujukan tipe dan relasi: [Schema.org `mainEntity`](https://schema.org/mainEntity), [Schema.org `WebPage`](https://schema.org/WebPage), dan [panduan Google tentang kesesuaian data terstruktur dengan isi yang terlihat](https://developers.google.com/search/docs/appearance/structured-data/sd-policies).

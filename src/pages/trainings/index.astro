@@ -1,0 +1,48 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageShell from '../../components/PageShell.astro';
+import SharedHero from '../../components/SharedHero.astro';
+import BlockRenderer from '../../components/BlockRenderer.astro';
+import LayoutContainer from '../../components/LayoutContainer.astro';
+import { siteIdentity } from '../../site.mjs';
+import { prepareNavigationData } from '../../lib/navigation-data.mjs';
+import { prepareFooterData } from '../../lib/footer-data.mjs';
+import { createPageGraph } from '../../lib/structured-data.mjs';
+import { toListingCards } from '../../lib/listing-cards.mjs';
+
+const pages = await getCollection('pages');
+const services = await getCollection('services');
+const entries = (await getCollection('trainings')).filter((e) => e.data.draft === false);
+const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })) });
+const footer = prepareFooterData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })) });
+const page = pages.find((e) => e.data.path === '/trainings/');
+const published = page?.data.draft === false;
+const title = published ? page.data.title : siteIdentity.brandName;
+const description = published ? page.data.metaDescription : (siteIdentity.brandDescription || siteIdentity.brandName);
+const hero = published ? page.data.blocks.find((block) => block.type === 'hero') : undefined;
+const graph = published ? createPageGraph({
+  siteUrl: Astro.site!.toString(),
+  siteName: siteIdentity.brandName,
+  siteLanguage: siteIdentity.language,
+  organization: siteIdentity.organization,
+  page: { ...page.data, type: 'page' },
+  listedEntries: entries.map((e) => ({ ...e.data })),
+}) : null;
+---
+<BaseLayout title={title} description={description} canonicalPath="/trainings/" lang={page?.data.lang ?? siteIdentity.language} navigationItems={nav.items} navigationLabel={nav.ariaLabel} skipToContentLabel={siteIdentity.navigation.skipToContentLabel} footer={footer} graph={graph} noindex={!published}>
+  <PageShell entryId={page?.data.id ?? 0} kind="listing">
+    {published && page ? (
+      <>
+        {hero && <SharedHero block={hero} />}
+        <BlockRenderer blocks={page.data.blocks} detailActionLabel={siteIdentity.cards.detailActionLabel} collections={{ trainings: toListingCards(entries, 'training') }} />
+      </>
+    ) : (
+      <LayoutContainer size="wide">
+        <section class="page-section page-section--content-section" aria-label={title}>
+          <h1>{title}</h1>
+        </section>
+      </LayoutContainer>
+    )}
+  </PageShell>
+</BaseLayout>

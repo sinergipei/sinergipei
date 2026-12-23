@@ -1,0 +1,530 @@
+---
+import SectionShell from './SectionShell.astro';
+import LayoutContainer from './LayoutContainer.astro';
+import ContentCard from './ContentCard.astro';
+
+export interface ListingCardItem {
+  id: number;
+  kind: 'service' | 'training' | 'schedule' | 'article';
+  path: string;
+  title: string;
+  description?: string | null;
+  eyebrow?: string | null;
+  meta?: string | null;
+  image?: { src: string; alt: string } | null;
+}
+
+export interface Props {
+  blocks: Record<string, any>[];
+  detailActionLabel: string;
+  collections?: {
+    services?: ListingCardItem[];
+    trainings?: ListingCardItem[];
+    schedules?: ListingCardItem[];
+    articles?: ListingCardItem[];
+  };
+}
+
+const { blocks, detailActionLabel, collections = {} } = Astro.props;
+const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
+---
+
+{renderableBlocks.map((block) => {
+  const titleId = block.title ? `${block.id}-title` : undefined;
+  const sourceItems = block.type === 'listing'
+    ? (collections[block.source as keyof typeof collections] ?? []).slice(0, block.limit ?? undefined)
+    : block.type === 'schedule-list'
+      ? (collections.schedules ?? [])
+      : [];
+
+  return (
+    <SectionShell id={block.id} kind={block.type} labelledby={titleId}>
+      <LayoutContainer size={block.type === 'content-section' && block.layout === 'reading' ? 'reading' : 'wide'}>
+        {block.type === 'bento' && (
+          <div class="block-bento">
+            <header class="block-header">
+              {block.eyebrow && <p class="block-eyebrow">{block.eyebrow}</p>}
+              {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+              {block.description && <p class="block-description">{block.description}</p>}
+            </header>
+            {Array.isArray(block.items) && block.items.length > 0 && (
+              <div class="bento-grid">
+                {block.items.map((item: any, index: number) => (
+                  <article
+                    class:list={[
+                      'bento-grid__item',
+                      item.span && item.span !== 'default' && `bento-grid__item--${item.span}`,
+                      item.tone && item.tone !== 'default' && `bento-grid__item--${item.tone}`,
+                    ]}
+                    data-bento-item={item.id ?? `${block.id}-${index + 1}`}
+                  >
+                    {item.eyebrow && <p class="bento-grid__eyebrow">{item.eyebrow}</p>}
+                    <h3 class="bento-grid__title">{item.title}</h3>
+                    <p class="bento-grid__description">{item.description}</p>
+                    {item.href && (
+                      <a class="bento-grid__link" href={item.href}>
+                        {detailActionLabel} <span aria-hidden="true">→</span>
+                      </a>
+                    )}
+                  </article>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+
+        {block.type === 'listing' && (
+          <div class="block-listing">
+            <header class="block-header block-header--split">
+              {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+              {block.action?.href && (
+                <a class="block-action-link" href={block.action.href}>
+                  {block.action.label} <span aria-hidden="true">→</span>
+                </a>
+              )}
+            </header>
+            {sourceItems.length > 0 && (
+              <div class="card-grid">
+                {sourceItems.map((item) => (
+                  <ContentCard
+                    entryId={item.id}
+                    kind={item.kind}
+                    href={item.path}
+                    title={item.title}
+                    description={item.description}
+                    eyebrow={item.eyebrow}
+                    meta={item.meta}
+                    image={item.image}
+                    actionLabel={detailActionLabel}
+                  />
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+
+        {block.type === 'content-section' && (
+          <div class:list={['block-editorial', `block-editorial--${block.component}`]}>
+            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+            {Array.isArray(block.content) && block.content.length > 0 && (
+              <div class="block-editorial__body">
+                {block.content.map((item: any) => item.type === 'paragraph' && <p>{item.text}</p>)}
+              </div>
+            )}
+          </div>
+        )}
+
+        {block.type === 'howto' && (
+          <div class="block-howto">
+            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+            {Array.isArray(block.steps) && block.steps.length > 0 && (
+              <ol class="howto-steps">
+                {block.steps.map((step: any, index: number) => (
+                  <li class="howto-steps__item" data-step-index={index + 1}>
+                    <h3 class="howto-steps__title">{step.title}</h3>
+                    {step.description && <p class="howto-steps__description">{step.description}</p>}
+                  </li>
+                ))}
+              </ol>
+            )}
+          </div>
+        )}
+
+        {block.type === 'faq' && (
+          <div class="block-faq">
+            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+            {Array.isArray(block.items) && block.items.length > 0 && (
+              <div class="faq-list">
+                {block.items.map((item: any) => (
+                  <details class="faq-list__item">
+                    <summary class="faq-list__question">{item.question}</summary>
+                    <p class="faq-list__answer">{item.answer}</p>
+                  </details>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+
+        {(block.type === 'training-summary' || block.type === 'schedule-summary') && (
+          <div class="block-summary">
+            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+            {Array.isArray(block.items) && block.items.length > 0 && (
+              <dl class="summary-grid">
+                {block.items.map((item: any) => (
+                  <div class="summary-grid__item">
+                    <dt class="summary-grid__label">{item.label}</dt>
+                    <dd class="summary-grid__value">{item.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
+          </div>
+        )}
+
+        {block.type === 'schedule-list' && (
+          <div class="block-schedule-list">
+            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+            {sourceItems.length > 0 ? (
+              <div class="card-grid">
+                {sourceItems.map((item) => (
+                  <ContentCard
+                    entryId={item.id}
+                    kind={item.kind}
+                    href={item.path}
+                    title={item.title}
+                    description={item.description}
+                    eyebrow={item.eyebrow}
+                    meta={item.meta}
+                    image={item.image}
+                    actionLabel={detailActionLabel}
+                  />
+                ))}
+              </div>
+            ) : (
+              block.emptyMessage && <p class="block-empty">{block.emptyMessage}</p>
+            )}
+          </div>
+        )}
+
+        {block.type === 'cta' && (
+          <div class="block-cta">
+            <div class="block-cta__copy">
+              {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
+              {block.description && <p class="block-description">{block.description}</p>}
+            </div>
+            {block.action?.href && (
+              <a class="block-cta__button" href={block.action.href}>
+                {block.action.label}
+              </a>
+            )}
+          </div>
+        )}
+      </LayoutContainer>
+    </SectionShell>
+  );
+})}
+
+<style>
+  :global(.page-section) {
+    padding-block: var(--space-section, 4rem);
+  }
+
+  .block-header {
+    max-width: 46rem;
+    margin-bottom: var(--space-group, 2rem);
+  }
+
+  .block-header--split {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    max-width: none;
+  }
+
+  .block-eyebrow {
+    margin: 0 0 .5rem;
+    color: var(--brand-contrast, #0f4c81);
+    font-size: var(--type-label, .875rem);
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .block-title {
+    margin: 0;
+    color: var(--md-sys-color-on-surface, #291d18);
+  }
+
+  .block-description {
+    margin: .75rem 0 0;
+    max-width: 62ch;
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+    line-height: 1.65;
+  }
+
+  .block-action-link {
+    color: var(--brand-contrast, #0f4c81);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .block-action-link:hover {
+    color: var(--brand-orange, #c2410c);
+  }
+
+  .bento-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .bento-grid__item {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: .75rem;
+    padding: var(--space-card, 1.5rem);
+    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+    border-radius: 1.25rem;
+    background: var(--md-sys-color-surface-container-low, #fffdf9);
+  }
+
+  .bento-grid__item--wide {
+    grid-column: span 2;
+  }
+
+  .bento-grid__item--tall {
+    grid-row: span 2;
+  }
+
+  .bento-grid__item--contrast {
+    background: var(--brand-contrast-deep, #0b355b);
+    border-color: var(--brand-contrast-deep, #0b355b);
+    color: #ffffff;
+  }
+
+  .bento-grid__item--contrast .bento-grid__eyebrow,
+  .bento-grid__item--contrast .bento-grid__link {
+    color: var(--brand-orange-container, #ffedd5);
+  }
+
+  .bento-grid__item--contrast .bento-grid__title {
+    color: #ffffff;
+  }
+
+  .bento-grid__item--contrast .bento-grid__description {
+    color: #dbeafe;
+  }
+
+  .bento-grid__item--orange-soft {
+    background: var(--brand-orange-container, #ffedd5);
+    border-color: color-mix(in srgb, var(--brand-orange, #c2410c) 24%, transparent);
+    color: var(--brand-orange-container-ink, #431407);
+  }
+
+  .bento-grid__item--orange-soft .bento-grid__eyebrow,
+  .bento-grid__item--orange-soft .bento-grid__link {
+    color: var(--brand-contrast-deep, #0b355b);
+  }
+
+  .bento-grid__eyebrow {
+    margin: 0;
+    color: var(--md-sys-color-secondary, #c2410c);
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+
+  .bento-grid__title {
+    margin: 0;
+    color: var(--md-sys-color-on-surface, #291d18);
+  }
+
+  .bento-grid__description {
+    margin: 0;
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+    line-height: 1.6;
+  }
+
+  .bento-grid__link {
+    margin-top: auto;
+    color: var(--md-sys-color-primary, #9a3412);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .block-editorial__body {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.25rem;
+    max-width: 68ch;
+    color: var(--md-sys-color-on-surface, #291d18);
+    line-height: 1.7;
+  }
+
+  .block-editorial__body p {
+    margin: 0;
+  }
+
+  .howto-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1.25rem;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+  }
+
+  .howto-steps__item {
+    counter-increment: step;
+    padding: var(--space-card, 1.5rem);
+    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+    border-radius: 1.25rem;
+    background: var(--md-sys-color-surface-container-low, #fffdf9);
+  }
+
+  .howto-steps__item::before {
+    content: counter(step, decimal-leading-zero);
+    display: inline-grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: .75rem;
+    border-radius: .75rem;
+    background: var(--brand-orange-container, #ffedd5);
+    color: var(--brand-orange-deep, #9a3412);
+    font-size: .9rem;
+    font-weight: 800;
+  }
+
+  .howto-steps__item:nth-child(even)::before {
+    background: var(--brand-contrast-container, #e6f0fa);
+    color: var(--brand-contrast-deep, #0b355b);
+  }
+
+  .howto-steps__title {
+    margin: 0;
+  }
+
+  .howto-steps__description {
+    margin: .6rem 0 0;
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+    line-height: 1.6;
+  }
+
+  .faq-list {
+    display: grid;
+    gap: .75rem;
+    margin-top: 1.5rem;
+    max-width: 56rem;
+  }
+
+  .faq-list__item {
+    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+    border-radius: 1rem;
+    background: var(--md-sys-color-surface-container-low, #fffdf9);
+    padding: 1rem 1.25rem;
+  }
+
+  .faq-list__question {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--brand-contrast-deep, #0b355b);
+  }
+
+  .faq-list__item[open] .faq-list__question {
+    color: var(--brand-orange-deep, #9a3412);
+  }
+
+  .faq-list__answer {
+    margin: .75rem 0 0;
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+    line-height: 1.65;
+  }
+
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0 0;
+  }
+
+  .summary-grid__item {
+    padding: 1.25rem;
+    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+    border-radius: 1rem;
+    background: var(--md-sys-color-surface-container-low, #fffdf9);
+  }
+
+  .summary-grid__label {
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+  }
+
+  .summary-grid__value {
+    margin: .4rem 0 0;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--md-sys-color-on-surface, #291d18);
+  }
+
+  .block-empty {
+    margin: 1rem 0 0;
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+  }
+
+  .block-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: clamp(1.75rem, 3vw, 2.75rem);
+    border-radius: 1.5rem;
+    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+    background: linear-gradient(135deg, var(--brand-orange-container, #ffedd5) 0%, #fff7ed 55%, var(--brand-contrast-container, #e6f0fa) 100%);
+    color: var(--brand-contrast-deep, #0b355b);
+  }
+
+  .block-cta .block-title {
+    color: var(--brand-contrast-deep, #0b355b);
+  }
+
+  .block-cta .block-description {
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+  }
+
+  .block-cta__button {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    padding: .7rem 1.4rem;
+    background: var(--brand-contrast-deep, #0b355b);
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .block-cta__button:hover {
+    background: var(--brand-orange-deep, #9a3412);
+  }
+
+  @media (max-width: 1023px) {
+    .bento-grid,
+    .card-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .bento-grid__item--wide {
+      grid-column: span 2;
+    }
+  }
+
+  @media (max-width: 639px) {
+    .bento-grid,
+    .card-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .bento-grid__item--wide,
+    .bento-grid__item--tall {
+      grid-column: auto;
+      grid-row: auto;
+    }
+  }
+</style>

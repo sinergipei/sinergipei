@@ -1,0 +1,74 @@
+schemaVersion: 1
+type: service
+id: null
+slug: contoh-layanan-iso
+path: /services/contoh-layanan-iso/
+lang: id
+translationKey: service-contoh-layanan-iso
+title: "[Nama layanan konsultansi ISO]"
+intro: "[Definisi singkat layanan dan hasil yang dituju]"
+description: "[Ringkasan layanan untuk kartu dan daftar]"
+metaDescription: "[Deskripsi layanan untuk hasil pencarian]"
+excerpt: "[Cuplikan pendek layanan]"
+serviceType: konsultansi
+standard:
+  code: "[Contoh: ISO 9001]"
+  edition: null
+  title: "[Nama resmi standar]"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience: []
+scope:
+  included: []
+  excluded: []
+deliverables: []
+process: []
+featuredImage:
+  src: null
+  alt: null
+author: "[Nama penanggung jawab konten]"
+tags: []
+relatedServiceIds: []
+relatedTrainingIds: []
+relatedArticleIds: []
+faq: []
+pubDate: "2026-12-22T00:00:00Z"
+updatedDate: "2026-12-22T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-layanan
+    title: "[Judul hero layanan]"
+    description: "[Ringkasan kebutuhan dan cakupan layanan]"
+    image:
+      src: null
+      alt: null
+    primaryAction:
+      label: "[Label ajakan konsultasi]"
+      href: null
+  - type: content-section
+    component: editorial-section
+    id: ruang-lingkup
+    layout: editorial
+    title: "Ruang lingkup layanan"
+    content: []
+  - type: howto
+    component: numbered-steps
+    id: tahapan
+    title: "Tahapan pendampingan"
+    steps: []
+  - type: faq
+    component: faq-accordion
+    id: pertanyaan
+    items: []
+  - type: cta
+    component: call-to-action
+    id: tindakan
+    title: "[Ajakan tindakan yang sesuai]"
+    action:
+      label: "[Label tombol]"
+      href: null

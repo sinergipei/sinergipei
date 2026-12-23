@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulasi Beranda — PT. Pei Sinergi Indonesia</title>
+<style>
+:root {
+  color-scheme: light;
+  --brand-navy: #123b66;
+  --brand-blue: #075985;
+  --brand-blue-container: #d9e8f5;
+  --brand-blue-container-ink: #102b45;
+  --brand-amber: #b45309;
+  --brand-amber-soft: #fff4e5;
+  --md-sys-color-primary: var(--brand-navy);
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: var(--brand-blue-container);
+  --md-sys-color-on-primary-container: var(--brand-blue-container-ink);
+  --md-sys-color-secondary: var(--brand-blue);
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-surface: #f4f8fc;
+  --md-sys-color-surface-container: #e9f1f8;
+  --md-sys-color-on-surface: #24364b;
+  --md-sys-color-on-surface-variant: #46627e;
+  --md-sys-color-outline: #71869b;
+  --layout-wide: 85rem;
+  --layout-standard: 75rem;
+  --layout-gutter: 2rem;
+  --space-section: clamp(4rem, 8vw, 7rem);
+  --motion-fast: 160ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+a { color: inherit; text-underline-offset: .18em; transition: color var(--motion-fast) var(--ease-standard); }
+a:hover { color: var(--brand-blue); }
+:where(button, a, [tabindex]):focus-visible { outline: 3px solid var(--brand-amber); outline-offset: 3px; }
+:where(h1, h2, h3, h4, p) { text-wrap: pretty; }
+h1 { font-size: clamp(2.25rem, 4.5vw, 4rem); line-height: 1.08; letter-spacing: -.035em; }
+h2 { font-size: clamp(1.75rem, 3vw, 2.75rem); line-height: 1.14; letter-spacing: -.025em; }
+h3 { font-size: clamp(1.15rem, 1.8vw, 1.5rem); line-height: 1.25; letter-spacing: -.015em; }
+img, svg { display: block; }
+.skip-link { position: absolute; left: -9999px; top: auto; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 100; padding: .75rem 1rem; background: var(--md-sys-color-primary); color: #fff; border-radius: .5rem; }
+.container { width: 100%; max-width: var(--layout-wide); margin-inline: auto; padding-inline: var(--layout-gutter); }
+.container--standard { max-width: var(--layout-standard); }
+
+.sim-flag {
+  background: var(--brand-amber-soft);
+  color: var(--brand-amber);
+  border-bottom: 1px solid #f3d9b5;
+  font-size: .78rem;
+  font-weight: 650;
+  letter-spacing: .02em;
+  text-align: center;
+  padding: .5rem 1rem;
+}
+.sim-flag strong { font-weight: 800; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgb(244 248 252 / .94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #dbe6f1;
+}
+.site-header__inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4.75rem; }
+.brand { display: inline-flex; align-items: center; gap: .75rem; text-decoration: none; }
+.brand__mark {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border-radius: .75rem;
+  background: var(--brand-navy);
+  color: #fff;
+  font-weight: 800;
+  font-size: .95rem;
+  letter-spacing: -.02em;
+}
+.brand__text { display: grid; line-height: 1.15; }
+.brand__name { font-size: .98rem; font-weight: 750; color: var(--md-sys-color-on-surface); }
+.brand__sub { font-size: .7rem; letter-spacing: .09em; text-transform: uppercase; color: var(--md-sys-color-on-surface-variant); }
+.site-navigation__list { display: flex; align-items: center; gap: .25rem; margin: 0; padding: 0; list-style: none; }
+.site-navigation__link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border-radius: 999px;
+  padding: .5rem .9rem;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: .9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.site-navigation__link:hover,
+.site-navigation__link[aria-current="page"] {
+  background: var(--brand-blue-container);
+  color: var(--brand-blue-container-ink);
+}
+.header__cta {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: .5rem;
+  border-radius: 999px;
+  padding: .6rem 1.2rem;
+  background: var(--brand-navy);
+  color: #fff;
+  font-size: .88rem;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.header__cta:hover { background: var(--brand-blue); color: #fff; }
+
+.shared-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  overflow: hidden;
+  background: linear-gradient(115deg, #e9f1f8 0%, #f4f8fc 52%, #dbe9f6 100%);
+  color: var(--md-sys-color-on-surface);
+}
+.shared-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: linear-gradient(#123b660d 1px, transparent 1px), linear-gradient(90deg, #123b660d 1px, transparent 1px);
+  background-size: 3rem 3rem;
+  mask-image: linear-gradient(90deg, transparent, #000 45%, #000);
+}
+.shared-hero__inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+.eyebrow {
+  margin: 0 0 1.25rem;
+  color: var(--brand-blue);
+  font-size: .78rem;
+  font-weight: 750;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+.shared-hero__title { max-width: 19ch; margin: 0; font-size: clamp(2.6rem, 5vw, 4.35rem); font-weight: 750; line-height: 1.07; letter-spacing: -.045em; text-wrap: balance; }
+.shared-hero__title em { font-style: normal; color: var(--brand-blue); }
+.shared-hero__description { max-width: 58ch; margin: 1.5rem 0 0; font-size: clamp(1rem, 1.3vw, 1.15rem); line-height: 1.68; color: var(--md-sys-color-on-surface-variant); }
+.shared-hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.action {
+  display: inline-flex;
+  min-height: 2.9rem;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  border: 1px solid var(--brand-navy);
+  border-radius: 999px;
+  padding: .7rem 1.4rem;
+  font-size: .94rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.action--primary { background: var(--brand-navy); color: #fff; }
+.action--primary:hover { background: var(--brand-blue); color: #fff; }
+.action--secondary { background: #fff; color: var(--brand-navy); }
+.action--secondary:hover { background: var(--brand-blue-container); color: var(--brand-blue-container-ink); }
+.hero-note { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid #cbdceb; font-size: .84rem; color: var(--md-sys-color-on-surface-variant); }
+.hero-note span { display: inline-flex; align-items: center; gap: .45rem; }
+.hero-note svg { width: 1rem; height: 1rem; color: var(--brand-blue); flex: none; }
+
+.hero-visual { position: relative; min-height: 25rem; display: grid; place-items: center; }
+.hero-visual__halo {
+  position: absolute;
+  width: 24rem;
+  height: 24rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, #0759851f 0%, #07598500 70%);
+}
+.cert-card {
+  position: relative;
+  width: min(100%, 24rem);
+  background: #fff;
+  border: 1px solid #d7e4f0;
+  border-radius: 1.5rem;
+  box-shadow: 0 24px 60px -24px #123b6638, 0 4px 14px -6px #123b6614;
+  padding: 1.75rem;
+  transform: rotate(-2deg);
+}
+.cert-card__top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-bottom: 1.25rem; border-bottom: 1px solid #e6eef6; }
+.cert-card__label { font-size: .7rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; color: var(--brand-blue); }
+.cert-card__seal {
+  display: grid;
+  width: 3.25rem;
+  height: 3.25rem;
+  place-items: center;
+  border-radius: 50%;
+  border: 2px solid var(--brand-navy);
+  background: var(--brand-blue-container);
+  color: var(--brand-navy);
+}
+.cert-card__title { margin: 1.25rem 0 .35rem; font-size: 1.35rem; font-weight: 750; letter-spacing: -.02em; color: var(--brand-navy); }
+.cert-card__sub { margin: 0; font-size: .85rem; color: var(--md-sys-color-on-surface-variant); }
+.cert-list { display: grid; gap: .7rem; margin: 1.35rem 0 0; padding: 0; list-style: none; }
+.cert-list li { display: flex; align-items: center; gap: .7rem; font-size: .88rem; font-weight: 600; }
+.cert-list__check { display: grid; width: 1.35rem; height: 1.35rem; place-items: center; border-radius: 50%; background: #e2f0e8; color: #17623f; flex: none; font-size: .78rem; font-weight: 800; }
+.cert-list__tag { margin-left: auto; font-size: .7rem; font-weight: 700; color: var(--brand-blue); background: var(--brand-blue-container); border-radius: 999px; padding: .2rem .55rem; }
+.hero-float {
+  position: absolute;
+  right: -.5rem;
+  bottom: 1rem;
+  background: var(--brand-navy);
+  color: #fff;
+  border-radius: 1rem;
+  padding: .9rem 1.15rem;
+  box-shadow: 0 16px 36px -14px #123b6666;
+  transform: rotate(3deg);
+}
+.hero-float strong { display: block; font-size: 1.4rem; line-height: 1.1; }
+.hero-float span { font-size: .72rem; opacity: .85; }
+
+.trust-strip { border-block: 1px solid #dbe6f1; background: #fff; }
+.trust-strip__inner { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; padding-block: 1.75rem; }
+.trust-item { display: grid; gap: .2rem; }
+.trust-item strong { font-size: 1.5rem; font-weight: 780; letter-spacing: -.03em; color: var(--brand-navy); }
+.trust-item span { font-size: .82rem; color: var(--md-sys-color-on-surface-variant); }
+
+.section { padding-block: var(--space-section); }
+.section__head { max-width: 48rem; margin-bottom: 2.75rem; }
+.section__head h2 { margin: 0; }
+.section__head p { margin: 1rem 0 0; color: var(--md-sys-color-on-surface-variant); font-size: 1.05rem; line-height: 1.65; }
+
+.bento { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.15rem; }
+.bento__card {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #dce7f2;
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  text-decoration: none;
+  transition: transform var(--motion-fast) var(--ease-standard), box-shadow var(--motion-fast) var(--ease-standard), border-color var(--motion-fast);
+}
+.bento__card:hover { transform: translateY(-3px); border-color: #a8c6e3; box-shadow: 0 16px 36px -22px #123b6655; }
+.bento__card--wide { grid-column: span 3; background: linear-gradient(140deg, #123b66 0%, #0d2e52 100%); border-color: transparent; color: #fff; }
+.bento__card--wide:hover { color: #fff; border-color: transparent; }
+.bento__card--wide p { color: #cfe0f0; }
+.bento__card--wide .bento__link { color: #9ec9f0; }
+.bento__icon {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border-radius: .85rem;
+  background: var(--brand-blue-container);
+  color: var(--brand-navy);
+  margin-bottom: 1.35rem;
+}
+.bento__icon svg { width: 1.4rem; height: 1.4rem; }
+.bento__card--wide .bento__icon { background: rgb(255 255 255 / .14); color: #fff; }
+.bento__code { font-size: .7rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; color: var(--brand-blue); margin: 0 0 .45rem; }
+.bento__card--wide .bento__code { color: #9ec9f0; }
+.bento__card h3 { margin: 0; }
+.bento__card p { margin: .7rem 0 0; font-size: .92rem; color: var(--md-sys-color-on-surface-variant); line-height: 1.6; }
+.bento__link { margin-top: auto; padding-top: 1.35rem; font-size: .85rem; font-weight: 700; color: var(--brand-blue); }
+.bento__card--tall { grid-column: span 3; display: grid; grid-template-columns: 1.2fr 1fr; gap: 1.5rem; align-items: center; }
+.bento__steps { display: grid; gap: .65rem; margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.bento__steps li { display: flex; align-items: center; gap: .7rem; font-size: .86rem; font-weight: 600; }
+.bento__steps li::before { counter-increment: step; content: counter(step); display: grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--brand-blue-container); color: var(--brand-navy); font-size: .74rem; font-weight: 800; flex: none; }
+
+.section--tint { background: #eaf2f9; }
+.listing-head { display: flex; align-items: end; justify-content: space-between; gap: 1.5rem; margin-bottom: 2.25rem; }
+.listing-head .section__head { margin-bottom: 0; }
+.text-link { display: inline-flex; align-items: center; gap: .4rem; font-size: .9rem; font-weight: 700; color: var(--brand-blue); text-decoration: none; white-space: nowrap; }
+.text-link:hover { text-decoration: underline; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #d7e4f0;
+  border-radius: 1.15rem;
+  padding: 1.6rem;
+  text-decoration: none;
+  transition: transform var(--motion-fast) var(--ease-standard), box-shadow var(--motion-fast);
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px -24px #123b6655; }
+.card__meta { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.1rem; }
+.chip { display: inline-flex; align-items: center; border-radius: 999px; padding: .25rem .65rem; font-size: .72rem; font-weight: 700; }
+.chip--schedule { background: var(--brand-blue-container); color: var(--brand-blue-container-ink); }
+.chip--format { background: var(--brand-amber-soft); color: var(--brand-amber); }
+.card h3 { margin: 0; font-size: 1.18rem; }
+.card p { margin: .7rem 0 0; font-size: .9rem; color: var(--md-sys-color-on-surface-variant); line-height: 1.6; }
+.card__link { margin-top: auto; padding-top: 1.35rem; font-size: .85rem; font-weight: 700; color: var(--brand-blue); }
+
+.cta-band { background: linear-gradient(120deg, #123b66 0%, #0a2949 100%); color: #fff; }
+.cta-band__inner { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: 2.5rem; align-items: center; padding-block: clamp(3.5rem, 6vw, 5rem); }
+.cta-band .eyebrow { color: #9ec9f0; }
+.cta-band h2 { margin: 0; color: #fff; font-size: clamp(1.9rem, 3.4vw, 2.9rem); }
+.cta-band p { margin: 1rem 0 0; max-width: 56ch; color: #cfe0f0; line-height: 1.68; }
+.cta-band__actions { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
+.cta-band .action--light { background: #fff; color: var(--brand-navy); border-color: #fff; }
+.cta-band .action--light:hover { background: var(--brand-blue-container); color: var(--brand-navy); }
+.cta-band__small { font-size: .8rem; color: #a9c6e2; }
+
+.site-footer { margin-top: auto; background: #0d2540; color: #edf5fc; }
+.site-footer__grid { display: grid; grid-template-columns: minmax(14rem, 1.4fr) repeat(3, minmax(10rem, 1fr)); gap: 2.5rem; padding-block: 4rem; }
+.site-footer__brand { font-size: 1.25rem; font-weight: 750; color: inherit; text-decoration: none; }
+.site-footer__claim { margin: .85rem 0 0; max-width: 34ch; font-size: .9rem; color: #bed4e8; line-height: 1.65; }
+.site-footer h2 { margin: .3rem 0 1rem; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: #fff; }
+.site-footer ul { display: grid; gap: .65rem; margin: 0; padding: 0; list-style: none; }
+.site-footer li a, .site-footer address a { opacity: .82; font-size: .88rem; }
+.site-footer li a:hover, .site-footer address a:hover { opacity: 1; }
+.site-footer address { display: grid; gap: .7rem; font-style: normal; line-height: 1.6; }
+.site-footer a { color: inherit; }
+.site-footer__bottom { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid rgb(255 255 255 / .16); padding-block: 1.25rem 2rem; font-size: .8rem; color: #a9c6e2; }
+.site-footer__bottom p { margin: 0; }
+
+@media (max-width: 1023px) {
+  .site-header__nav { display: none; }
+  .shared-hero__inner { grid-template-columns: 1fr; }
+  .hero-visual { min-height: 20rem; }
+  .trust-strip__inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento__card, .bento__card--wide, .bento__card--tall { grid-column: span 3; }
+  .bento__card--tall { grid-template-columns: 1fr; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cta-band__inner { grid-template-columns: 1fr; }
+  .site-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  :root { --layout-gutter: 1.25rem; }
+  body { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
+  .header__cta { display: none; }
+  .bento__card, .bento__card--wide, .bento__card--tall { grid-column: span 6; }
+  .cards { grid-template-columns: 1fr; }
+  .listing-head { flex-direction: column; align-items: flex-start; }
+  .site-navigation {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 50;
+    background: var(--md-sys-color-surface-container);
+    border-top: 1px solid #c6d7e8;
+    padding: .35rem .35rem calc(.35rem + env(safe-area-inset-bottom));
+    box-shadow: 0 -8px 24px rgb(0 0 0 / .08);
+  }
+  .site-navigation__list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .site-navigation__link { flex-direction: column; border-radius: .75rem; font-size: .68rem; text-align: center; }
+  .site-footer__grid { grid-template-columns: 1fr; gap: 2rem; padding-block: 3rem; }
+  .site-footer__bottom { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+<div class="sim-flag"><strong>SIMULASI DESAIN</strong> — usulan tampilan beranda PT. Pei Sinergi Indonesia (belum diterapkan ke build Astro)</div>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="/">
+      <span class="brand__mark">PSI</span>
+      <span class="brand__text">
+        <span class="brand__name">PT. Pei Sinergi Indonesia</span>
+        <span class="brand__sub">Konsultansi &amp; Pelatihan ISO</span>
+      </span>
+    </a>
+    <nav class="site-header__nav" aria-label="Navigasi utama">
+      <ul class="site-navigation__list">
+        <li><a class="site-navigation__link" href="/" aria-current="page">Beranda</a></li>
+        <li><a class="site-navigation__link" href="/services/">Layanan</a></li>
+        <li><a class="site-navigation__link" href="/trainings/">Pelatihan</a></li>
+        <li><a class="site-navigation__link" href="/schedules/">Jadwal</a></li>
+        <li><a class="site-navigation__link" href="/articles/">Artikel</a></li>
+      </ul>
+    </nav>
+    <a class="header__cta" href="https://wa.me/6281183396807">Konsultasi Awal <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+
+<main id="main-content">
+  <section class="shared-hero" id="hero-beranda" aria-labelledby="hero-beranda-heading">
+    <div class="container shared-hero__inner">
+      <div class="shared-hero__copy">
+        <p class="eyebrow">Konsultan ISO untuk industri &amp; jasa</p>
+        <h1 id="hero-beranda-heading" class="shared-hero__title">Sistem mutu yang <em>siap audit</em>, bukan sekadar sertifikat.</h1>
+        <p class="shared-hero__description">Kami mendampingi perusahaan manufaktur dan jasa sejak pemetaan proses, penyusunan dokumentasi, audit internal, hingga pendampingan audit sertifikasi — agar standar ISO benar-benar berjalan di lapangan.</p>
+        <div class="shared-hero__actions">
+          <a class="action action--primary" href="https://wa.me/6281183396807">Jadwalkan Konsultasi Awal <span aria-hidden="true">→</span></a>
+          <a class="action action--secondary" href="/services/">Lihat Layanan</a>
+        </div>
+        <div class="hero-note">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Pendampingan langsung oleh auditor berpengalaman</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Dokumen siap pakai, bukan template generik</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-visual__halo"></div>
+        <div class="cert-card">
+          <div class="cert-card__top">
+            <span class="cert-card__label">Peta Sertifikasi</span>
+            <span class="cert-card__seal">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="9" r="6"/><path d="m9 14-1 7 4-2 4 2-1-7"/><path d="m9.5 9 1.8 1.8L15 7"/></svg>
+            </span>
+          </div>
+          <h2 class="cert-card__title">Standar yang kami dampingi</h2>
+          <p class="cert-card__sub">Selaras dengan kebutuhan proses bisnis Anda</p>
+          <ul class="cert-list">
+            <li><span class="cert-list__check">✓</span> ISO 9001 <span class="cert-list__tag">Mutu</span></li>
+            <li><span class="cert-list__check">✓</span> ISO 14001 <span class="cert-list__tag">Lingkungan</span></li>
+            <li><span class="cert-list__check">✓</span> ISO 45001 <span class="cert-list__tag">K3</span></li>
+            <li><span class="cert-list__check">✓</span> ISO 27001 <span class="cert-list__tag">Informasi</span></li>
+          </ul>
+        </div>
+        <div class="hero-float"><strong>Audit Ready</strong><span>Dari gap analysis hingga sertifikasi</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-strip" aria-label="Ringkasan pengalaman">
+    <div class="container trust-strip__inner">
+      <div class="trust-item"><strong>15+ tahun</strong><span>Pengalaman pendampingan ISO</span></div>
+      <div class="trust-item"><strong>200+ perusahaan</strong><span>Manufaktur, jasa &amp; konstruksi</span></div>
+      <div class="trust-item"><strong>4 standar inti</strong><span>9001 · 14001 · 45001 · 27001</span></div>
+      <div class="trust-item"><strong>End-to-end</strong><span>Sampai siap audit sertifikasi</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="layanan-utama" aria-labelledby="layanan-utama-heading">
+    <div class="container container--standard">
+      <div class="section__head">
+        <p class="eyebrow">Layanan utama</p>
+        <h2 id="layanan-utama-heading">Pendampingan yang dirancang sesuai tahap kesiapan Anda</h2>
+        <p>Mulai dari membangun sistem dari nol, memperbaiki dokumen yang sudah ada, hingga memastikan tim internal mampu menjalankan audit sendiri.</p>
+      </div>
+      <div class="bento">
+        <a class="bento__card bento__card--wide" href="/services/">
+          <span class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V7z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <p class="bento__code">ISO 9001:2015</p>
+          <h3>Sistem Manajemen Mutu</h3>
+          <p>Pemetaan proses bisnis, penyusunan SOP &amp; instruksi kerja, kalibrasi indikator mutu, dan penyiapan audit internal agar konsistensi layanan dapat dibuktikan.</p>
+          <span class="bento__link">Lihat detail layanan →</span>
+        </a>
+        <a class="bento__card" href="/services/">
+          <span class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg></span>
+          <p class="bento__code">ISO 14001:2015</p>
+          <h3>Manajemen Lingkungan</h3>
+          <p>Identifikasi aspek &amp; dampak lingkungan, kepatuhan regulasi, serta program pengendalian limbah dan emisi.</p>
+          <span class="bento__link">Lihat detail →</span>
+        </a>
+        <a class="bento__card" href="/services/">
+          <span class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg></span>
+          <p class="bento__code">ISO 45001:2018</p>
+          <h3>Keselamatan &amp; Kesehatan Kerja</h3>
+          <p>Bahaya &amp; risiko K3, kontrol operasional, serta pelaporan insiden sesuai persyaratan regulasi.</p>
+          <span class="bento__link">Lihat detail →</span>
+        </a>
+        <a class="bento__card" href="/services/">
+          <span class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+          <p class="bento__code">ISO 27001:2022</p>
+          <h3>Keamanan Informasi</h3>
+          <p>Analisis risiko aset informasi, Statement of Applicability, dan kontrol teknis maupun organisasional.</p>
+          <span class="bento__link">Lihat detail →</span>
+        </a>
+        <a class="bento__card bento__card--tall" href="/services/">
+          <div>
+            <span class="bento__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+            <p class="bento__code">Pendampingan</p>
+            <h3>Dari gap analysis hingga audit sertifikasi</h3>
+            <p>Alur kerja transparan dengan target tanggal yang jelas dan pendampingan langsung saat audit.</p>
+            <span class="bento__link">Lihat detail →</span>
+          </div>
+          <ol class="bento__steps">
+            <li>Gap analysis &amp; perencanaan</li>
+            <li>Dokumentasi &amp; implementasi</li>
+            <li>Audit internal &amp; tinjauan manajemen</li>
+            <li>Pendampingan audit sertifikasi</li>
+          </ol>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="pelatihan-pilihan" aria-labelledby="pelatihan-pilihan-heading">
+    <div class="container container--standard">
+      <div class="listing-head">
+        <div class="section__head">
+          <p class="eyebrow">Pelatihan</p>
+          <h2 id="pelatihan-pilihan-heading">Pelatihan pilihan untuk tim Anda</h2>
+          <p>Program praktis yang membekalkan peserta untuk menjalankan sistem, bukan hanya memahami teks standar.</p>
+        </div>
+        <a class="text-link" href="/trainings/">Semua pelatihan <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="cards">
+        <a class="card" href="/trainings/">
+          <div class="card__meta"><span class="chip chip--schedule">ISO 9001:2015</span><span class="chip chip--format">2 Hari · Offline/Online</span></div>
+          <h3>Auditor Internal ISO 9001</h3>
+          <p>Menyusun rencana audit, teknik wawancara, temuan ketidaksesuaian, dan laporan audit yang dapat ditindaklanjuti.</p>
+          <span class="card__link">Lihat detail →</span>
+        </a>
+        <a class="card" href="/trainings/">
+          <div class="card__meta"><span class="chip chip--schedule">ISO 45001:2018</span><span class="chip chip--format">2 Hari · Offline</span></div>
+          <h3>Identifikasi Bahaya &amp; Penilaian Risiko K3</h3>
+          <p>Menyusun register bahaya, penilaian risiko, dan kontrol operasional yang terintegrasi dengan sistem manajemen.</p>
+          <span class="card__link">Lihat detail →</span>
+        </a>
+        <a class="card" href="/trainings/">
+          <div class="card__meta"><span class="chip chip--schedule">ISO 27001:2022</span><span class="chip chip--format">1 Hari · Online</span></div>
+          <h3>Pengantar Keamanan Informasi &amp; Risiko</h3>
+          <p>Memahami konteks organisasi, aset informasi, dan penyusunan Statement of Applicability.</p>
+          <span class="card__link">Lihat detail →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" id="konsultasi-awal" aria-labelledby="konsultasi-awal-heading">
+    <div class="container cta-band__inner">
+      <div>
+        <p class="eyebrow">Konsultasi awal</p>
+        <h2 id="konsultasi-awal-heading">Mulai dari diagnosis singkat, bukan komitmen besar.</h2>
+        <p>Ceritakan jenis usaha, standar yang ditargetkan, dan tenggat sertifikasi Anda. Kami akan memberi gambaran kesiapan, estimasi langkah, dan rencana pendampingan yang realistis.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="action action--light" href="https://wa.me/6281183396807">Hubungi via WhatsApp <span aria-hidden="true">→</span></a>
+        <a class="text-link" style="color:#9ec9f0" href="tel:+6281183396807">Telepon +62 811-8339-6807</a>
+        <span class="cta-band__small">Respons cepat pada jam kerja</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <a class="site-footer__brand" href="/">PT. Pei Sinergi Indonesia</a>
+        <p class="site-footer__claim">PT. Pei Sinergi Indonesia melayani jasa konsultansi ISO, pelatihan, dan pendampingan audit untuk perusahaan di Indonesia.</p>
+      </div>
+      <nav aria-label="Jelajahi situs">
+        <h2>Jelajahi</h2>
+        <ul>
+          <li><a href="/">Beranda</a></li>
+          <li><a href="/services/">Layanan</a></li>
+          <li><a href="/trainings/">Pelatihan</a></li>
+          <li><a href="/schedules/">Jadwal</a></li>
+          <li><a href="/articles/">Artikel</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Layanan konsultansi ISO">
+        <h2>Layanan</h2>
+        <ul>
+          <li><a href="/services/">ISO 9001 — Mutu</a></li>
+          <li><a href="/services/">ISO 14001 — Lingkungan</a></li>
+          <li><a href="/services/">ISO 45001 — K3</a></li>
+          <li><a href="/services/">ISO 27001 — Informasi</a></li>
+        </ul>
+        <a class="text-link" style="color:#9ec9f0;margin-top:1rem" href="/services/">Semua layanan →</a>
+      </nav>
+      <div>
+        <h2>Kontak</h2>
+        <address>
+          <a href="tel:+6281183396807">Telepon: +62 811-8339-6807</a>
+          <a href="https://wa.me/6281183396807">WhatsApp: +62 811-8339-6807</a>
+        </address>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© 2026 PT. Pei Sinergi Indonesia</p>
+      <a href="#">Kembali ke atas ↑</a>
+    </div>
+  </div>
+</footer>
+
+<nav class="site-navigation" aria-label="Navigasi seluler">
+  <ul class="site-navigation__list">
+    <li><a class="site-navigation__link" href="/" aria-current="page">Beranda</a></li>
+    <li><a class="site-navigation__link" href="/services/">Layanan</a></li>
+    <li><a class="site-navigation__link" href="/trainings/">Pelatihan</a></li>
+    <li><a class="site-navigation__link" href="/schedules/">Jadwal</a></li>
+    <li><a class="site-navigation__link" href="/articles/">Artikel</a></li>
+  </ul>
+</nav>
+</body>
+</html>

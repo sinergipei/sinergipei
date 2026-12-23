@@ -1,0 +1,45 @@
+schemaVersion: 1
+type: page
+id: 5
+slug: articles
+path: /articles/
+pageType: standard
+lang: id
+translationKey: page-articles
+title: "[Judul halaman artikel ISO]"
+intro: "[Ringkasan artikel penerapan sistem manajemen ISO]"
+metaDescription: "[Deskripsi halaman indeks artikel ISO]"
+menuLabel: Artikel
+menuOrder: 5
+menuKey: articles
+featuredImage:
+  src: null
+  alt: null
+pubDate: "2026-12-22T00:00:00Z"
+updatedDate: "2026-12-22T00:00:00Z"
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-artikel
+    title: "[Judul hero halaman artikel]"
+    description: "[Pengantar artikel dan panduan sistem manajemen ISO]"
+    image:
+      src: null
+      alt: null
+    primaryAction:
+      label: "[Tindakan utama]"
+      href: null
+  - type: listing
+    component: collection-listing
+    id: daftar-artikel
+    source: articles
+    title: "[Daftar artikel]"
+  - type: cta
+    component: call-to-action
+    id: cta-artikel
+    title: "[Ajakan konsultasi]"
+    description: "[Langkah berikutnya bagi pengunjung]"
+    action:
+      label: "[Label tombol]"
+      href: null

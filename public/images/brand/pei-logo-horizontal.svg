@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 76" role="img" aria-labelledby="title desc">
+  <title id="title">PT. Pei Sinergi Indonesia</title>
+  <desc id="desc">Logo dengan bingkai terbuka dan tiga simpul proses yang terhubung, diikuti nama PT. Pei Sinergi Indonesia.</desc>
+  <g transform="translate(3 6) scale(1)">
+    <path d="M20 7H15A8 8 0 0 0 7 15V49A8 8 0 0 0 15 57H49A8 8 0 0 0 57 49V44" fill="none" stroke="#123B66" stroke-linecap="round" stroke-width="5"/>
+    <path d="M23 39 32 25 42 35" fill="none" stroke="#075985" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <circle cx="22" cy="40" r="5" fill="#123B66"/><circle cx="32" cy="24" r="5" fill="#123B66"/><circle cx="43" cy="36" r="6" fill="#B45309"/>
+  </g>
+  <text x="76" y="37" fill="#123B66" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="-.7">PT. Pei Sinergi Indonesia</text>
+  <text x="77" y="57" fill="#075985" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2.15">KONSULTANSI SISTEM MANAJEMEN</text>
+</svg>

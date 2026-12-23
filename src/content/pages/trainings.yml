@@ -1,0 +1,45 @@
+schemaVersion: 1
+type: page
+id: 3
+slug: trainings
+path: /trainings/
+pageType: standard
+lang: id
+translationKey: page-trainings
+title: "[Judul halaman pelatihan ISO]"
+intro: "[Ringkasan program pelatihan ISO]"
+metaDescription: "[Deskripsi halaman indeks pelatihan ISO]"
+menuLabel: Pelatihan
+menuOrder: 3
+menuKey: trainings
+featuredImage:
+  src: null
+  alt: null
+pubDate: "2026-12-22T00:00:00Z"
+updatedDate: "2026-12-22T00:00:00Z"
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-pelatihan
+    title: "[Judul hero halaman pelatihan]"
+    description: "[Pengantar program pelatihan sistem manajemen ISO]"
+    image:
+      src: null
+      alt: null
+    primaryAction:
+      label: "[Tindakan utama]"
+      href: null
+  - type: listing
+    component: collection-listing
+    id: daftar-pelatihan
+    source: trainings
+    title: "[Daftar program pelatihan]"
+  - type: cta
+    component: call-to-action
+    id: cta-pelatihan
+    title: "[Ajakan konsultasi pelatihan]"
+    description: "[Langkah berikutnya bagi pengunjung]"
+    action:
+      label: "[Label tombol]"
+      href: null

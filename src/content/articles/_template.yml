@@ -1,0 +1,62 @@
+schemaVersion: 1
+type: article
+id: null
+slug: contoh-artikel-iso
+path: /articles/contoh-artikel-iso/
+lang: id
+translationKey: article-contoh-artikel-iso
+title: "[Judul artikel]"
+intro: "[Pengantar yang menjawab kebutuhan pembaca]"
+description: "[Ringkasan artikel untuk kartu dan daftar]"
+metaDescription: "[Deskripsi artikel untuk hasil pencarian]"
+excerpt: "[Cuplikan pendek artikel]"
+author: "[Nama penulis atau tim editorial]"
+categoryIds: []
+tags: []
+relatedTerms: []
+definedTerms: []
+featured: false
+featuredImage:
+  src: null
+  alt: null
+images: []
+relatedServiceIds: []
+relatedTrainingIds: []
+relatedArticleIds: []
+sources: []
+pubDate: "2026-12-22T00:00:00Z"
+updatedDate: "2026-12-22T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-artikel
+    title: "[Judul artikel]"
+    description: "[Pengantar singkat]"
+    image:
+      src: null
+      alt: null
+    primaryAction:
+      label: "[Label tindakan terkait artikel, jika diperlukan]"
+      href: null
+  - type: content-section
+    component: editorial-section
+    id: pembahasan
+    layout: editorial
+    title: "[Judul bagian utama]"
+    content:
+      - type: paragraph
+        text: "[Paragraf utama]"
+  - type: faq
+    component: faq-accordion
+    id: pertanyaan
+    items: []
+  - type: cta
+    component: call-to-action
+    id: tindakan
+    title: "[Ajakan membaca layanan terkait atau konsultasi]"
+    action:
+      label: "[Label tombol]"
+      href: null

@@ -1,0 +1,45 @@
+schemaVersion: 1
+type: page
+id: null
+slug: contoh-halaman
+path: /contoh-halaman/
+pageType: standard
+lang: id
+translationKey: page-contoh-halaman
+title: "[Judul halaman]"
+intro: "[Ringkasan isi halaman]"
+metaDescription: "[Deskripsi halaman untuk hasil pencarian]"
+menuLabel: "[Label menu jika halaman tampil di navigasi]"
+menuOrder: null
+menuKey: null
+featuredImage:
+  src: null
+  alt: null
+pubDate: "2026-12-22T00:00:00Z"
+updatedDate: "2026-12-22T00:00:00Z"
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-halaman
+    title: "[Judul utama halaman]"
+    description: "[Pengantar halaman]"
+    image:
+      src: null
+      alt: null
+    primaryAction:
+      label: "[Label tindakan utama halaman]"
+      href: null
+  - type: content-section
+    component: editorial-section
+    id: isi-utama
+    layout: editorial
+    title: "[Judul bagian utama]"
+    content: []
+  - type: cta
+    component: call-to-action
+    id: tindakan
+    title: "[Ajakan tindakan yang sesuai]"
+    action:
+      label: "[Label tombol]"
+      href: null

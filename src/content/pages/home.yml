@@ -1,0 +1,57 @@
+schemaVersion: 1
+type: page
+id: 1
+slug: home
+path: /
+pageType: home
+lang: id
+translationKey: page-home
+title: "[Judul beranda Konsultan ISO]"
+intro: "[Ringkasan singkat tentang layanan konsultansi ISO]"
+metaDescription: "[Deskripsi beranda untuk hasil pencarian]"
+menuLabel: Beranda
+menuOrder: 1
+menuKey: home
+featuredImage:
+  src: /images/hero/konsultan-iso-beranda.webp
+  alt: "Konsultan ISO merupakan mitra organisasi dalam merancang dan menerapkan sistem manajemen."
+pubDate: "2026-12-22T00:00:00Z"
+updatedDate: "2026-12-22T00:00:00Z"
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-beranda
+    eyebrow: "[Label singkat]"
+    title: "[Janji utama yang akurat]"
+    description: "[Siapa yang dilayani dan bagaimana konsultasi membantu]"
+    image:
+      src: /images/hero/konsultan-iso-beranda.webp
+      alt: "Konsultan ISO merupakan mitra organisasi dalam merancang dan menerapkan sistem manajemen."
+    primaryAction:
+      label: "[Tindakan utama]"
+      href: null
+  - type: bento
+    component: bento-grid
+    id: layanan-utama
+    eyebrow: "[Label bagian]"
+    title: "[Judul bagian layanan]"
+    description: "[Pengantar singkat]"
+    items: []
+  - type: listing
+    component: collection-listing
+    id: pelatihan-pilihan
+    source: trainings
+    title: "[Judul daftar pelatihan]"
+    limit: 3
+    action:
+      label: "[Label tautan semua pelatihan]"
+      href: /trainings/
+  - type: cta
+    component: call-to-action
+    id: konsultasi-awal
+    title: "[Ajakan konsultasi]"
+    description: "[Langkah berikutnya bagi pengunjung]"
+    action:
+      label: "[Label tombol]"
+      href: null

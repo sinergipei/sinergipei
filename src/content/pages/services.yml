@@ -1,0 +1,45 @@
+schemaVersion: 1
+type: page
+id: 2
+slug: services
+path: /services/
+pageType: standard
+lang: id
+translationKey: page-services
+title: "[Judul halaman layanan konsultansi ISO]"
+intro: "[Ringkasan layanan konsultansi ISO yang tersedia]"
+metaDescription: "[Deskripsi halaman indeks layanan konsultansi ISO]"
+menuLabel: Layanan
+menuOrder: 2
+menuKey: services
+featuredImage:
+  src: null
+  alt: null
+pubDate: "2026-12-22T00:00:00Z"
+updatedDate: "2026-12-22T00:00:00Z"
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-layanan
+    title: "[Judul hero halaman layanan]"
+    description: "[Pengantar layanan konsultansi ISO]"
+    image:
+      src: null
+      alt: null
+    primaryAction:
+      label: "[Tindakan utama]"
+      href: null
+  - type: listing
+    component: collection-listing
+    id: daftar-layanan
+    source: services
+    title: "[Daftar layanan konsultansi ISO]"
+  - type: cta
+    component: call-to-action
+    id: cta-layanan
+    title: "[Ajakan konsultasi layanan]"
+    description: "[Langkah berikutnya bagi pengunjung]"
+    action:
+      label: "[Label tombol]"
+      href: null

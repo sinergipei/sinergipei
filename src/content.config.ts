@@ -1,0 +1,377 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+import { blockComponents, isAllowedBlockComponent } from './content/block-components';
+
+const utcSeconds = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
+const pathPattern = /^\/(?:[a-z0-9-]+\/)*$/;
+
+const utcDateString = z.string().regex(utcSeconds, 'Gunakan UTC YYYY-MM-DDTHH:mm:ssZ.');
+const optionalUtcDateString = utcDateString.nullable();
+const slugString = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'Slug harus kebab-case.');
+const pathString = z.string().regex(pathPattern, 'Path harus absolut root dan berakhir dengan /.');
+const idNumber = z.number().int().positive().safe();
+
+const imageValue = z.strictObject({
+  src: z.string().min(1).nullable(),
+  alt: z.string().min(1).nullable(),
+}).nullable();
+
+const galleryImage = z.strictObject({
+  src: z.string().min(1),
+  alt: z.string().min(1),
+});
+
+const bentoItem = z.strictObject({
+  id: z.string().min(1).optional(),
+  eyebrow: z.string().min(1).nullable().optional(),
+  title: z.string().min(1),
+  description: z.string().min(1),
+  href: z.string().min(1).nullable().optional(),
+  span: z.enum(['default', 'wide', 'tall']).optional(),
+  tone: z.enum(['default', 'contrast', 'orange-soft']).optional(),
+});
+
+const summaryItem = z.strictObject({
+  label: z.string().min(1),
+  value: z.string().min(1),
+});
+
+const actionValue = z.strictObject({
+  label: z.string().min(1),
+  href: z.string().min(1).nullable(),
+}).nullable();
+
+const paragraphContent = z.strictObject({
+  type: z.literal('paragraph'),
+  text: z.string().min(1),
+});
+
+const contentItem = z.discriminatedUnion('type', [paragraphContent]);
+
+const faqItem = z.strictObject({
+  question: z.string().min(1),
+  answer: z.string().min(1),
+});
+
+const stepItem = z.strictObject({
+  title: z.string().min(1),
+  description: z.string().min(1).nullable().optional(),
+});
+
+const blockBase = {
+  id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'ID blok harus kebab-case.'),
+};
+
+const heroBlock = z.strictObject({
+  type: z.literal('hero'),
+  component: z.literal('shared-hero'),
+  ...blockBase,
+  eyebrow: z.string().min(1).nullable().optional(),
+  title: z.string().min(1),
+  titleAccent: z.string().min(1).nullable().optional(),
+  description: z.string().min(1),
+  image: imageValue.optional(),
+  primaryAction: actionValue.optional(),
+  secondaryAction: actionValue.optional(),
+});
+
+const bentoBlock = z.strictObject({
+  type: z.literal('bento'),
+  component: z.literal('bento-grid'),
+  ...blockBase,
+  eyebrow: z.string().min(1).nullable().optional(),
+  title: z.string().min(1).optional(),
+  description: z.string().min(1).nullable().optional(),
+  items: z.array(bentoItem).default([]),
+});
+
+const listingBlock = z.strictObject({
+  type: z.literal('listing'),
+  component: z.literal('collection-listing'),
+  ...blockBase,
+  source: z.enum(['services', 'trainings', 'schedules', 'articles']),
+  title: z.string().min(1).optional(),
+  limit: z.number().int().positive().optional(),
+  action: actionValue.optional(),
+});
+
+const contentSectionBlock = z.strictObject({
+  type: z.literal('content-section'),
+  component: z.enum(['editorial-section', 'feature-list']),
+  ...blockBase,
+  layout: z.string().min(1).optional(),
+  title: z.string().min(1).optional(),
+  content: z.array(contentItem).default([]),
+});
+
+const howtoBlock = z.strictObject({
+  type: z.literal('howto'),
+  component: z.literal('numbered-steps'),
+  ...blockBase,
+  title: z.string().min(1).optional(),
+  steps: z.array(stepItem).default([]),
+});
+
+const faqBlock = z.strictObject({
+  type: z.literal('faq'),
+  component: z.literal('faq-accordion'),
+  ...blockBase,
+  title: z.string().min(1).optional(),
+  items: z.array(faqItem).default([]),
+});
+
+const ctaBlock = z.strictObject({
+  type: z.literal('cta'),
+  component: z.literal('call-to-action'),
+  ...blockBase,
+  title: z.string().min(1).optional(),
+  description: z.string().min(1).nullable().optional(),
+  action: actionValue.optional(),
+});
+
+const trainingSummaryBlock = z.strictObject({
+  type: z.literal('training-summary'),
+  component: z.literal('summary-grid'),
+  ...blockBase,
+  title: z.string().min(1).optional(),
+  items: z.array(summaryItem).default([]),
+});
+
+const scheduleSummaryBlock = z.strictObject({
+  type: z.literal('schedule-summary'),
+  component: z.literal('summary-grid'),
+  ...blockBase,
+  title: z.string().min(1).optional(),
+  items: z.array(summaryItem).default([]),
+});
+
+const scheduleListBlock = z.strictObject({
+  type: z.literal('schedule-list'),
+  component: z.literal('schedule-list'),
+  ...blockBase,
+  title: z.string().min(1).optional(),
+  emptyMessage: z.string().min(1).optional(),
+});
+
+const blockSchema = z.discriminatedUnion('type', [
+  heroBlock,
+  bentoBlock,
+  listingBlock,
+  contentSectionBlock,
+  howtoBlock,
+  faqBlock,
+  ctaBlock,
+  trainingSummaryBlock,
+  scheduleSummaryBlock,
+  scheduleListBlock,
+]).superRefine((block, ctx) => {
+  if (!isAllowedBlockComponent(block.type, block.component)) {
+    ctx.addIssue({
+      code: 'custom',
+      message: `Pasangan type/component tidak diizinkan: ${block.type} + ${block.component}.`,
+      path: ['component'],
+    });
+  }
+  if (!(block.type in blockComponents)) {
+    ctx.addIssue({
+      code: 'custom',
+      message: `Type blok tidak dikenal: ${block.type}.`,
+      path: ['type'],
+    });
+  }
+});
+
+const blocksField = z.array(blockSchema).min(1);
+
+const baseMeta = {
+  schemaVersion: z.literal(1),
+  id: idNumber,
+  slug: slugString,
+  path: pathString,
+  lang: z.literal('id'),
+  title: z.string().min(1),
+  metaDescription: z.string().min(1),
+  pubDate: utcDateString,
+  updatedDate: optionalUtcDateString,
+  draft: z.boolean(),
+};
+
+function withDateOrder<T extends z.ZodTypeAny>(schema: T) {
+  return schema.superRefine((value: any, ctx) => {
+    if (value.draft === false && value.updatedDate && value.updatedDate < value.pubDate) {
+      ctx.addIssue({
+        code: 'custom',
+        message: 'updatedDate lebih awal dari pubDate.',
+        path: ['updatedDate'],
+      });
+    }
+  });
+}
+
+const yamlPattern = ['**/*.yml', '!**/_*.yml'];
+
+const pages = defineCollection({
+  loader: glob({ pattern: yamlPattern, base: './src/content/pages' }),
+  schema: withDateOrder(z.strictObject({
+    ...baseMeta,
+    type: z.literal('page'),
+    pageType: z.enum(['home', 'standard']),
+    translationKey: z.string().min(1),
+    intro: z.string().min(1),
+    menuLabel: z.string().min(1).nullable(),
+    menuOrder: z.number().int().positive().nullable(),
+    menuKey: z.enum(['home', 'services', 'trainings', 'schedules', 'articles']).nullable(),
+    featuredImage: imageValue,
+    blocks: blocksField,
+  })),
+});
+
+const services = defineCollection({
+  loader: glob({ pattern: yamlPattern, base: './src/content/services' }),
+  schema: withDateOrder(z.strictObject({
+    ...baseMeta,
+    type: z.literal('service'),
+    translationKey: z.string().min(1),
+    intro: z.string().min(1),
+    description: z.string().min(1),
+    excerpt: z.string().min(1),
+    serviceType: z.string().min(1),
+    standard: z.strictObject({
+      code: z.string().min(1),
+      edition: z.string().min(1).nullable(),
+      title: z.string().min(1).nullable().optional(),
+    }),
+    categoryIds: z.array(idNumber).default([]),
+    footerFeatured: z.boolean().default(false),
+    footerOrder: z.number().int().positive().nullable().optional(),
+    audience: z.array(z.string().min(1)).default([]),
+    scope: z.strictObject({
+      included: z.array(z.string().min(1)).default([]),
+      excluded: z.array(z.string().min(1)).default([]),
+    }),
+    deliverables: z.array(z.string().min(1)).default([]),
+    process: z.array(z.string().min(1)).default([]),
+    featuredImage: imageValue,
+    author: z.string().min(1),
+    tags: z.array(z.string().min(1)).default([]),
+    relatedServiceIds: z.array(idNumber).default([]),
+    relatedTrainingIds: z.array(idNumber).default([]),
+    relatedArticleIds: z.array(idNumber).default([]),
+    faq: z.array(faqItem).default([]),
+    reviewedAt: optionalUtcDateString,
+    contentStatus: z.enum(['needs-review', 'reviewed', 'published-copy']),
+    blocks: blocksField,
+  })),
+});
+
+const trainings = defineCollection({
+  loader: glob({ pattern: yamlPattern, base: './src/content/trainings' }),
+  schema: withDateOrder(z.strictObject({
+    ...baseMeta,
+    type: z.literal('training'),
+    translationKey: z.string().min(1),
+    intro: z.string().min(1),
+    description: z.string().min(1),
+    programType: z.string().min(1),
+    standard: z.strictObject({
+      code: z.string().min(1),
+      edition: z.string().min(1).nullable(),
+    }),
+    categoryIds: z.array(idNumber).default([]),
+    definition: z.string().min(1),
+    glossary: z.array(z.strictObject({ term: z.string().min(1), definition: z.string().min(1) })).default([]),
+    audience: z.array(z.string().min(1)).default([]),
+    learningOutcomes: z.array(z.string().min(1)).default([]),
+    learningScope: z.array(z.string().min(1)).default([]),
+    prerequisites: z.array(z.string().min(1)).default([]),
+    deliveryModes: z.array(z.string().min(1)).default([]),
+    duration: z.string().min(1).nullable(),
+    featuredImage: imageValue,
+    relatedServiceIds: z.array(idNumber).default([]),
+    relatedTrainingIds: z.array(idNumber).default([]),
+    relatedArticleIds: z.array(idNumber).default([]),
+    faq: z.array(faqItem).default([]),
+    reviewedAt: optionalUtcDateString,
+    contentStatus: z.enum(['needs-review', 'reviewed', 'published-copy']),
+    blocks: blocksField,
+  })),
+});
+
+const schedules = defineCollection({
+  loader: glob({ pattern: yamlPattern, base: './src/content/schedules' }),
+  schema: withDateOrder(z.strictObject({
+    ...baseMeta,
+    type: z.literal('schedule'),
+    trainingId: idNumber.nullable(),
+    publisherId: idNumber.nullable(),
+    batchNo: z.string().min(1).nullable(),
+    description: z.string().min(1),
+    startDate: utcDateString.nullable(),
+    endDate: utcDateString.nullable(),
+    timezone: z.string().min(1),
+    dateLabel: z.string().min(1).nullable(),
+    status: z.enum(['planned', 'open', 'closed', 'completed', 'cancelled']),
+    registration: z.strictObject({
+      status: z.enum(['not-open', 'open', 'closed']),
+      deadline: utcDateString.nullable(),
+      capacity: z.number().int().positive().nullable(),
+      url: z.string().min(1).nullable(),
+    }),
+    delivery: z.strictObject({
+      mode: z.string().min(1).nullable(),
+      attendanceMode: z.string().min(1).nullable(),
+    }),
+    venue: z.strictObject({
+      name: z.string().min(1).nullable(),
+      address: z.string().min(1).nullable(),
+      city: z.string().min(1).nullable(),
+      province: z.string().min(1).nullable(),
+      countryCode: z.string().min(2).max(2),
+    }),
+    price: z.strictObject({
+      amount: z.number().nonnegative().nullable(),
+      currency: z.string().min(1),
+      note: z.string().min(1).nullable(),
+    }),
+    participantRequirements: z.array(z.string().min(1)).default([]),
+    completion: z.strictObject({
+      completedDate: utcDateString.nullable(),
+      gallery: z.array(galleryImage).default([]),
+    }),
+    faq: z.array(faqItem).default([]),
+    blocks: blocksField,
+  })),
+});
+
+const articles = defineCollection({
+  loader: glob({ pattern: yamlPattern, base: './src/content/articles' }),
+  schema: withDateOrder(z.strictObject({
+    ...baseMeta,
+    type: z.literal('article'),
+    translationKey: z.string().min(1),
+    intro: z.string().min(1),
+    description: z.string().min(1),
+    excerpt: z.string().min(1),
+    author: z.string().min(1),
+    categoryIds: z.array(idNumber).default([]),
+    tags: z.array(z.string().min(1)).default([]),
+    relatedTerms: z.array(z.string().min(1)).default([]),
+    definedTerms: z.array(z.string().min(1)).default([]),
+    featured: z.boolean(),
+    featuredImage: imageValue,
+    images: z.array(galleryImage).default([]),
+    relatedServiceIds: z.array(idNumber).default([]),
+    relatedTrainingIds: z.array(idNumber).default([]),
+    relatedArticleIds: z.array(idNumber).default([]),
+    sources: z.array(z.strictObject({
+      title: z.string().min(1),
+      url: z.string().min(1),
+    })).default([]),
+    reviewedAt: optionalUtcDateString,
+    contentStatus: z.enum(['needs-review', 'reviewed', 'published-copy']),
+    blocks: blocksField,
+  })),
+});
+
+export const collections = { pages, services, trainings, schedules, articles };

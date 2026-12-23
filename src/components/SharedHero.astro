@@ -1,0 +1,194 @@
+---
+import '../styles/layout.css';
+
+export interface HeroAction {
+  label: string;
+  href: string | null;
+}
+
+export interface HeroBlock {
+  type: 'hero';
+  component: 'shared-hero';
+  id: string;
+  eyebrow?: string | null;
+  title: string;
+  titleAccent?: string | null;
+  description: string;
+  image?: { src: string | null; alt: string | null } | null;
+  primaryAction?: HeroAction | null;
+  secondaryAction?: HeroAction | null;
+}
+
+interface Props {
+  block: HeroBlock;
+}
+
+const { block } = Astro.props;
+const headingId = `${block.id}-heading`;
+const image = block.image?.src ? block.image : null;
+---
+
+<section id={block.id} class="shared-hero" aria-labelledby={headingId} data-shared-hero>
+  {image && (
+    <img
+      class="shared-hero__image"
+      src={image.src!}
+      alt={image.alt ?? ''}
+      width="1536"
+      height="900"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+    />
+  )}
+  <div class="shared-hero__veil" aria-hidden="true"></div>
+  <div class="shared-hero__inner">
+    <div class="shared-hero__copy">
+      {block.eyebrow && <p class="shared-hero__eyebrow">{block.eyebrow}</p>}
+      <h1 id={headingId} class="shared-hero__title">{block.title}{block.titleAccent && <> <em>{block.titleAccent}</em></>}</h1>
+      <p class="shared-hero__description">{block.description}</p>
+      {(block.primaryAction?.href || block.secondaryAction?.href) && (
+        <div class="shared-hero__actions">
+          {block.primaryAction?.href && <a class="shared-hero__action shared-hero__action--primary" href={block.primaryAction.href}>{block.primaryAction.label}</a>}
+          {block.secondaryAction?.href && <a class="shared-hero__action shared-hero__action--secondary" href={block.secondaryAction.href}>{block.secondaryAction.label}</a>}
+        </div>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+  .shared-hero {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 44rem;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 86% 18%, color-mix(in srgb, var(--brand-contrast-container, #e6f0fa) 85%, transparent) 0%, transparent 42%),
+      radial-gradient(circle at 12% 88%, color-mix(in srgb, var(--brand-orange-container, #ffedd5) 80%, transparent) 0%, transparent 46%),
+      var(--md-sys-color-surface-container, #fff3e6);
+    color: var(--md-sys-color-on-surface, #291d18);
+  }
+
+  .shared-hero__image,
+  .shared-hero__veil {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .shared-hero__image {
+    z-index: 0;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .shared-hero__veil {
+    z-index: 1;
+    background: linear-gradient(90deg, #fff3e6f7 0%, #fff3e6dd 48%, #fff3e688 76%, #fff3e644 100%);
+  }
+
+  .shared-hero__inner {
+    position: relative;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: var(--layout-wide);
+    margin-inline: auto;
+    padding-inline: var(--layout-gutter);
+    padding-block: 5rem;
+  }
+
+  .shared-hero__copy { max-width: 46rem; }
+  .shared-hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    margin: 0 0 1.25rem;
+    padding: .35rem .85rem;
+    border-radius: 999px;
+    background: var(--brand-contrast-container, #e6f0fa);
+    color: var(--brand-contrast, #0f4c81);
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .shared-hero__eyebrow::before {
+    content: "";
+    width: .5rem;
+    height: .5rem;
+    border-radius: 999px;
+    background: var(--brand-orange, #c2410c);
+  }
+
+  .shared-hero__title {
+    max-width: 19ch;
+    margin: 0;
+    color: var(--brand-contrast-deep, #0b355b);
+    font-size: clamp(2.7rem, 5.2vw, 4.8rem);
+    font-weight: 800;
+    line-height: 1.06;
+    letter-spacing: -.045em;
+    text-wrap: balance;
+  }
+
+  .shared-hero__title :global(em) {
+    font-style: normal;
+    color: var(--brand-orange, #c2410c);
+  }
+
+  .shared-hero__description {
+    max-width: 62ch;
+    margin: 1.5rem 0 0;
+    font-size: clamp(1rem, 1.35vw, 1.2rem);
+    line-height: 1.65;
+  }
+
+  .shared-hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+  .shared-hero__action {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--md-sys-color-primary, #9a3412);
+    border-radius: 999px;
+    padding: .65rem 1.25rem;
+    font-weight: 650;
+    text-decoration: none;
+  }
+
+  .shared-hero__action--primary {
+    background: var(--md-sys-color-primary, #9a3412);
+    color: var(--md-sys-color-on-primary, #ffffff);
+  }
+
+  .shared-hero__action--secondary {
+    background: var(--brand-contrast-container, #e6f0fa);
+    color: var(--brand-contrast-deep, #0b355b);
+    border-color: color-mix(in srgb, var(--brand-contrast, #0f4c81) 30%, transparent);
+  }
+
+  .shared-hero__action--secondary:hover {
+    background: var(--brand-contrast, #0f4c81);
+    color: #ffffff;
+  }
+
+  .shared-hero__action:focus-visible {
+    outline: 3px solid var(--brand-accent, #0f4c81);
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 767px) {
+    .shared-hero { min-height: 34rem; }
+    .shared-hero__inner { padding-block: 4rem; }
+    .shared-hero__veil { background: linear-gradient(90deg, #fff3e6fa 0%, #fff3e6e8 68%, #fff3e6b8 100%); }
+    .shared-hero__title { max-width: 22ch; }
+  }
+</style>

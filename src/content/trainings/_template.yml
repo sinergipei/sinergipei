@@ -1,0 +1,75 @@
+schemaVersion: 1
+type: training
+id: null
+slug: contoh-pelatihan-iso
+path: /trainings/contoh-pelatihan-iso/
+lang: id
+translationKey: training-contoh-pelatihan-iso
+title: "[Nama program pelatihan ISO]"
+intro: "[Definisi program dan kompetensi yang dibangun]"
+description: "[Ringkasan pelatihan untuk kartu dan daftar]"
+metaDescription: "[Deskripsi pelatihan untuk hasil pencarian]"
+programType: "[Contoh: auditor-internal, awareness, implementasi]"
+standard:
+  code: "[Kode standar terkait]"
+  edition: null
+categoryIds: []
+definition: "[Definisi program dalam satu paragraf]"
+glossary: []
+audience: []
+learningOutcomes: []
+learningScope: []
+prerequisites: []
+deliveryModes: []
+duration: null
+featuredImage:
+  src: null
+  alt: null
+relatedServiceIds: []
+relatedTrainingIds: []
+relatedArticleIds: []
+faq: []
+pubDate: "2026-12-22T00:00:00Z"
+updatedDate: "2026-12-22T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-pelatihan
+    title: "[Judul hero pelatihan]"
+    description: "[Ringkasan hasil belajar]"
+    image:
+      src: null
+      alt: null
+    primaryAction:
+      label: "[Label konsultasi program]"
+      href: null
+  - type: training-summary
+    component: summary-grid
+    id: ringkasan
+    title: Ringkasan program
+    items: []
+  - type: content-section
+    component: feature-list
+    id: materi
+    layout: feature-list
+    title: Materi pelatihan
+    content: []
+  - type: schedule-list
+    component: schedule-list
+    id: jadwal
+    title: Jadwal pelatihan
+    emptyMessage: Jadwal belum dipublikasikan.
+  - type: faq
+    component: faq-accordion
+    id: pertanyaan
+    items: []
+  - type: cta
+    component: call-to-action
+    id: tindakan
+    title: "[Ajakan tindakan yang sesuai]"
+    action:
+      label: "[Label tombol]"
+      href: null
