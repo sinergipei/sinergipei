@@ -36,6 +36,11 @@ const interval = block.descriptionInterval ?? 6500;
       const interval = Number(stack.dataset.interval) || 6500;
       const effect = stack.dataset.effect || 'fade';
       let activeIndex = 0;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        stack.classList.add('split-hero__description-stack--static');
+        slides.forEach((slide) => slide.setAttribute('aria-hidden', 'false'));
+        return;
+      }
       window.setInterval(() => {
         const current = slides[activeIndex];
         const nextIndex = (activeIndex + 1) % slides.length;
@@ -88,5 +93,5 @@ const interval = block.descriptionInterval ?? 6500;
 .split-hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:2rem}.split-hero__primary,.split-hero__secondary{display:inline-flex;align-items:center;justify-content:center;min-height:2.9rem;text-decoration:none;font-weight:750}.split-hero__primary{padding:.7rem 1.25rem;border-radius:999px;background:var(--md-sys-color-primary);color:white}.split-hero__secondary{color:var(--brand-contrast-deep)}
 .split-hero__media{transform:rotate(1.5deg);}.split-hero__media::after{content:"";position:absolute;inset:1rem;border:1px solid #fff9;border-radius:calc(var(--radius-2xl,2rem) - .5rem);pointer-events:none}
 @media(max-width:800px){.split-hero__inner{grid-template-columns:minmax(0,1fr);gap:2.5rem}.split-hero h1{font-size:clamp(2.8rem,11vw,4.5rem)}.split-hero__media{width:min(100%,42rem);margin-inline:auto;transform:none}}
-@media(prefers-reduced-motion:reduce){.split-hero__description-stack--slideshow .split-hero__description{transition:none}}
+@media(prefers-reduced-motion:reduce){.split-hero__description-stack--slideshow .split-hero__description{transition:none}.split-hero__description-stack--static{display:block}.split-hero__description-stack--static .split-hero__description{display:block;grid-area:auto;opacity:1;visibility:visible;margin:0 0 1rem}.split-hero__description-stack--static .split-hero__description:last-child{margin-bottom:0}}
 </style>
