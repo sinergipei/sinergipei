@@ -112,7 +112,7 @@ Token bersama tambahan untuk radius, border, elevation, grid gap, emphasis motio
 
 ## 6. Status tahapan
 
-Counter proyek: **5/7**
+Counter proyek: **6/7**
 
 | Tahap | Status |
 |---|---|
@@ -121,8 +121,8 @@ Counter proyek: **5/7**
 | 3/7 Penetapan design tokens dan identitas visual | Selesai |
 | 4/7 Pembuatan base components | Selesai; perlu validasi build setelah perubahan |
 | 5/7 Pembuatan component variants | Selesai; perlu validasi build setelah perubahan |
-| 6/7 Implementasi halaman Konsultan ISO 9001 | Menunggu komponen siap |
-| 7/7 Pengujian, penyempurnaan, dokumentasi | Menunggu implementasi |
+| 6/7 Implementasi halaman Konsultan ISO 9001 | Draft implementasi tersedia; menunggu review dan uji browser |
+| 7/7 Pengujian, penyempurnaan, dokumentasi | Berikutnya |
 
 ### Batas audit
 
@@ -153,3 +153,15 @@ Varian awal ditambahkan melalui prop `variant` pada base component; nama lengkap
 Varian menjaga struktur dan identitas keluarga masing-masing. Perbedaan warna bukan satu-satunya pembeda: komposisi, kepadatan, penekanan, dan orientasi ikut membentuk perbedaan. Varian tambahan tidak dibuat sampai kebutuhan nyata ditemukan.
 
 Build lokal setelah perubahan tahap 4 dan 5 belum dapat dijalankan dari sesi ini. Pemilik repository telah menyampaikan bahwa build lokal sebelumnya lulus, tetapi itu mendahului perubahan komponen terbaru dan bukan bukti validasi untuk commit ini.
+
+
+## 9. Hasil tahap 6/7 — Halaman pilot Konsultan ISO 9001
+
+- Halaman draft dibuat pada `src/content/services/konsultan-iso-9001.yml` dengan ID global 9001 dan slug `konsultan-iso-9001`.
+- Edisi standar diperbarui ke ISO 9001:2026 (edisi keenam, terbit 16 September 2026). Riset dan sumber dicatat di `docs/riset-konsultan-iso-9001-2026.md`.
+- Blok baru `benefits`, `scope`, dan `problems` telah didaftarkan pada registry, skema Zod, SectionShell, dan BlockRenderer.
+- Halaman menggunakan Problem Section, Benefit Cards Featured, Scope Cards, Process Steps, FAQ, dan CTA.
+- Route layanan mendukung preview draft hanya pada mode development, dengan `noindex` dan tanpa JSON-LD. Draft tetap dikecualikan dari build produksi.
+- Status entri tetap `draft: true` dan `contentStatus: needs-review`; halaman belum dipublikasikan.
+
+Tahap 6 dianggap selesai pada tingkat implementasi draft. Persetujuan isi, pemeriksaan render visual, validasi ID dan build setelah perubahan, serta keputusan publikasi masuk ke tahap 7.
