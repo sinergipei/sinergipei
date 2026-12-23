@@ -1,0 +1,295 @@
+schemaVersion: 1
+type: service
+id: 14001
+slug: konsultan-iso-14001
+path: /services/konsultan-iso-14001/
+lang: id
+translationKey: service-konsultan-iso-14001
+title: "Konsultan ISO 14001:2026"
+intro: "PEI Sinergi mendampingi organisasi memahami, merancang, menerapkan, dan mengevaluasi Sistem Manajemen Lingkungan berdasarkan ISO 14001:2026."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Lingkungan ISO 14001:2026."
+metaDescription: "PEI Sinergi menyediakan konsultasi dan pendampingan ISO 14001:2026 untuk membangun atau memperbarui Sistem Manajemen Lingkungan, dari analisis kesenjangan hingga evaluasi penerapan dan persiapan audit independen."
+excerpt: "Pendampingan Sistem Manajemen Lingkungan untuk mengelola aspek dan dampak lingkungan, kewajiban penaatan, pengendalian operasional, serta peningkatan kinerja."
+serviceType: konsultansi sistem manajemen lingkungan
+standard:
+  code: "ISO 14001"
+  edition: "2026"
+  title: "Environmental management systems — Requirements with guidance for use"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Organisasi manufaktur dan pengolahan"
+  - "Organisasi konstruksi, infrastruktur, dan pengelolaan fasilitas"
+  - "Organisasi logistik, pergudangan, dan transportasi"
+  - "Organisasi energi, utilitas, dan sumber daya"
+  - "Organisasi jasa dengan aspek lingkungan yang perlu dikelola"
+  - "Organisasi yang perlu memperbarui SML menuju edisi 2026"
+scope:
+  included:
+    - "Analisis konteks organisasi, kondisi lingkungan, pihak berkepentingan, dan ruang lingkup SML."
+    - "Identifikasi aspek dan dampak lingkungan serta penentuan prioritas pengendalian."
+    - "Pemetaan kewajiban penaatan dan mekanisme evaluasi sesuai ruang lingkup."
+    - "Perancangan kebijakan, sasaran, program, tanggung jawab, dan pengendalian operasional."
+    - "Penyusunan atau penyesuaian informasi terdokumentasi yang diperlukan."
+    - "Pendampingan penerapan, pemantauan, audit internal, tinjauan manajemen, dan tindak lanjut."
+    - "Analisis kesenjangan dan persiapan transisi ISO 14001:2015 ke ISO 14001:2026."
+  excluded:
+    - "Penerbitan sertifikat ISO."
+    - "Pelaksanaan audit sertifikasi atau keputusan sertifikasi."
+    - "Penerbitan persetujuan lingkungan, AMDAL, UKL-UPL, SPPL, atau persetujuan teknis."
+    - "Opini hukum atau jaminan kepatuhan terhadap seluruh peraturan lingkungan."
+    - "Jaminan bahwa organisasi pasti memperoleh sertifikat."
+deliverables:
+  - "Hasil analisis kesenjangan dan rencana tindak lanjut penerapan atau transisi."
+  - "Identifikasi aspek dan dampak lingkungan beserta kriteria penilaian yang disepakati."
+  - "Peta kewajiban penaatan dan mekanisme evaluasinya sesuai lingkup."
+  - "Rancangan kebijakan, sasaran, program, dan pengendalian lingkungan."
+  - "Prosedur dan informasi terdokumentasi yang diperlukan sesuai konteks organisasi."
+  - "Rencana pemantauan, pengukuran, audit internal, dan tinjauan manajemen."
+  - "Catatan pendampingan, evaluasi penerapan, dan tindak lanjut."
+process:
+  - "Diskusi kebutuhan dan penetapan ruang lingkup."
+  - "Analisis kesenjangan terhadap ISO 14001:2026."
+  - "Identifikasi aspek dan dampak lingkungan serta kewajiban penaatan."
+  - "Perancangan sistem, sasaran, program, dan dokumentasi."
+  - "Pendampingan penerapan, kompetensi, komunikasi, dan pemantauan."
+  - "Evaluasi kinerja, audit internal, tinjauan manajemen, dan perbaikan."
+  - "Persiapan organisasi menghadapi audit independen bila memilih sertifikasi."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO 14001"
+  - "ISO 14001:2026"
+  - "Sistem Manajemen Lingkungan"
+  - "Environmental Management System"
+  - "Transisi ISO 14001"
+relatedServiceIds: []
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO 14001:2026?"
+    answer: "ISO 14001:2026 adalah edisi keempat standar internasional untuk Sistem Manajemen Lingkungan. Standar ini menyediakan kerangka untuk mengelola aspek dan dampak lingkungan, kewajiban penaatan, serta peningkatan kinerja lingkungan."
+  - question: "Apa perbedaan ISO 14001:2015 dan ISO 14001:2026?"
+    answer: "Edisi 2026 mempertahankan fondasi dan tujuan utama sistem, tetapi memperjelas panduan dan memperkuat perhatian pada konteks lingkungan, kepemimpinan, tata kelola, rantai nilai, serta hasil kinerja yang dapat dievaluasi."
+  - question: "Organisasi kami sudah tersertifikasi ISO 14001:2015. Apakah perlu transisi?"
+    answer: "Organisasi yang telah tersertifikasi edisi 2015 perlu menyelesaikan transisi ke edisi 2026 dalam masa transisi yang ditetapkan. Batas akhir yang ditetapkan Global ACI adalah 30 April 2029. Jadwal dan mekanisme audit harus dikonfirmasi dengan lembaga sertifikasi organisasi."
+  - question: "Apakah PEI Sinergi membantu transisi ISO 14001:2015 ke 2026?"
+    answer: "Ya. Pendampingan dapat mencakup analisis kesenjangan, penentuan prioritas penyesuaian, pembaruan proses dan dokumentasi yang diperlukan, serta evaluasi penerapan. Audit transisi tetap dilakukan oleh lembaga sertifikasi independen."
+  - question: "Apakah ISO 14001 menggantikan AMDAL atau persetujuan lingkungan?"
+    answer: "Tidak. ISO 14001 adalah standar sistem manajemen. Penerapannya tidak menggantikan AMDAL, UKL-UPL, SPPL, persetujuan lingkungan, persetujuan teknis, atau kewajiban hukum lain yang berlaku."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 14001?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Sertifikat diterbitkan oleh lembaga sertifikasi independen setelah audit dan keputusan sertifikasi."
+  - question: "Apakah sertifikasi ISO 14001 dijamin setelah pendampingan?"
+    answer: "Tidak. PEI Sinergi membantu organisasi membangun dan mengevaluasi sistem. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
+  - question: "Apakah semua organisasi harus menerapkan ISO 14001?"
+    answer: "Tidak semua organisasi diwajibkan memiliki sertifikasi ISO 14001. Organisasi dapat mempertimbangkan penerapan SML berdasarkan konteks, dampak lingkungan, kebutuhan pelanggan atau pasar, strategi, dan kewajiban yang berlaku."
+pubDate: "2026-12-23T00:00:00Z"
+updatedDate: "2026-12-23T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: true
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Konsultasi Sistem Manajemen Lingkungan"
+  title: "Mulai dari aspek lingkungan yang dihadapi organisasi Anda"
+  description: "Diskusikan aktivitas, dampak, kewajiban penaatan, dan kebutuhan pengembangan SML bersama tim PEI Sinergi untuk menentukan ruang lingkup pendampingan yang relevan."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2014001"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iso-14001
+    visualVariant: environmental
+    eyebrow: "Sistem Manajemen Lingkungan • Edisi 2026"
+    title: "Konsultan ISO 14001"
+    titleAccent: null
+    description: "Konsultan ISO 14001 membantu organisasi membangun, menerapkan, dan mengevaluasi Sistem Manajemen Lingkungan (SML) berdasarkan ISO 14001:2026. Pendampingan dapat mencakup identifikasi aspek dan dampak lingkungan, evaluasi kewajiban penaatan, penetapan sasaran lingkungan, pengendalian operasional, pemantauan kinerja, audit internal, serta persiapan transisi dari ISO 14001:2015 dan audit oleh lembaga sertifikasi independen bila organisasi memilih sertifikasi."
+    image: null
+    mediaLabel: "Alur pengelolaan aspek, dampak, dan kinerja lingkungan"
+    primaryAction:
+      label: "Diskusikan kebutuhan lingkungan organisasi"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2014001"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-lingkungan
+    title: "Tantangan pengelolaan lingkungan yang perlu dikendalikan"
+    intro:
+      - "Dampak lingkungan tidak hanya muncul dari aktivitas yang terlihat. Penggunaan sumber daya, proses produksi, penyimpanan, transportasi, pemasok, dan pengelolaan sisa proses dapat menimbulkan aspek serta dampak yang perlu dipahami."
+      - "Tanpa pendekatan sistematis, organisasi dapat kesulitan menentukan prioritas, menjaga pengendalian operasional, mengevaluasi kewajiban penaatan, dan membuktikan apakah tindakan yang dilakukan benar-benar efektif."
+    variant: stacked
+    items:
+      - title: "Aspek lingkungan belum teridentifikasi menyeluruh"
+        description: "Identifikasi belum mencakup aktivitas rutin, kondisi tidak normal, keadaan darurat yang relevan, serta perspektif daur hidup yang sesuai."
+      - title: "Pengendalian operasional belum konsisten"
+        description: "Kriteria kerja, tanggung jawab, pemantauan, dan pengendalian pemasok atau penyedia eksternal belum terhubung."
+      - title: "Kewajiban penaatan sulit dipantau"
+        description: "Persyaratan yang berlaku belum diterjemahkan menjadi pemilik tanggung jawab, jadwal evaluasi, bukti, dan tindak lanjut."
+      - title: "Sasaran lingkungan belum terukur"
+        description: "Program dan indikator belum cukup jelas untuk menilai kemajuan dan efektivitas tindakan."
+      - title: "Data lingkungan tersebar"
+        description: "Catatan penggunaan sumber daya, limbah, pemantauan, insiden, dan evaluasi belum menjadi dasar keputusan yang konsisten."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-lingkungan
+    title: "Sistem lingkungan yang terarah dan dapat dievaluasi"
+    description: "Pendampingan diarahkan untuk membangun cara kerja yang sesuai dengan konteks organisasi, bukan sekadar menambah dokumen."
+    variant: featured
+    items:
+      - eyebrow: "Prioritas"
+        title: "Aspek dan dampak lebih jelas"
+        description: "Organisasi memiliki dasar untuk menentukan aspek lingkungan yang perlu dikendalikan dan dipantau."
+        detail: "Prioritas pengelolaan lebih terarah."
+      - eyebrow: "Penaatan"
+        title: "Kewajiban lebih terkelola"
+        description: "Persyaratan yang relevan dapat dipetakan, ditetapkan tanggung jawabnya, dievaluasi, dan ditindaklanjuti."
+      - eyebrow: "Operasional"
+        title: "Pengendalian lebih konsisten"
+        description: "Kriteria, kompetensi, komunikasi, dan pengendalian proses diselaraskan dengan risiko serta dampak yang relevan."
+      - eyebrow: "Kinerja"
+        title: "Evaluasi lebih terukur"
+        description: "Sasaran, indikator, pemantauan, dan evaluasi membantu organisasi menilai hasil serta menentukan perbaikan."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iso-14001
+    layout: wide
+    title: "Mengenal ISO 14001:2026"
+    intro: "ISO 14001:2026 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Lingkungan. Standar ini menyediakan kerangka bagi organisasi untuk mengelola tanggung jawab lingkungan secara sistematis, memenuhi kewajiban penaatan yang berlaku, dan meningkatkan kinerja lingkungan."
+    source: standard
+    facts:
+      - id: kerangka-sml
+        label: "Kerangka sistem"
+        text: "Persyaratan untuk menetapkan, menerapkan, memelihara, dan meningkatkan Sistem Manajemen Lingkungan."
+      - id: edisi-2026
+        label: "Edisi keempat"
+        text: "Diterbitkan pada 15 April 2026; ISO 14001:2015 dan amendemennya tercatat withdrawn pada katalog ISO."
+      - id: konteks-lingkungan
+        label: "Konteks lingkungan"
+        text: "Memperjelas pertimbangan terhadap polusi, ketersediaan sumber daya, perubahan iklim, keanekaragaman hayati, dan kesehatan ekosistem."
+  - type: bento
+    component: bento-2x2-editorial
+    id: transisi-iso-14001-2026
+    eyebrow: "Pembaruan standar"
+    title: "Persiapkan transisi ke ISO 14001:2026"
+    description: "Organisasi yang telah tersertifikasi ISO 14001:2015 perlu meninjau sistem yang berjalan, mengidentifikasi kesenjangan terhadap edisi 2026, dan merencanakan transisi bersama lembaga sertifikasi yang menerbitkan sertifikatnya."
+    items:
+      - eyebrow: "Fondasi"
+        title: "Sistem yang berjalan tetap menjadi dasar"
+        description: "Transisi bukan berarti membangun ulang seluruh SML. Tinjau bagian yang perlu disesuaikan berdasarkan persyaratan edisi 2026."
+      - eyebrow: "31 Oktober 2027"
+        title: "Sertifikasi baru dan awal"
+        description: "Sejak tanggal ini, sertifikasi terakreditasi baru dan awal hanya dapat diterbitkan terhadap ISO 14001:2026."
+      - eyebrow: "30 April 2029"
+        title: "Batas akhir transisi"
+        description: "Organisasi yang telah tersertifikasi ISO 14001:2015 perlu menyelesaikan transisi sebelum batas akhir ini."
+      - eyebrow: "Koordinasi"
+        title: "Konfirmasi jadwal audit"
+        description: "Mekanisme dan waktu audit transisi perlu dikonfirmasi langsung dengan lembaga sertifikasi organisasi."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-sml
+    layout: wide
+    title: "Organisasi dari berbagai sektor dapat menerapkan SML"
+    intro: "Pendekatan dan ruang lingkup pendampingan ditentukan berdasarkan aktivitas, lokasi, skala, aspek lingkungan, kewajiban penaatan, serta kondisi awal organisasi."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-lingkungan
+    layout: wide
+    title: "Hasil kerja disesuaikan dengan kebutuhan organisasi"
+    intro: "Rincian hasil kerja disepakati setelah memahami konteks, ruang lingkup, dan kondisi awal. Dokumen harus mendukung penerapan dan evaluasi, bukan menjadi tujuan tersendiri."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-lingkungan
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan ditentukan berdasarkan hasil diskusi dan analisis awal. Kebutuhan tiap organisasi dapat berbeda."
+    variant: default
+    items:
+      - category: "Konteks organisasi"
+        title: "Memahami konteks dan kebutuhan"
+        description: "Meninjau isu internal dan eksternal, kondisi lingkungan, pihak berkepentingan, kebutuhan, serta ruang lingkup SML."
+        points:
+          - "Konteks dan kondisi lingkungan"
+          - "Pihak berkepentingan dan ruang lingkup SML"
+      - category: "Kepemimpinan dan perencanaan"
+        title: "Menetapkan arah dan sasaran"
+        description: "Menyelaraskan kebijakan, peran, tanggung jawab, risiko dan peluang, sasaran, serta program lingkungan."
+        points:
+          - "Kebijakan dan sasaran lingkungan"
+          - "Tanggung jawab dan program"
+      - category: "Aspek dan dampak"
+        title: "Menentukan prioritas lingkungan"
+        description: "Mengidentifikasi aktivitas, produk, jasa, aspek, dampak, kondisi operasi, dan perspektif daur hidup yang relevan."
+        points:
+          - "Identifikasi aspek dan dampak"
+          - "Kriteria evaluasi dan prioritas pengendalian"
+      - category: "Kewajiban penaatan"
+        title: "Mengelola persyaratan yang berlaku"
+        description: "Memetakan kewajiban penaatan sesuai kegiatan dan lingkup organisasi, serta cara evaluasi dan tindak lanjutnya."
+        points:
+          - "Identifikasi kewajiban penaatan"
+          - "Evaluasi, bukti, dan tindak lanjut"
+      - category: "Dukungan dan operasional"
+        title: "Mendukung pengendalian proses"
+        description: "Menyiapkan sumber daya, kompetensi, kesadaran, komunikasi, informasi terdokumentasi, dan kriteria pengendalian operasional."
+        points:
+          - "Kompetensi dan komunikasi"
+          - "Pengendalian proses dan kesiapsiagaan"
+      - category: "Evaluasi dan peningkatan"
+        title: "Mengukur dan memperbaiki kinerja"
+        description: "Mendukung pemantauan, evaluasi penaatan, audit internal, tinjauan manajemen, tindakan koreksi, dan peningkatan."
+        points:
+          - "Pemantauan dan evaluasi kinerja"
+          - "Audit internal dan perbaikan"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iso-14001
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan ruang lingkup"
+        description: "Memahami kegiatan, lokasi, proses, tujuan, serta kondisi awal organisasi."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau kesesuaian SML yang ada terhadap persyaratan ISO 14001:2026."
+      - title: "Identifikasi aspek dan kewajiban"
+        description: "Meninjau aspek dan dampak lingkungan, kewajiban penaatan, risiko, serta prioritas pengendalian."
+      - title: "Perancangan sistem"
+        description: "Menyusun atau menyesuaikan kebijakan, sasaran, program, proses, tanggung jawab, dan dokumentasi yang diperlukan."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung pelaksanaan pengendalian, komunikasi, kompetensi, pemantauan, dan pengumpulan bukti."
+      - title: "Evaluasi dan perbaikan"
+        description: "Mendampingi audit internal, evaluasi penaatan, tinjauan manajemen, dan tindak lanjut."
+      - title: "Persiapan audit independen"
+        description: "Membantu organisasi meninjau kesiapan dan berkoordinasi dengan lembaga sertifikasi jika organisasi memilih sertifikasi."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-14001
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO 14001:2026?"
+        answer: "ISO 14001:2026 adalah edisi keempat standar internasional untuk Sistem Manajemen Lingkungan. Standar ini menyediakan kerangka untuk mengelola aspek dan dampak lingkungan, kewajiban penaatan, serta peningkatan kinerja lingkungan."
+      - question: "Apa perbedaan ISO 14001:2015 dan ISO 14001:2026?"
+        answer: "Edisi 2026 mempertahankan fondasi dan tujuan utama sistem, tetapi memperjelas panduan dan memperkuat perhatian pada konteks lingkungan, kepemimpinan, tata kelola, rantai nilai, serta hasil kinerja yang dapat dievaluasi."
+      - question: "Organisasi kami sudah tersertifikasi ISO 14001:2015. Apakah perlu transisi?"
+        answer: "Organisasi yang telah tersertifikasi edisi 2015 perlu menyelesaikan transisi ke edisi 2026 dalam masa transisi yang ditetapkan. Batas akhir yang ditetapkan Global ACI adalah 30 April 2029. Jadwal dan mekanisme audit harus dikonfirmasi dengan lembaga sertifikasi organisasi."
+      - question: "Apakah PEI Sinergi membantu transisi ISO 14001:2015 ke 2026?"
+        answer: "Ya. Pendampingan dapat mencakup analisis kesenjangan, penentuan prioritas penyesuaian, pembaruan proses dan dokumentasi yang diperlukan, serta evaluasi penerapan. Audit transisi tetap dilakukan oleh lembaga sertifikasi independen."
+      - question: "Apakah ISO 14001 menggantikan AMDAL atau persetujuan lingkungan?"
+        answer: "Tidak. ISO 14001 adalah standar sistem manajemen. Penerapannya tidak menggantikan AMDAL, UKL-UPL, SPPL, persetujuan lingkungan, persetujuan teknis, atau kewajiban hukum lain yang berlaku."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 14001?"
+        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Sertifikat diterbitkan oleh lembaga sertifikasi independen setelah audit dan keputusan sertifikasi."
+      - question: "Apakah sertifikasi ISO 14001 dijamin setelah pendampingan?"
+        answer: "Tidak. PEI Sinergi membantu organisasi membangun dan mengevaluasi sistem. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
+      - question: "Apakah semua organisasi harus menerapkan ISO 14001?"
+        answer: "Tidak semua organisasi diwajibkan memiliki sertifikasi ISO 14001. Organisasi dapat mempertimbangkan penerapan SML berdasarkan konteks, dampak lingkungan, kebutuhan pelanggan atau pasar, strategi, dan kewajiban yang berlaku."
