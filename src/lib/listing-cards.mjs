@@ -1,7 +1,7 @@
-/** Map published collection entries to ContentCard / BlockRenderer listing props. */
-export function toListingCards(entries, kind) {
+/** Map collection entries to ContentCard / BlockRenderer listing props. */
+export function toListingCards(entries, kind, { includeDraft = false } = {}) {
   return entries
-    .filter((entry) => entry.data.draft === false)
+    .filter((entry) => includeDraft || entry.data.draft === false)
     .map(({ data }) => ({
       id: data.id,
       kind,
