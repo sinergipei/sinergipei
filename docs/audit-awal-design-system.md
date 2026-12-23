@@ -1,0 +1,137 @@
+# Audit Awal Design System dan Komponen UI
+
+Tanggal audit: 23 Desember 2026  
+Repository: `sinergipei/sinergipei`  
+Branch yang diperiksa: `main`
+
+## Ringkasan
+
+Repository sudah memiliki fondasi Astro, Tailwind CSS 4, Material 3, layout bersama, hero bersama, kartu konten, renderer blok, dan beberapa token visual. Karena itu, pekerjaan berikutnya bukan membangun seluruh sistem dari nol. Prioritasnya adalah merapikan arsitektur komponen yang sudah ada, memisahkan keluarga komponen yang saat ini masih digabung dalam renderer, lalu menambah keluarga/varian hanya berdasarkan kebutuhan halaman layanan.
+
+Belum ditemukan implementasi khusus bernama Benefit Cards. Saat ini kartu bento, kartu listing, dan langkah proses memiliki markup serta gaya masing-masing di `BlockRenderer.astro`, tetapi belum seluruhnya dipecah menjadi keluarga komponen mandiri yang terdokumentasi.
+
+## 1. Hasil audit repository dan teknologi
+
+### 1.1 Stack
+
+| Area | Temuan |
+|---|---|
+| Framework | Astro 7.5.3 |
+| Styling | Tailwind CSS 4.3.5 melalui `@tailwindcss/vite` |
+| Komponen visual | `tailwind-material-3` 4.0.0 |
+| Bahasa | JavaScript ESM dan TypeScript |
+| Konten | Astro Content Collections dengan YAML dan validasi Zod |
+| Optimasi gambar | Sharp tersedia sebagai devDependency |
+| Sitemap | `@astrojs/sitemap` |
+| Script validasi | `npm run check`, `npm run build`, `npm run test` |
+
+Sumber konfigurasi: `package.json`, `astro.config.mjs`, `src/content.config.ts`, dan `AGENTS.md`.
+
+### 1.2 Struktur utama
+
+- `src/components/`: komponen antarmuka.
+- `src/layouts/`: layout halaman.
+- `src/pages/`: route Astro, termasuk indeks dan detail layanan.
+- `src/content/`: sumber konten YAML.
+- `src/styles/`: CSS global, layout, dan navigasi.
+- `src/lib/`: helper data, listing, footer, dan structured data.
+- `public/design/`: aset desain publik.
+- `docs/`: pedoman arsitektur, konten, visual, SEO, dan proses.
+
+### 1.3 Batas implementasi yang harus dijaga
+
+- Komponen Astro merender data dari props; copy editorial dan urutan blok berasal dari YAML.
+- Pasangan `type` + `component` ditetapkan di `src/content/block-components.ts` dan divalidasi di `src/content.config.ts`.
+- Gunakan `PageShell`, `SectionShell`, dan `LayoutContainer` untuk struktur semantik dan lebar.
+- Gunakan satu `SharedHero` untuk seluruh jenis halaman.
+- Identitas bisnis tetap sebagai konsultan/pendamping sistem manajemen, bukan lembaga sertifikasi.
+- Jangan mengubah koleksi konten, route, atau metadata SEO sebagai efek samping pekerjaan komponen.
+
+## 2. Inventaris komponen existing
+
+| File/keluarga | Kondisi saat audit | Arah tindak lanjut |
+|---|---|---|
+| `BaseLayout.astro` | Layout dasar tersedia | Pertahankan; audit hanya bila diperlukan oleh integrasi komponen |
+| `SiteNavigation.astro` | Navigasi bersama tersedia | Pertahankan |
+| `SiteFooter.astro` | Footer bersama tersedia | Pertahankan |
+| `LayoutContainer.astro` | Kontainer wide/standard/reading tersedia | Pertahankan dan gunakan konsisten |
+| `PageShell.astro` | Pembungkus halaman semantik tersedia | Pertahankan |
+| `SectionShell.astro` | Pembungkus section dan kelas semantik tersedia | Pertahankan; evaluasi dukungan jenis blok bila registry berkembang |
+| `SharedHero.astro` | Hero bersama tersedia dengan aksi dan gambar | Pertahankan sebagai base Hero; varian hanya jika ada kebutuhan dan tetap menjaga kontrak tinggi/lebar |
+| `ContentCard.astro` | Kartu untuk listing service/training/schedule/article tersedia | Pertahankan sebagai keluarga Content Card; jangan samakan dengan Benefit Cards |
+| `BlockRenderer.astro` | Renderer monolitik menangani bento, listing, editorial, how-to, FAQ, summary, schedule list, dan CTA | Refactor bertahap menjadi komponen keluarga tersendiri; jangan mengubah kontrak YAML tanpa kebutuhan |
+| `StructuredData.astro` | Komponen output structured data tersedia | Pertahankan |
+| `ContentWithAside.astro` | Layout konten dan aside tersedia | Pertahankan |
+
+### 2.1 Keluarga yang sudah memiliki markup/visual di renderer
+
+| Keluarga konseptual | Nama/selector saat ini | Catatan |
+|---|---|---|
+| Bento Cards | `.bento-grid`, `.bento-grid__item` | Kartu dengan span dan tone; jangan otomatis dianggap sebagai Benefit Cards |
+| Listing Cards | `.content-card` | Kartu navigasi konten; fungsi utamanya mengantar ke halaman detail |
+| Editorial Section | `.block-editorial` | Penyajian paragraf editorial |
+| Process Steps | `.howto-steps`, `.howto-steps__item` | Daftar berurutan; identitasnya harus berbeda dari kartu manfaat |
+| FAQ Accordion | `.faq-list`, `.faq-list__item` | Memakai elemen native `details/summary` |
+| Summary Grid | `.summary-grid`, `.summary-grid__item` | Label dan nilai ringkas |
+| Schedule List | `.block-schedule-list` | Memakai ContentCard untuk item jadwal |
+| CTA | `.block-cta` | Panel ajakan tindakan |
+
+## 3. Inventaris token visual
+
+Token telah tersedia di `src/styles/global.css` untuk:
+- Warna merek oranye tua, oranye aksen, biru kontras, dan permukaan krem.
+- Pemetaan warna semantik Material 3.
+- Skala tipografi dasar.
+- Spacing section, group, dan card.
+- Durasi serta easing motion.
+- Fokus keyboard dan reduced motion.
+
+Token yang belum terdefinisi sebagai skala bersama dan perlu dievaluasi pada tahap design tokens:
+- Radius permukaan/kartu/kontrol.
+- Elevation/shadow.
+- Border width dan style.
+- Breakpoint serta grid standar (sebagian ukuran sudah ada di layout CSS).
+- Skala ikon dan rasio media.
+- Token khusus state interaktif bila memang diperlukan.
+
+Jangan menambahkan token duplikat bila nilai yang setara sudah tersedia pada Material 3 atau CSS proyek.
+
+## 4. Temuan dan gap
+
+1. Belum ada keluarga Benefit Cards khusus. Kartu bento dan ContentCard memiliki fungsi berbeda dan tidak boleh dipakai sebagai pengganti tanpa penyesuaian desain.
+2. `BlockRenderer.astro` masih memuat banyak keluarga komponen beserta CSS-nya dalam satu file. Ini membuat pengembangan varian dan dokumentasi per keluarga kurang terisolasi.
+3. `src/content/block-components.ts` dan skema Zod telah menetapkan daftar blok, tetapi implementasi visual masih terpusat. Registry dan renderer harus tetap sinkron jika pemecahan komponen dilakukan.
+4. Varian visual belum memiliki sistem penamaan/kontrak yang diterapkan secara konsisten di semua keluarga.
+5. Konten `src/content/services/` saat ini hanya berisi `_template.yml`; halaman layanan nyata belum tersedia untuk menguji komponen secara menyeluruh.
+6. `src/content/pages/home.yml` masih draft dengan placeholder, sehingga bukan sumber konten final untuk penilaian visual.
+7. Repository memiliki route indeks dan detail layanan, tetapi status build/test belum diverifikasi dalam audit ini. Pemeriksaan GitHub file saja tidak menjalankan perintah npm.
+8. Ada ketidaksinkronan arahan warna: `docs/urutan-membangun-tampilan.md` menyebut palet biru, sedangkan `docs/palet-warna.md` dan token CSS aktif menggunakan oranye tua sebagai warna utama dengan biru sebagai warna kontras. Untuk tahap berikutnya, gunakan `docs/palet-warna.md` dan token CSS aktif sebagai acuan sementara; dokumentasi lama perlu diselaraskan agar tidak membingungkan.
+
+## 5. Keputusan kerja setelah audit
+
+- Tidak membuat ulang BaseLayout, navigasi, footer, hero, layout container, atau ContentCard.
+- Mempertahankan Hero bersama sebagai komponen utama lintas halaman.
+- Memisahkan komponen blok dari `BlockRenderer.astro` secara bertahap, dimulai dari keluarga yang dibutuhkan layanan.
+- Membuat Benefit Cards sebagai keluarga tersendiri, bukan turunan dari ContentCard atau Bento Cards.
+- Process Steps, Scope Cards, Benefit Cards, Bento Cards, dan Listing Cards harus mempunyai siluet/komposisi yang dapat dibedakan.
+- Varian memakai nama keluarga yang konsisten, misalnya `Benefit Cards Accent`, `Benefit Cards Numbered`, atau `Process Steps Vertical`.
+- Perbedaan sederhana dikelola melalui props/tokens; varian khusus dibuat hanya jika komposisi, interaksi, atau tujuan komunikasinya berbeda secara bermakna.
+- Data teks dan urutan item tetap berasal dari YAML; komponen hanya bertanggung jawab atas markup, kelas, styling, dan perilaku.
+
+## 6. Status tahapan
+
+Counter proyek: **2/7**
+
+| Tahap | Status |
+|---|---|
+| 1/7 Audit repository dan teknologi | Selesai |
+| 2/7 Pemetaan komponen existing dan kebutuhan | Selesai |
+| 3/7 Penetapan design tokens dan identitas visual | Berikutnya |
+| 4/7 Pembuatan base components | Menunggu tahap 3 |
+| 5/7 Pembuatan component variants | Menunggu tahap 4 |
+| 6/7 Implementasi halaman Konsultan ISO 9001 | Menunggu komponen siap |
+| 7/7 Pengujian, penyempurnaan, dokumentasi | Menunggu implementasi |
+
+### Batas audit
+
+Audit ini bersumber dari file dan struktur repository pada branch `main`. Perintah `npm run check`, `npm run test`, dan `npm run build` belum dijalankan, sehingga tidak ada klaim bahwa build atau test telah lulus.
