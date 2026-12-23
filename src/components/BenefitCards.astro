@@ -8,14 +8,15 @@ export interface BenefitCardItem {
 
 interface Props {
   items: BenefitCardItem[];
+  variant?: 'default' | 'accent' | 'compact' | 'featured';
 }
 
-const { items } = Astro.props;
+const { items, variant = 'default' } = Astro.props;
 ---
 
-<div class="benefit-cards" role="list">
+<div class:list={["benefit-cards", `benefit-cards--${variant}`]} role="list">
   {items.map((item, index) => (
-    <article class="benefit-card" role="listitem">
+    <article class:list={["benefit-card", variant === "featured" && index === 0 && "benefit-card--featured"]} role="listitem">
       <span class="benefit-card__index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
       <div class="benefit-card__content">
         {item.eyebrow && <p class="benefit-card__eyebrow">{item.eyebrow}</p>}
@@ -69,6 +70,15 @@ const { items } = Astro.props;
   }
 
   .benefit-card__content { min-width: 0; }
+
+  .benefit-cards--accent .benefit-card { border-top: 3px solid var(--brand-orange, #c2410c); }
+  .benefit-cards--compact .benefit-card { padding: 1rem; gap: .75rem; }
+  .benefit-cards--compact .benefit-card__index { width: 2rem; height: 2rem; flex-basis: 2rem; }
+  .benefit-card--featured { grid-column: span 2; background: var(--brand-contrast-deep, #0b355b); border-color: var(--brand-contrast-deep, #0b355b); color: #fff; }
+  .benefit-card--featured .benefit-card__title,
+  .benefit-card--featured .benefit-card__detail { color: #fff; }
+  .benefit-card--featured .benefit-card__description { color: #e6f0fa; }
+  .benefit-card--featured .benefit-card__index { background: var(--brand-orange-container, #ffedd5); color: var(--brand-orange-deep, #9a3412); }
   .benefit-card__eyebrow {
     margin: 0 0 .35rem;
     color: var(--brand-contrast, #0f4c81);
@@ -96,6 +106,7 @@ const { items } = Astro.props;
   }
   @media (max-width: 639px) {
     .benefit-cards { grid-template-columns: minmax(0, 1fr); }
+    .benefit-card--featured { grid-column: auto; }
   }
   @media (prefers-reduced-motion: reduce) {
     .benefit-card { transition: none; }
