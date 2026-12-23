@@ -23,7 +23,7 @@ export function prepareNavigationData({ site, pageEntries, serviceEntries = [], 
     .filter(({ data }) => (includeDraftServices || data.draft === false)
       && typeof data.title === 'string' && typeof data.path === 'string')
     .sort((a, b) => a.data.title.localeCompare(b.data.title, 'id'))
-    .map(({ data }) => ({ label: data.title, href: data.path }));
+    .map(({ data }) => ({ label: data.menuLabel ?? (data.standard?.code ? `Konsultan ${data.standard.code}` : data.title), href: data.path }));
 
   const servicesItem = pages.find((item) => item.key === 'services');
   if (servicesItem) servicesItem.children = serviceLinks;
