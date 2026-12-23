@@ -23,12 +23,13 @@ const {
   variant = 'primary',
   headingId,
 } = Astro.props;
+const resolvedHeadingId = headingId ?? 'cta-title';
 ---
 
-<aside class:list={['cta', `cta--${variant}`]} aria-labelledby={headingId}>
+<aside class:list={['cta', `cta--${variant}`]} aria-labelledby={resolvedHeadingId}>
   <div class="cta__copy">
     {eyebrow && <p class="cta__eyebrow">{eyebrow}</p>}
-    {title && <h2 id={headingId} class="cta__title">{title}</h2>}
+    {title && <h2 id={resolvedHeadingId} class="cta__title">{title}</h2>}
     {description && <p class="cta__description">{description}</p>}
   </div>
   <div class="cta__actions">
