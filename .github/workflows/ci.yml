@@ -21,6 +21,8 @@ jobs:
     name: Validate, test, and build
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      SITE_URL: http://konsultan-iso.lan
 
     steps:
       - name: Checkout repository
