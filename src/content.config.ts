@@ -59,6 +59,25 @@ const stepItem = z.strictObject({
   description: z.string().min(1).nullable().optional(),
 });
 
+const benefitItem = z.strictObject({
+  eyebrow: z.string().min(1).nullable().optional(),
+  title: z.string().min(1),
+  description: z.string().min(1),
+  detail: z.string().min(1).nullable().optional(),
+});
+
+const scopeItem = z.strictObject({
+  category: z.string().min(1).nullable().optional(),
+  title: z.string().min(1),
+  description: z.string().min(1),
+  points: z.array(z.string().min(1)).optional(),
+});
+
+const problemItem = z.strictObject({
+  title: z.string().min(1),
+  description: z.string().min(1),
+});
+
 const blockBase = {
   id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'ID blok harus kebab-case.'),
 };
@@ -86,6 +105,36 @@ const bentoBlock = z.strictObject({
   items: z.array(bentoItem).default([]),
 });
 
+const benefitsBlock = z.strictObject({
+  type: z.literal('benefits'),
+  component: z.literal('benefit-cards'),
+  ...blockBase,
+  title: z.string().min(1).optional(),
+  description: z.string().min(1).nullable().optional(),
+  variant: z.enum(['default', 'accent', 'compact', 'featured']).default('default'),
+  items: z.array(benefitItem).default([]),
+});
+
+const scopeBlock = z.strictObject({
+  type: z.literal('scope'),
+  component: z.literal('scope-cards'),
+  ...blockBase,
+  title: z.string().min(1).optional(),
+  description: z.string().min(1).nullable().optional(),
+  variant: z.enum(['default', 'compact', 'featured']).default('default'),
+  items: z.array(scopeItem).default([]),
+});
+
+const problemsBlock = z.strictObject({
+  type: z.literal('problems'),
+  component: z.literal('problem-section'),
+  ...blockBase,
+  title: z.string().min(1).optional(),
+  intro: z.string().min(1).nullable().optional(),
+  variant: z.enum(['split', 'stacked']).default('split'),
+  items: z.array(problemItem).default([]),
+});
+
 const listingBlock = z.strictObject({
   type: z.literal('listing'),
   component: z.literal('collection-listing'),
@@ -110,6 +159,7 @@ const howtoBlock = z.strictObject({
   component: z.literal('numbered-steps'),
   ...blockBase,
   title: z.string().min(1).optional(),
+  variant: z.enum(['grid', 'vertical']).default('grid'),
   steps: z.array(stepItem).default([]),
 });
 
@@ -157,6 +207,9 @@ const scheduleListBlock = z.strictObject({
 const blockSchema = z.discriminatedUnion('type', [
   heroBlock,
   bentoBlock,
+  benefitsBlock,
+  scopeBlock,
+  problemsBlock,
   listingBlock,
   contentSectionBlock,
   howtoBlock,
