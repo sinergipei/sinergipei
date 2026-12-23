@@ -1,0 +1,215 @@
+schemaVersion: 1
+type: service
+id: 9001
+slug: konsultan-iso-9001
+path: /services/konsultan-iso-9001/
+lang: id
+translationKey: service-konsultan-iso-9001
+title: "Konsultan ISO 9001:2026 | PEI Sinergi"
+intro: "PEI Sinergi mendampingi organisasi memahami, merancang, menerapkan, dan mengevaluasi Sistem Manajemen Mutu berdasarkan ISO 9001:2026."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Mutu ISO 9001:2026."
+metaDescription: "Konsultan ISO 9001:2026 untuk pendampingan Sistem Manajemen Mutu, dokumentasi, penerapan proses, audit internal, dan persiapan audit sertifikasi."
+excerpt: "Pendampingan penerapan Sistem Manajemen Mutu ISO 9001:2026 agar proses organisasi lebih konsisten, terukur, dan berorientasi pada kepuasan pelanggan."
+serviceType: konsultansi sistem manajemen mutu
+standard:
+  code: "ISO 9001"
+  edition: "2026"
+  title: "Quality management systems — Requirements"
+categoryIds: []
+footerFeatured: true
+footerOrder: 1
+audience:
+  - "Organisasi jasa dan manufaktur"
+  - "Usaha kecil, menengah, dan perusahaan besar"
+  - "Instansi dan organisasi publik"
+  - "Organisasi yang ingin membangun atau memperbarui Sistem Manajemen Mutu"
+scope:
+  included:
+    - "Analisis konteks organisasi, kebutuhan pihak berkepentingan, dan ruang lingkup sistem manajemen mutu."
+    - "Pemetaan proses, risiko dan peluang, sasaran mutu, serta tanggung jawab."
+    - "Penyusunan atau penyesuaian informasi terdokumentasi yang diperlukan."
+    - "Pendampingan penerapan, pemantauan, audit internal, dan tinjauan manajemen."
+    - "Evaluasi kesenjangan dan persiapan menghadapi audit oleh lembaga sertifikasi independen."
+  excluded:
+    - "Penerbitan sertifikat ISO."
+    - "Pelaksanaan audit sertifikasi atau keputusan sertifikasi."
+    - "Jaminan bahwa organisasi pasti memperoleh sertifikat."
+deliverables:
+  - "Hasil analisis kesenjangan dan rencana kerja penerapan."
+  - "Peta proses dan rancangan Sistem Manajemen Mutu."
+  - "Dokumentasi yang disesuaikan dengan konteks dan kebutuhan organisasi."
+  - "Catatan pendampingan penerapan dan evaluasi kesiapan."
+process:
+  - "Diskusi kebutuhan dan penetapan ruang lingkup."
+  - "Analisis kesenjangan terhadap ISO 9001:2026."
+  - "Perancangan proses dan dokumentasi."
+  - "Pendampingan penerapan serta penguatan kompetensi tim."
+  - "Audit internal, tinjauan manajemen, dan tindak lanjut."
+  - "Persiapan menghadapi audit sertifikasi oleh lembaga independen."
+featuredImage: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO 9001"
+  - "ISO 9001:2026"
+  - "Sistem Manajemen Mutu"
+  - "Quality Management System"
+relatedServiceIds: []
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO 9001:2026?"
+    answer: "ISO 9001:2026 adalah edisi keenam standar internasional yang menetapkan persyaratan Sistem Manajemen Mutu. Standar ini membantu organisasi mengelola proses, memenuhi persyaratan pelanggan dan ketentuan yang berlaku, serta meningkatkan kinerja secara berkelanjutan."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 9001?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Sertifikat, jika organisasi memilih untuk disertifikasi, diterbitkan oleh lembaga sertifikasi independen setelah proses audit dan keputusan sertifikasi."
+  - question: "Apakah sertifikasi ISO 9001 wajib?"
+    answer: "Sertifikasi ISO 9001 pada umumnya bersifat sukarela. Organisasi dapat menerapkan Sistem Manajemen Mutu untuk memperbaiki proses internal tanpa harus langsung mengambil sertifikasi. Kebutuhan sertifikasi dapat bergantung pada pasar, pelanggan, kontrak, atau ketentuan tertentu."
+  - question: "Organisasi kami masih menggunakan ISO 9001:2015. Apakah PEI Sinergi dapat membantu transisi?"
+    answer: "Ya. Pendampingan dapat dimulai dengan analisis kesenjangan antara sistem yang berjalan dan persyaratan ISO 9001:2026, kemudian menyusun prioritas perubahan, memperbarui dokumentasi yang diperlukan, dan mendampingi penerapannya. Jadwal audit transisi perlu dikoordinasikan dengan lembaga sertifikasi organisasi."
+  - question: "Apakah PEI Sinergi menjamin organisasi akan memperoleh sertifikat?"
+    answer: "Tidak. PEI Sinergi membantu organisasi menyiapkan dan memperbaiki sistem manajemennya. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
+pubDate: "2026-12-23T00:00:00Z"
+updatedDate: "2026-12-23T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: true
+blocks:
+  - type: hero
+    component: shared-hero
+    id: hero-konsultan-iso-9001
+    eyebrow: "Sistem Manajemen Mutu • Edisi 2026"
+    title: "Konsultan ISO 9001"
+    titleAccent: null
+    description: "Bangun proses kerja yang konsisten dan berorientasi pada pelanggan melalui pendampingan penerapan Sistem Manajemen Mutu ISO 9001:2026."
+    image: null
+    primaryAction:
+      label: "Diskusikan kebutuhan organisasi"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%209001"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-mutu
+    title: "Tantangan mutu yang sering dihadapi organisasi"
+    intro: "Ketika proses belum dikelola secara konsisten, kualitas hasil kerja dapat bergantung pada kebiasaan individu, bukan sistem yang dipahami bersama."
+    variant: split
+    items:
+      - title: "Proses kerja belum seragam"
+        description: "Cara kerja berbeda antarbagian atau bergantung pada orang tertentu sehingga hasil sulit dijaga konsistensinya."
+      - title: "Keluhan dan ketidaksesuaian berulang"
+        description: "Masalah yang sama muncul kembali karena akar penyebab, tindakan koreksi, dan efektivitas perbaikan belum dikelola secara sistematis."
+      - title: "Dokumentasi tidak mencerminkan praktik"
+        description: "Prosedur dan catatan belum selalu selaras dengan aktivitas nyata sehingga sulit menjadi acuan kerja dan evaluasi."
+      - title: "Kinerja proses sulit dievaluasi"
+        description: "Sasaran, indikator, pemantauan, dan evaluasi belum terhubung dengan keputusan perbaikan."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan
+    title: "Apa yang dibangun melalui pendampingan?"
+    description: "Fokusnya bukan menumpuk dokumen, melainkan membangun sistem yang sesuai dengan proses dan kebutuhan organisasi."
+    variant: featured
+    items:
+      - eyebrow: "Konsistensi"
+        title: "Proses lebih terkendali"
+        description: "Peran, alur kerja, kriteria, dan tanggung jawab dibuat lebih jelas agar hasil dapat dijaga."
+        detail: "Praktik kerja yang lebih seragam."
+      - eyebrow: "Pelanggan"
+        title: "Fokus pada kebutuhan pelanggan"
+        description: "Persyaratan pelanggan diterjemahkan ke dalam proses dan pemantauan yang relevan."
+      - eyebrow: "Perbaikan"
+        title: "Keputusan berbasis evaluasi"
+        description: "Data pemantauan, audit, dan tinjauan digunakan untuk menentukan perbaikan."
+  - type: content-section
+    component: editorial-section
+    id: mengenal-iso-9001
+    layout: reading
+    title: "Mengenal ISO 9001:2026"
+    content:
+      - type: paragraph
+        text: "ISO 9001:2026 adalah edisi keenam standar Sistem Manajemen Mutu. Standar ini menyediakan kerangka untuk menetapkan, menerapkan, memelihara, dan meningkatkan sistem manajemen mutu sesuai konteks organisasi."
+      - type: paragraph
+        text: "Edisi 2026 mempertahankan struktur utama sistem manajemen, dengan penjelasan yang diperjelas, perhatian lebih kuat pada kepemimpinan dan budaya mutu, serta kejelasan dalam menangani risiko dan peluang. Penerapannya perlu disesuaikan dengan ukuran, aktivitas, produk, jasa, dan kebutuhan organisasi."
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan
+    title: "Ruang lingkup pendampingan"
+    description: "Area kerja disesuaikan dengan kondisi awal, kompleksitas proses, dan target organisasi."
+    variant: default
+    items:
+      - category: "Konteks organisasi"
+        title: "Memahami konteks dan kebutuhan"
+        description: "Mengidentifikasi isu internal-eksternal, pihak berkepentingan, kebutuhan, serta batas penerapan sistem."
+        points:
+          - "Konteks dan pihak berkepentingan"
+          - "Ruang lingkup Sistem Manajemen Mutu"
+      - category: "Kepemimpinan"
+        title: "Arah dan tanggung jawab mutu"
+        description: "Menyelaraskan kebijakan, sasaran, peran, dan dukungan pimpinan terhadap sistem manajemen mutu."
+        points:
+          - "Kebijakan dan sasaran mutu"
+          - "Tanggung jawab dan kewenangan"
+      - category: "Perencanaan"
+        title: "Risiko, peluang, dan perubahan"
+        description: "Membantu organisasi merencanakan tindakan yang relevan untuk menjaga hasil proses dan mencapai sasaran."
+        points:
+          - "Risiko dan peluang"
+          - "Sasaran dan rencana pencapaiannya"
+      - category: "Operasional"
+        title: "Pengendalian proses"
+        description: "Memetakan proses utama dan pendukung, kriteria penerimaan, serta pengendalian penyedia eksternal bila relevan."
+        points:
+          - "Pemetaan dan interaksi proses"
+          - "Pengendalian operasional"
+      - category: "Evaluasi kinerja"
+        title: "Pemantauan dan audit internal"
+        description: "Menyiapkan metode pemantauan, analisis, evaluasi, audit internal, dan tinjauan manajemen."
+        points:
+          - "Indikator dan evaluasi proses"
+          - "Audit internal dan tinjauan manajemen"
+      - category: "Peningkatan"
+        title: "Ketidaksesuaian dan perbaikan"
+        description: "Mendukung penanganan ketidaksesuaian, analisis penyebab, tindakan koreksi, dan peningkatan berkelanjutan."
+        points:
+          - "Tindakan koreksi"
+          - "Evaluasi efektivitas perbaikan"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: grid
+    steps:
+      - title: "Diskusi kebutuhan dan ruang lingkup"
+        description: "Memahami konteks organisasi, proses, tujuan, dan kondisi sistem manajemen yang sudah berjalan."
+      - title: "Analisis kesenjangan"
+        description: "Membandingkan kondisi saat ini dengan persyaratan ISO 9001:2026 dan menyusun prioritas tindak lanjut."
+      - title: "Perancangan sistem dan dokumentasi"
+        description: "Menyusun atau menyesuaikan proses, tanggung jawab, sasaran, serta informasi terdokumentasi yang diperlukan."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung penerapan proses, pemahaman personel, pengumpulan bukti, dan pemantauan pelaksanaan."
+      - title: "Evaluasi dan perbaikan"
+        description: "Mendampingi audit internal, tinjauan manajemen, penanganan temuan, dan evaluasi efektivitas."
+      - title: "Persiapan audit sertifikasi"
+        description: "Membantu organisasi meninjau kesiapan sebelum berkoordinasi dengan lembaga sertifikasi independen."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-9001
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO 9001:2026?"
+        answer: "ISO 9001:2026 adalah edisi keenam standar internasional yang menetapkan persyaratan Sistem Manajemen Mutu untuk organisasi dari berbagai ukuran dan sektor."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO?"
+        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping. Sertifikasi dan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
+      - question: "Apakah ISO 9001 harus disertifikasi?"
+        answer: "Tidak selalu. Organisasi dapat menerapkan Sistem Manajemen Mutu tanpa mengambil sertifikasi. Kebutuhan sertifikasi bergantung pada kebutuhan bisnis, pelanggan, pasar, atau kontrak."
+      - question: "Apakah PEI Sinergi membantu transisi dari ISO 9001:2015?"
+        answer: "Ya. Pendampingan dapat mencakup analisis kesenjangan, penyesuaian sistem dan dokumentasi, serta persiapan organisasi. Jadwal audit transisi ditentukan bersama lembaga sertifikasi."
+      - question: "Apakah hasil sertifikasi dijamin?"
+        answer: "Tidak. PEI Sinergi tidak menjamin sertifikasi. Keputusan sertifikasi merupakan kewenangan lembaga sertifikasi independen setelah audit."
+  - type: cta
+    component: call-to-action
+    id: konsultasi-iso-9001
+    title: "Mulai dari kondisi sistem mutu organisasi Anda"
+    description: "Diskusikan kebutuhan, ruang lingkup, dan langkah pendampingan yang paling sesuai bersama tim PEI Sinergi."
+    action:
+      label: "Konsultasi melalui WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%209001"
