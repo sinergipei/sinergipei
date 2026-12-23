@@ -6,9 +6,9 @@ path: /services/
 pageType: standard
 lang: id
 translationKey: page-services
-title: "[Judul halaman layanan konsultansi ISO]"
-intro: "[Ringkasan layanan konsultansi ISO yang tersedia]"
-metaDescription: "[Deskripsi halaman indeks layanan konsultansi ISO]"
+title: "Layanan Konsultansi ISO"
+intro: "Pendampingan sistem manajemen ISO untuk membantu organisasi memahami persyaratan, menerapkan proses, dan melakukan evaluasi internal."
+metaDescription: "Layanan konsultansi ISO PEI Sinergi untuk pendampingan perancangan, penerapan, dan evaluasi sistem manajemen organisasi."
 menuLabel: Layanan
 menuOrder: 2
 menuKey: services
@@ -16,30 +16,33 @@ featuredImage:
   src: null
   alt: null
 pubDate: "2026-12-22T00:00:00Z"
-updatedDate: "2026-12-22T00:00:00Z"
-draft: true
+updatedDate: "2026-12-23T00:00:00Z"
+draft: false
 blocks:
   - type: hero
     component: shared-hero
     id: hero-layanan
-    title: "[Judul hero halaman layanan]"
-    description: "[Pengantar layanan konsultansi ISO]"
+    title: "Layanan Konsultansi ISO"
+    description: "PEI Sinergi mendampingi organisasi dalam merancang, menerapkan, dan mengevaluasi sistem manajemen ISO sesuai kebutuhan dan konteksnya."
     image:
       src: null
       alt: null
     primaryAction:
-      label: "[Tindakan utama]"
-      href: null
+      label: "Konsultasi via WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20layanan%20konsultansi%20ISO"
+    secondaryAction:
+      label: "Lihat jadwal pelatihan"
+      href: /schedules/
   - type: listing
     component: collection-listing
     id: daftar-layanan
     source: services
-    title: "[Daftar layanan konsultansi ISO]"
+    title: "Daftar layanan"
   - type: cta
     component: call-to-action
     id: cta-layanan
-    title: "[Ajakan konsultasi layanan]"
-    description: "[Langkah berikutnya bagi pengunjung]"
+    title: "Butuh pendampingan sistem manajemen?"
+    description: "Diskusikan kebutuhan organisasi Anda untuk menentukan ruang lingkup pendampingan yang tepat."
     action:
-      label: "[Label tombol]"
-      href: null
+      label: "Hubungi via WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20layanan%20konsultansi%20ISO"

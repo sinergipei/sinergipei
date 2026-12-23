@@ -6,9 +6,9 @@ path: /trainings/
 pageType: standard
 lang: id
 translationKey: page-trainings
-title: "[Judul halaman pelatihan ISO]"
-intro: "[Ringkasan program pelatihan ISO]"
-metaDescription: "[Deskripsi halaman indeks pelatihan ISO]"
+title: "Pelatihan Sistem Manajemen ISO"
+intro: "Program pelatihan untuk memperkuat pemahaman dan kompetensi tim dalam penerapan sistem manajemen ISO."
+metaDescription: "Program pelatihan sistem manajemen ISO dari PEI Sinergi untuk membantu tim memahami dan menerapkan persyaratan standar."
 menuLabel: Pelatihan
 menuOrder: 3
 menuKey: trainings
@@ -16,30 +16,33 @@ featuredImage:
   src: null
   alt: null
 pubDate: "2026-12-22T00:00:00Z"
-updatedDate: "2026-12-22T00:00:00Z"
-draft: true
+updatedDate: "2026-12-23T00:00:00Z"
+draft: false
 blocks:
   - type: hero
     component: shared-hero
     id: hero-pelatihan
-    title: "[Judul hero halaman pelatihan]"
-    description: "[Pengantar program pelatihan sistem manajemen ISO]"
+    title: "Pelatihan Sistem Manajemen ISO"
+    description: "Program pelatihan untuk membantu tim memahami persyaratan standar dan menerapkannya dalam proses kerja organisasi."
     image:
       src: null
       alt: null
     primaryAction:
-      label: "[Tindakan utama]"
-      href: null
+      label: "Konsultasi via WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20menanyakan%20program%20pelatihan%20ISO"
+    secondaryAction:
+      label: "Lihat jadwal"
+      href: /schedules/
   - type: listing
     component: collection-listing
     id: daftar-pelatihan
     source: trainings
-    title: "[Daftar program pelatihan]"
+    title: "Program pelatihan"
   - type: cta
     component: call-to-action
     id: cta-pelatihan
-    title: "[Ajakan konsultasi pelatihan]"
-    description: "[Langkah berikutnya bagi pengunjung]"
+    title: "Perlu pelatihan untuk tim Anda?"
+    description: "Sampaikan kebutuhan kompetensi tim Anda agar kami dapat membantu memetakan program yang sesuai."
     action:
-      label: "[Label tombol]"
-      href: null
+      label: "Hubungi via WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20menanyakan%20program%20pelatihan%20ISO"

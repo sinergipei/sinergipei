@@ -6,9 +6,9 @@ path: /articles/
 pageType: standard
 lang: id
 translationKey: page-articles
-title: "[Judul halaman artikel ISO]"
-intro: "[Ringkasan artikel penerapan sistem manajemen ISO]"
-metaDescription: "[Deskripsi halaman indeks artikel ISO]"
+title: "Artikel Sistem Manajemen ISO"
+intro: "Artikel dan panduan praktis seputar penerapan sistem manajemen ISO di organisasi."
+metaDescription: "Baca artikel dan panduan dari PEI Sinergi tentang penerapan, evaluasi, dan perbaikan sistem manajemen ISO."
 menuLabel: Artikel
 menuOrder: 5
 menuKey: articles
@@ -16,30 +16,33 @@ featuredImage:
   src: null
   alt: null
 pubDate: "2026-12-22T00:00:00Z"
-updatedDate: "2026-12-22T00:00:00Z"
-draft: true
+updatedDate: "2026-12-23T00:00:00Z"
+draft: false
 blocks:
   - type: hero
     component: shared-hero
     id: hero-artikel
-    title: "[Judul hero halaman artikel]"
-    description: "[Pengantar artikel dan panduan sistem manajemen ISO]"
+    title: "Artikel Sistem Manajemen ISO"
+    description: "Panduan dan wawasan praktis untuk membantu organisasi memahami dan menerapkan sistem manajemen ISO."
     image:
       src: null
       alt: null
     primaryAction:
-      label: "[Tindakan utama]"
-      href: null
+      label: "Konsultasi via WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20sistem%20manajemen%20ISO"
+    secondaryAction:
+      label: "Lihat layanan"
+      href: /services/
   - type: listing
     component: collection-listing
     id: daftar-artikel
     source: articles
-    title: "[Daftar artikel]"
+    title: "Artikel terbaru"
   - type: cta
     component: call-to-action
     id: cta-artikel
-    title: "[Ajakan konsultasi]"
-    description: "[Langkah berikutnya bagi pengunjung]"
+    title: "Butuh pendampingan langsung?"
+    description: "Tim PEI Sinergi dapat membantu menerjemahkan kebutuhan standar ISO ke dalam praktik kerja organisasi Anda."
     action:
-      label: "[Label tombol]"
-      href: null
+      label: "Hubungi via WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20sistem%20manajemen%20ISO"

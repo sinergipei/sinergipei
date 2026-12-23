@@ -6,9 +6,9 @@ path: /schedules/
 pageType: standard
 lang: id
 translationKey: page-schedules
-title: "[Judul halaman jadwal pelatihan ISO]"
-intro: "[Ringkasan jadwal pelatihan ISO yang tersedia]"
-metaDescription: "[Deskripsi halaman indeks jadwal pelatihan ISO]"
+title: "Jadwal Pelatihan ISO"
+intro: "Informasi jadwal pelatihan sistem manajemen ISO yang tersedia dari PEI Sinergi."
+metaDescription: "Lihat jadwal pelatihan sistem manajemen ISO yang tersedia dan hubungi PEI Sinergi untuk informasi pendaftaran."
 menuLabel: Jadwal
 menuOrder: 4
 menuKey: schedules
@@ -16,30 +16,33 @@ featuredImage:
   src: null
   alt: null
 pubDate: "2026-12-22T00:00:00Z"
-updatedDate: "2026-12-22T00:00:00Z"
-draft: true
+updatedDate: "2026-12-23T00:00:00Z"
+draft: false
 blocks:
   - type: hero
     component: shared-hero
     id: hero-jadwal
-    title: "[Judul hero halaman jadwal]"
-    description: "[Pengantar jadwal pelaksanaan pelatihan ISO]"
+    title: "Jadwal Pelatihan ISO"
+    description: "Temukan jadwal pelatihan sistem manajemen ISO yang tersedia. Hubungi kami untuk detail pelaksanaan dan pendaftaran."
     image:
       src: null
       alt: null
     primaryAction:
-      label: "[Tindakan utama]"
-      href: null
+      label: "Tanya jadwal via WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20menanyakan%20jadwal%20pelatihan%20ISO"
+    secondaryAction:
+      label: "Lihat program pelatihan"
+      href: /trainings/
   - type: listing
     component: collection-listing
     id: daftar-jadwal
     source: schedules
-    title: "[Daftar jadwal pelatihan]"
+    title: "Jadwal tersedia"
   - type: cta
     component: call-to-action
     id: cta-jadwal
-    title: "[Ajakan pendaftaran jadwal]"
-    description: "[Langkah berikutnya bagi pengunjung]"
+    title: "Butuh informasi jadwal?"
+    description: "Hubungi tim PEI Sinergi untuk menanyakan jadwal pelatihan yang sesuai dengan kebutuhan Anda."
     action:
-      label: "[Label tombol]"
-      href: null
+      label: "Hubungi via WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20menanyakan%20jadwal%20pelatihan%20ISO"

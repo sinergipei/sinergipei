@@ -6,9 +6,9 @@ path: /
 pageType: home
 lang: id
 translationKey: page-home
-title: "[Judul beranda Konsultan ISO]"
-intro: "[Ringkasan singkat tentang layanan konsultansi ISO]"
-metaDescription: "[Deskripsi beranda untuk hasil pencarian]"
+title: "PEI Sinergi - Konsultan ISO"
+intro: "Pendampingan sistem manajemen ISO untuk organisasi yang ingin membangun, menerapkan, dan memperbaiki prosesnya."
+metaDescription: "PEI Sinergi mendampingi organisasi dalam konsultasi dan pendampingan sistem manajemen ISO, dari pemetaan kebutuhan hingga evaluasi penerapan."
 menuLabel: Beranda
 menuOrder: 1
 menuKey: home
@@ -16,42 +16,45 @@ featuredImage:
   src: /images/hero/konsultan-iso-beranda.webp
   alt: "Konsultan ISO merupakan mitra organisasi dalam merancang dan menerapkan sistem manajemen."
 pubDate: "2026-12-22T00:00:00Z"
-updatedDate: "2026-12-22T00:00:00Z"
-draft: true
+updatedDate: "2026-12-23T00:00:00Z"
+draft: false
 blocks:
   - type: hero
     component: shared-hero
     id: hero-beranda
-    eyebrow: "[Label singkat]"
-    title: "[Janji utama yang akurat]"
-    description: "[Siapa yang dilayani dan bagaimana konsultasi membantu]"
+    eyebrow: "Konsultan Sistem Manajemen ISO"
+    title: "Pendampingan ISO yang sesuai kebutuhan organisasi"
+    description: "PEI Sinergi membantu organisasi merancang, menerapkan, dan mengevaluasi sistem manajemen ISO secara terstruktur."
     image:
       src: /images/hero/konsultan-iso-beranda.webp
       alt: "Konsultan ISO merupakan mitra organisasi dalam merancang dan menerapkan sistem manajemen."
     primaryAction:
-      label: "[Tindakan utama]"
-      href: null
+      label: "Konsultasi via WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20pendampingan%20ISO"
+    secondaryAction:
+      label: "Lihat layanan"
+      href: /services/
   - type: bento
     component: bento-grid
     id: layanan-utama
-    eyebrow: "[Label bagian]"
-    title: "[Judul bagian layanan]"
-    description: "[Pengantar singkat]"
+    eyebrow: "Layanan"
+    title: "Pendampingan sistem manajemen"
+    description: "Dukungan konsultansi untuk penerapan sistem manajemen ISO di organisasi Anda."
     items: []
   - type: listing
     component: collection-listing
     id: pelatihan-pilihan
     source: trainings
-    title: "[Judul daftar pelatihan]"
+    title: "Program pelatihan"
     limit: 3
     action:
-      label: "[Label tautan semua pelatihan]"
+      label: "Lihat semua pelatihan"
       href: /trainings/
   - type: cta
     component: call-to-action
     id: konsultasi-awal
-    title: "[Ajakan konsultasi]"
-    description: "[Langkah berikutnya bagi pengunjung]"
+    title: "Diskusikan kebutuhan sistem manajemen Anda"
+    description: "Sampaikan kondisi dan tujuan organisasi Anda. Tim PEI Sinergi dapat membantu memetakan langkah pendampingan yang sesuai."
     action:
-      label: "[Label tombol]"
-      href: null
+      label: "Hubungi via WhatsApp"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20pendampingan%20ISO"
