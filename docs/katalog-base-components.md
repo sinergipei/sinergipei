@@ -157,4 +157,35 @@ Kontrak:
 
 ## 9. Hero Variants
 
-Hero variants baru tersedia sebagai file terpisah:\n- `src/components/SplitHero.astro` — komposisi dua kolom dengan copy dan media berdampingan.\n- `src/components/EditorialHero.astro` — pendekatan editorial dengan tipografi besar, masthead, dan media vertikal.\n- `src/components/VisualHero.astro` — bidang gelap dengan visual dominan dan label grafis.\n- `src/components/hero/HeroMedia.astro` — slot media bersama dengan fallback abstrak CSS jika gambar kosong atau gagal dimuat.\n\n`image` tetap opsional dan menerima `null`. Slot media mempertahankan rasio dan ruang visual ketika gambar belum tersedia; kegagalan pemuatan gambar menyembunyikan elemen gambar dan menampilkan fallback. Pemilihan variant dilakukan melalui `component` pada blok `hero` YAML. `SharedHero.astro` tetap tersedia untuk kompatibilitas halaman lama.\n
+Hero variants tersedia sebagai file terpisah:
+- `src/components/SplitHero.astro` — komposisi dua kolom dengan copy dan media berdampingan.
+- `src/components/EditorialHero.astro` — pendekatan editorial dengan tipografi besar, masthead, dan media vertikal.
+- `src/components/VisualHero.astro` — bidang gelap dengan visual dominan dan label grafis.
+- `src/components/hero/HeroMedia.astro` — slot media bersama dengan fallback abstrak CSS jika gambar kosong atau gagal dimuat.
+
+`image` tetap opsional dan menerima `null`. Slot media mempertahankan rasio dan ruang visual ketika gambar belum tersedia; kegagalan pemuatan gambar menyembunyikan elemen gambar dan menampilkan fallback. Pemilihan komposisi dilakukan melalui `component` pada blok `hero` YAML. `SharedHero.astro` tetap tersedia untuk kompatibilitas halaman lama.
+
+## 10. SplitHero Environmental
+
+File: `src/components/SplitHero.astro`
+
+Modifier `visualVariant: environmental` memberi SplitHero bahasa visual khusus untuk konten Sistem Manajemen Lingkungan:
+- Latar lembut bernuansa lingkungan yang tetap memakai identitas warna merek.
+- Media dengan siluet asimetris.
+- Fallback CSS memakai kontur berlapis, node, dan pola alur untuk merepresentasikan hubungan aspek, dampak, dan pengendalian.
+- Tidak memerlukan gambar; `image: null` tetap menghasilkan ruang media dan fallback yang utuh.
+- Gambar aktual dapat menggantikan fallback tanpa mengubah struktur layout.
+
+Contoh pemakaian:
+
+```yaml
+- type: hero
+  component: split-hero
+  id: hero-konsultan-iso-14001
+  visualVariant: environmental
+  title: "Konsultan ISO 14001"
+  description: "Deskripsi layanan..."
+  image: null
+```
+
+Skema Zod membatasi modifier environmental hanya untuk `split-hero`. Tanpa `visualVariant`, tampilan SplitHero yang sudah ada—termasuk Hero ISO 9001—tidak berubah.
