@@ -1,0 +1,324 @@
+schemaVersion: 1
+type: service
+id: 16949
+slug: konsultan-iatf-16949
+path: /services/konsultan-iatf-16949/
+lang: id
+translationKey: service-konsultan-iatf-16949
+title: "Konsultan IATF 16949"
+intro: "PEI Sinergi mendampingi organisasi dalam rantai pasok otomotif membangun dan menerapkan sistem manajemen mutu yang selaras dengan IATF 16949:2016, ISO 9001:2015, serta persyaratan khusus pelanggan yang relevan."
+description: "Konsultasi dan pendampingan penerapan sistem manajemen mutu otomotif berdasarkan IATF 16949:2016."
+metaDescription: "Konsultan IATF 16949:2016 untuk industri otomotif: analisis kesenjangan, CSR, pengendalian proses, pemasok, product safety, APQP, PPAP, FMEA, Control Plan, MSA, SPC, dan persiapan audit."
+excerpt: "Pendampingan sistem manajemen mutu otomotif untuk memperkuat pengendalian proses, konsistensi produk, dan pemenuhan persyaratan pelanggan."
+serviceType: konsultansi sistem manajemen mutu otomotif
+standard:
+  code: "IATF 16949"
+  edition: "2016"
+  title: "Quality management systems — Particular requirements for the application of ISO 9001:2015 for automotive production and relevant service part organizations"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Produsen komponen dan suku cadang produksi otomotif yang termasuk ruang lingkup skema IATF"
+  - "Produsen service parts dan accessory parts yang memenuhi ketentuan kelayakan"
+  - "Organisasi manufaktur dalam rantai pasok otomotif"
+  - "Fasilitas produksi dan fungsi pendukung yang termasuk dalam ruang lingkup QMS otomotif"
+  - "Pemasok yang diminta pelanggan otomotif untuk memenuhi IATF 16949 dan CSR tertentu"
+scope:
+  included:
+    - "Analisis konteks, ruang lingkup, proses, dan kesenjangan terhadap IATF 16949:2016 serta ISO 9001:2015."
+    - "Identifikasi persyaratan pelanggan dan pemetaan Customer-Specific Requirements (CSR) yang relevan."
+    - "Pendampingan pengelolaan risiko, sasaran mutu, karakteristik khusus, dan product safety sesuai aktivitas organisasi."
+    - "Peninjauan perencanaan mutu produk dan proses, termasuk APQP, FMEA, dan Control Plan sesuai kebutuhan."
+    - "Penguatan pengendalian produksi, perubahan proses, pemeliharaan, ketertelusuran, dan produk tidak sesuai."
+    - "Pendampingan pengendalian pemasok, proses eksternal, pemantauan kinerja, dan pengembangan pemasok."
+    - "Peninjauan contingency plans, analisis masalah, tindakan korektif, dan evaluasi efektivitas."
+    - "Pendampingan audit internal, tinjauan manajemen, dan evaluasi kesiapan audit sertifikasi independen."
+  excluded:
+    - "Penerbitan sertifikat IATF 16949, pelaksanaan audit sertifikasi, atau keputusan sertifikasi."
+    - "Penetapan pengakuan IATF atau kewenangan sebagai lembaga sertifikasi maupun auditor sertifikasi."
+    - "Jaminan kelulusan audit sertifikasi atau jaminan status pemasok pada OEM tertentu."
+    - "Jaminan kelayakan sertifikasi sebelum ruang lingkup dan aktivitas organisasi diverifikasi berdasarkan aturan skema."
+    - "Pemenuhan otomatis seluruh CSR tanpa identifikasi pelanggan, lokasi, produk, dan persyaratan yang berlaku."
+    - "Penghapusan seluruh risiko, cacat, variasi proses, atau keluhan pelanggan."
+    - "Pengambilalihan tanggung jawab pimpinan, pemilik proses, dan kewajiban hukum organisasi."
+deliverables:
+  - "Laporan analisis kesenjangan IATF 16949:2016 dan prioritas rencana penerapan."
+  - "Pemetaan proses, ruang lingkup QMS otomotif, pihak berkepentingan, dan tanggung jawab."
+  - "Matriks persyaratan pelanggan dan Customer-Specific Requirements yang teridentifikasi."
+  - "Peta risiko proses, karakteristik khusus, serta kebutuhan pengendalian product safety."
+  - "Dokumentasi sistem, prosedur, instruksi kerja, formulir, dan rekaman sesuai kebutuhan."
+  - "Perangkat pengendalian proses seperti FMEA, Control Plan, dan instrumen mutu relevan sesuai ruang lingkup."
+  - "Rencana audit internal, bahan tinjauan manajemen, dan daftar evaluasi kesiapan audit sertifikasi."
+process:
+  - "Diskusi kebutuhan, jenis produk, proses manufaktur, pelanggan, dan ruang lingkup organisasi."
+  - "Pemeriksaan awal kelayakan ruang lingkup dan analisis kesenjangan terhadap IATF 16949:2016."
+  - "Pemetaan proses, CSR, risiko, karakteristik khusus, dan prioritas pengendalian."
+  - "Penyusunan atau penyesuaian sistem, dokumentasi, dan perangkat pengendalian mutu otomotif."
+  - "Pendampingan penerapan pada proses produksi, pemasok, dan fungsi pendukung terkait."
+  - "Evaluasi kinerja, audit internal, tinjauan manajemen, dan tindakan korektif."
+  - "Persiapan organisasi menghadapi audit sertifikasi oleh lembaga sertifikasi yang diakui IATF."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan IATF 16949"
+  - "IATF 16949:2016"
+  - "Sistem Manajemen Mutu Otomotif"
+  - "Automotive Quality Management System"
+  - "Customer-Specific Requirements"
+  - "APQP"
+  - "PPAP"
+  - "FMEA"
+relatedServiceIds:
+  - 9001
+  - 14001
+  - 45001
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu IATF 16949?"
+    answer: "IATF 16949 adalah standar sistem manajemen mutu untuk industri otomotif yang menetapkan persyaratan khusus sektor otomotif dan diterapkan bersama ISO 9001:2015."
+  - question: "Apa edisi IATF 16949 yang menjadi acuan?"
+    answer: "Publikasi resmi IATF mencantumkan IATF 16949:2016 sebagai standar yang berlaku. Organisasi juga perlu memperhatikan Sanctioned Interpretations, FAQ, CSR, dan publikasi pendukung terbaru."
+  - question: "Apakah IATF 16949 sama dengan ISO 9001?"
+    answer: "Tidak. IATF 16949 dibangun di atas ISO 9001:2015 dan menambahkan persyaratan khusus industri otomotif. Penerapan perlu mempertimbangkan keduanya beserta CSR pelanggan yang relevan."
+  - question: "Apa perbedaan IATF 16949 dengan ISO/TS 16949?"
+    answer: "IATF 16949:2016 menggantikan ISO/TS 16949 sebagai standar sistem manajemen mutu sektor otomotif. Organisasi perlu menggunakan acuan IATF 16949:2016 dan publikasi resmi terkait, bukan menjadikan ISO/TS 16949 sebagai edisi aktif."
+  - question: "Siapa yang dapat menerapkan atau disertifikasi IATF 16949?"
+    answer: "Standar ini ditujukan bagi organisasi dalam rantai pasok otomotif yang aktivitas dan ruang lingkupnya memenuhi ketentuan skema IATF. Tidak semua perusahaan yang berhubungan dengan otomotif otomatis memenuhi syarat; kelayakan perlu diverifikasi berdasarkan aturan skema."
+  - question: "Apa itu Customer-Specific Requirements (CSR)?"
+    answer: "CSR adalah persyaratan khusus yang ditetapkan pelanggan otomotif dan perlu diidentifikasi serta dievaluasi oleh organisasi sesuai pelanggan, produk, lokasi, dan ruang lingkup yang relevan."
+  - question: "Apakah APQP, PPAP, FMEA, Control Plan, MSA, dan SPC termasuk dalam pendampingan?"
+    answer: "Perangkat tersebut dapat dibahas dan didampingi sesuai proses, kebutuhan pelanggan, CSR, serta manual industri yang berlaku. Penerapannya perlu ditentukan berdasarkan ruang lingkup organisasi dan persyaratan yang relevan."
+  - question: "Apa itu IATF Rules edisi ke-6?"
+    answer: "IATF Rules edisi ke-6 adalah aturan skema untuk mencapai dan mempertahankan pengakuan IATF bagi lembaga sertifikasi dan proses sertifikasi. Edisi ini berlaku sejak 1 Januari 2025 dan bukan edisi baru standar IATF 16949."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat IATF 16949?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping sistem manajemen, bukan lembaga sertifikasi yang diakui IATF. Audit sertifikasi dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi yang berwenang dalam skema IATF."
+  - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat IATF 16949?"
+    answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan oleh lembaga sertifikasi yang diakui IATF berdasarkan hasil audit."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Sistem Manajemen Mutu Otomotif"
+  title: "Perkuat pengendalian mutu di rantai pasok otomotif"
+  description: "Diskusikan jenis produk, proses manufaktur, pelanggan, dan ruang lingkup organisasi untuk menentukan pendampingan IATF 16949 yang relevan."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20IATF%2016949"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iatf-16949
+    visualVariant: quality
+    eyebrow: "Sistem Manajemen Mutu Otomotif"
+    title: "Konsultan"
+    titleAccent: "IATF 16949"
+    description: >-
+      Konsultan IATF 16949 adalah tenaga profesional yang mendampingi organisasi
+      dalam rantai pasok otomotif memahami persyaratan, membangun, menerapkan,
+      dan mengevaluasi sistem manajemen mutu berdasarkan IATF 16949:2016,
+      ISO 9001:2015, serta persyaratan khusus pelanggan yang relevan.
+    descriptionSlides:
+      - >-
+        Pendampingan membantu organisasi menghubungkan persyaratan pelanggan,
+        pengendalian proses, pemasok, karakteristik khusus, dan pencegahan cacat
+        ke dalam sistem mutu otomotif yang terintegrasi.
+      - >-
+        Penerapan disesuaikan dengan jenis produk, proses manufaktur, lokasi,
+        pelanggan, dan ruang lingkup yang memenuhi ketentuan skema IATF;
+        bukan sekadar menyusun dokumen untuk menghadapi audit.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual pengendalian proses manufaktur dan mutu otomotif"
+    primaryAction:
+      label: "Diskusikan kebutuhan sistem mutu otomotif"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20IATF%2016949"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-sistem-mutu-otomotif
+    title: "Mutu otomotif harus dikendalikan dari proses hingga pelanggan"
+    intro:
+      - "Konsistensi produk otomotif dipengaruhi oleh desain proses, bahan dan pemasok, parameter produksi, kompetensi personel, karakteristik khusus, serta persyaratan setiap pelanggan."
+      - "Jika pengendalian tersebut tidak terhubung, organisasi dapat menghadapi variasi proses, cacat berulang, ketertelusuran yang lemah, dan kesulitan membuktikan pemenuhan CSR."
+    variant: stacked
+    items:
+      - title: "CSR belum terpetakan"
+        description: "Persyaratan khusus dari pelanggan belum diterjemahkan secara konsisten ke proses, dokumen, tanggung jawab, dan bukti penerapan."
+      - title: "Risiko proses belum dikendalikan"
+        description: "Potensi kegagalan proses, karakteristik khusus, dan dampaknya terhadap produk belum selalu menjadi dasar pengendalian."
+      - title: "Pengendalian produksi belum stabil"
+        description: "Parameter proses, instruksi kerja, pemeliharaan, perubahan, dan pemantauan belum sepenuhnya terintegrasi."
+      - title: "Kinerja pemasok sulit dipantau"
+        description: "Evaluasi, pemantauan, pengembangan, dan tindak lanjut terhadap pemasok belum sebanding dengan risiko serta pengaruhnya."
+      - title: "Masalah berulang belum tertangani tuntas"
+        description: "Analisis akar masalah, tindakan korektif, verifikasi efektivitas, dan pembelajaran lintas proses belum berjalan konsisten."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-iatf-16949
+    title: "Sistem mutu otomotif lebih terarah dan terkendali"
+    description: "Pendampingan membantu organisasi membangun pengendalian yang sesuai dengan proses, produk, persyaratan pelanggan, dan risiko operasional."
+    variant: featured
+    items:
+      - eyebrow: "Persyaratan pelanggan"
+        title: "CSR lebih terkelola"
+        description: "Persyaratan pelanggan diidentifikasi dan dihubungkan dengan proses serta tanggung jawab yang relevan."
+        detail: "Pemetaan disesuaikan dengan pelanggan dan ruang lingkup organisasi."
+      - eyebrow: "Pencegahan cacat"
+        title: "Risiko proses lebih terlihat"
+        description: "Risiko, karakteristik khusus, dan pengendalian proses ditinjau secara sistematis."
+      - eyebrow: "Rantai pasok"
+        title: "Pemasok lebih terkendali"
+        description: "Kinerja pemasok dan proses eksternal dievaluasi sesuai pengaruhnya terhadap mutu produk."
+      - eyebrow: "Peningkatan"
+        title: "Masalah ditindaklanjuti"
+        description: "Analisis masalah, tindakan korektif, audit, dan evaluasi efektivitas dihubungkan."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iatf-16949
+    layout: wide
+    title: "Mengenal IATF 16949:2016"
+    intro: "IATF 16949:2016 menetapkan persyaratan sistem manajemen mutu khusus industri otomotif. Standar ini diterapkan bersama ISO 9001:2015 dan persyaratan khusus pelanggan (CSR) yang relevan dengan produk, lokasi, serta aktivitas organisasi."
+    source: standard
+    facts:
+      - id: edisi-acuan
+        label: "Edisi standar"
+        text: "IATF 16949:2016, edisi pertama, diterbitkan 1 Oktober 2016."
+      - id: aturan-skema
+        label: "Aturan sertifikasi"
+        text: "IATF Rules edisi ke-6 berlaku sejak 1 Januari 2025; aturan ini berbeda dari edisi standar IATF 16949."
+      - id: fokus
+        label: "Fokus"
+        text: "Konsistensi produk dan proses, pencegahan cacat, pengurangan variasi, CSR, dan peningkatan berkelanjutan."
+  - type: bento
+    component: bento-2x2-editorial
+    id: pilar-sistem-mutu-otomotif
+    eyebrow: "Fokus penerapan"
+    title: "Empat area pengendalian mutu otomotif"
+    description: "Sistem mutu menghubungkan persyaratan pelanggan, risiko, proses manufaktur, dan evaluasi kinerja."
+    items:
+      - eyebrow: "01 · Pelanggan"
+        title: "Terjemahkan persyaratan"
+        description: "Petakan CSR, karakteristik produk, dan kewajiban pelanggan ke dalam proses."
+      - eyebrow: "02 · Risiko"
+        title: "Cegah kegagalan proses"
+        description: "Gunakan analisis risiko, FMEA, dan pengendalian karakteristik khusus sesuai kebutuhan."
+      - eyebrow: "03 · Produksi"
+        title: "Kendalikan proses manufaktur"
+        description: "Hubungkan instruksi kerja, Control Plan, pemantauan, pemeliharaan, dan perubahan proses."
+      - eyebrow: "04 · Evaluasi"
+        title: "Tingkatkan kinerja"
+        description: "Pantau mutu produk, kinerja proses dan pemasok, audit, serta efektivitas tindakan korektif."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-iatf-16949
+    layout: wide
+    title: "Untuk organisasi dalam rantai pasok otomotif"
+    intro: "Pendampingan ditujukan bagi organisasi manufaktur dan pemasok yang aktivitas serta ruang lingkupnya relevan dengan ketentuan skema IATF. Kelayakan sertifikasi tidak otomatis berlaku bagi setiap perusahaan yang berhubungan dengan industri otomotif."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-iatf-16949
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat pengendalian disesuaikan dengan produk, proses, pelanggan, CSR, dan ruang lingkup organisasi. Hasil pendampingan bukan sertifikat atau keputusan sertifikasi IATF."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-iatf-16949
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan ditentukan berdasarkan proses manufaktur, jenis produk, persyaratan pelanggan, serta ruang lingkup QMS otomotif."
+    variant: default
+    items:
+      - category: "Konteks dan pelanggan"
+        title: "Menetapkan ruang lingkup QMS"
+        description: "Memahami organisasi, fasilitas, produk, proses, pelanggan, serta persyaratan yang relevan."
+        points:
+          - "Konteks, ruang lingkup, dan peta proses"
+          - "Identifikasi CSR dan persyaratan pelanggan"
+      - category: "Risiko dan product safety"
+        title: "Mengendalikan risiko produk"
+        description: "Meninjau risiko proses, karakteristik khusus, tanggung jawab product safety, dan kebutuhan pengendalian."
+        points:
+          - "Analisis risiko dan FMEA"
+          - "Pengendalian karakteristik khusus"
+      - category: "Perencanaan mutu"
+        title: "Merencanakan realisasi produk"
+        description: "Mendampingi perencanaan mutu produk dan proses serta penggunaan perangkat industri yang relevan."
+        points:
+          - "APQP dan PPAP sesuai kebutuhan"
+          - "Control Plan dan perubahan proses"
+      - category: "Produksi dan pemasok"
+        title: "Menjaga konsistensi proses"
+        description: "Meninjau pengendalian produksi, peralatan, pemeliharaan, pemasok, dan proses eksternal."
+        points:
+          - "Instruksi kerja dan pemantauan proses"
+          - "Evaluasi dan pengembangan pemasok"
+      - category: "Pengukuran dan analisis"
+        title: "Membuktikan kinerja proses"
+        description: "Mengevaluasi metode pengukuran, pemantauan variasi, ketidaksesuaian, dan kinerja mutu."
+        points:
+          - "MSA dan SPC sesuai kebutuhan"
+          - "Analisis data dan tindakan korektif"
+      - category: "Evaluasi dan kesinambungan"
+        title: "Menjaga efektivitas sistem"
+        description: "Menghubungkan contingency plans, audit internal, tinjauan manajemen, dan peningkatan."
+        points:
+          - "Contingency plans dan respons gangguan"
+          - "Audit internal dan tinjauan manajemen"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iatf-16949
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan ruang lingkup"
+        description: "Memahami produk, proses manufaktur, pelanggan, lokasi, sistem mutu yang berjalan, dan target organisasi."
+      - title: "Pemeriksaan ruang lingkup dan analisis kesenjangan"
+        description: "Meninjau kesesuaian ruang lingkup awal serta kesenjangan terhadap IATF 16949:2016 dan ISO 9001:2015."
+      - title: "Pemetaan CSR, risiko, dan proses"
+        description: "Mengidentifikasi persyaratan pelanggan, karakteristik khusus, risiko, pemasok, dan pengendalian proses."
+      - title: "Pengembangan sistem dan dokumentasi"
+        description: "Menyusun atau menyesuaikan kebijakan, prosedur, instruksi kerja, rekaman, serta perangkat mutu yang relevan."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung pelaksanaan pengendalian proses, pemantauan kinerja, kompetensi personel, dan evaluasi pemasok."
+      - title: "Audit internal dan tinjauan manajemen"
+        description: "Mengevaluasi kesesuaian serta efektivitas sistem, menindaklanjuti temuan, dan memeriksa tindakan korektif."
+      - title: "Persiapan audit sertifikasi"
+        description: "Menilai kesiapan organisasi untuk menghadapi audit oleh lembaga sertifikasi yang diakui IATF."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iatf-16949
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu IATF 16949?"
+        answer: "IATF 16949 adalah standar sistem manajemen mutu untuk industri otomotif yang menetapkan persyaratan khusus sektor otomotif dan diterapkan bersama ISO 9001:2015."
+      - question: "Apa edisi IATF 16949 yang menjadi acuan?"
+        answer: "Publikasi resmi IATF mencantumkan IATF 16949:2016 sebagai standar yang tersedia. Organisasi juga perlu memperhatikan Sanctioned Interpretations, FAQ, CSR, dan publikasi pendukung terbaru."
+      - question: "Apakah IATF 16949 sama dengan ISO 9001?"
+        answer: "Tidak. IATF 16949 dibangun di atas ISO 9001:2015 dan menambahkan persyaratan khusus industri otomotif. Penerapan perlu mempertimbangkan keduanya serta CSR pelanggan yang relevan."
+      - question: "Siapa yang dapat disertifikasi IATF 16949?"
+        answer: "Organisasi harus memenuhi ketentuan ruang lingkup dan kelayakan skema IATF. Tidak semua perusahaan yang berhubungan dengan otomotif otomatis memenuhi syarat; aktivitas serta produk perlu diperiksa berdasarkan aturan yang berlaku."
+      - question: "Apa itu Customer-Specific Requirements (CSR)?"
+        answer: "CSR adalah persyaratan khusus yang ditetapkan pelanggan otomotif dan perlu diidentifikasi serta dievaluasi sesuai pelanggan, produk, lokasi, dan ruang lingkup yang relevan."
+      - question: "Apakah APQP, PPAP, FMEA, Control Plan, MSA, dan SPC termasuk dalam pendampingan?"
+        answer: "Perangkat tersebut dapat dibahas dan didampingi sesuai proses, kebutuhan pelanggan, CSR, serta manual industri yang berlaku. Penerapannya ditentukan berdasarkan ruang lingkup dan persyaratan yang relevan."
+      - question: "Apa itu IATF Rules edisi ke-6?"
+        answer: "IATF Rules edisi ke-6 adalah aturan skema untuk mencapai dan mempertahankan pengakuan IATF bagi lembaga sertifikasi dan proses sertifikasi. Edisi ini berlaku sejak 1 Januari 2025 dan bukan edisi baru standar IATF 16949."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat IATF 16949?"
+        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping sistem manajemen, bukan lembaga sertifikasi yang diakui IATF. Audit sertifikasi dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi yang berwenang dalam skema IATF."
+      - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat?"
+        answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan oleh lembaga sertifikasi yang diakui IATF berdasarkan hasil audit."
