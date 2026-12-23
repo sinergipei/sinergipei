@@ -12,7 +12,7 @@ import { createPageGraph } from '../../lib/structured-data.mjs';
 import { toListingCards } from '../../lib/listing-cards.mjs';
 
 export async function getStaticPaths() {
-  const entries = (await getCollection('services')).filter((e) => e.data.draft === false);
+  const entries = (await getCollection('services')).filter((e) => e.data.draft === false || import.meta.env.DEV);
   return entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
 }
 
@@ -23,7 +23,7 @@ const schedules = await getCollection('schedules');
 const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })) });
 const footer = prepareFooterData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })), currentServiceId: entry.data.id, relatedServiceIds: entry.data.relatedServiceIds ?? [] });
 const hero = entry.data.blocks.find((block) => block.type === 'hero');
-const graph = createPageGraph({
+const graph = entry.data.draft ? null : createPageGraph({
   siteUrl: Astro.site!.toString(),
   siteName: siteIdentity.brandName,
   siteLanguage: siteIdentity.language,
@@ -31,7 +31,7 @@ const graph = createPageGraph({
   page: { ...entry.data },
 });
 ---
-<BaseLayout title={entry.data.title} description={entry.data.metaDescription} canonicalPath={entry.data.path} lang={entry.data.lang} navigationItems={nav.items} navigationLabel={nav.ariaLabel} skipToContentLabel={siteIdentity.navigation.skipToContentLabel} footer={footer} graph={graph}>
+<BaseLayout title={entry.data.title} description={entry.data.metaDescription} canonicalPath={entry.data.path} lang={entry.data.lang} navigationItems={nav.items} navigationLabel={nav.ariaLabel} skipToContentLabel={siteIdentity.navigation.skipToContentLabel} footer={footer} graph={graph} noindex={entry.data.draft}>
   <PageShell entryId={entry.data.id} kind="service">
     {hero && <SharedHero block={hero} />}
     <BlockRenderer
