@@ -6,6 +6,7 @@ export const blockComponents = {
   problems: ['problem-section'],
   listing: ['collection-listing'],
   'content-section': ['editorial-section', 'feature-list'],
+  paragraph: ['rich-paragraph'],
   howto: ['numbered-steps'],
   faq: ['faq-accordion'],
   cta: ['call-to-action'],
