@@ -72,6 +72,18 @@ updatedDate: "2026-12-23T00:00:00Z"
 reviewedAt: null
 contentStatus: needs-review
 draft: true
+cta:
+  enabled: true
+  variant: primary
+  eyebrow: "Konsultasi pendampingan"
+  title: "Mulai dari kondisi sistem mutu organisasi Anda"
+  description: "Diskusikan kebutuhan, ruang lingkup, dan langkah pendampingan yang paling sesuai bersama tim PEI Sinergi."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%209001"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
 blocks:
   - type: hero
     component: shared-hero
@@ -221,11 +233,3 @@ blocks:
         answer: "Ya. Pendampingan dapat mencakup analisis kesenjangan, penyesuaian sistem dan dokumentasi, serta persiapan organisasi. Jadwal audit transisi ditentukan bersama lembaga sertifikasi."
       - question: "Apakah hasil sertifikasi dijamin?"
         answer: "Tidak. PEI Sinergi tidak menjamin sertifikasi. Keputusan sertifikasi merupakan kewenangan lembaga sertifikasi independen setelah audit."
-  - type: cta
-    component: call-to-action
-    id: konsultasi-iso-9001
-    title: "Mulai dari kondisi sistem mutu organisasi Anda"
-    description: "Diskusikan kebutuhan, ruang lingkup, dan langkah pendampingan yang paling sesuai bersama tim PEI Sinergi."
-    action:
-      label: "Konsultasi melalui WhatsApp"
-      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%209001"
