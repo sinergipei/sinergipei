@@ -1,0 +1,35 @@
+---
+import HeroMedia from './hero/HeroMedia.astro';
+import type { HeroBlock } from './SharedHero.astro';
+interface Props { block: HeroBlock }
+const { block } = Astro.props;
+const headingId = `${block.id}-heading`;
+---
+<section id={block.id} class="editorial-hero" aria-labelledby={headingId}>
+  <div class="editorial-hero__inner">
+    <div class="editorial-hero__masthead"><span>{block.eyebrow ?? 'PEI SINERGI • KONSULTANSI'}</span><span aria-hidden="true">/ 01</span></div>
+    <div class="editorial-hero__layout">
+      <div class="editorial-hero__copy">
+        <h1 id={headingId}>{block.title}{block.titleAccent && <> <em>{block.titleAccent}</em></>}</h1>
+        <p>{block.description}</p>
+        {(block.primaryAction?.href || block.secondaryAction?.href) && <div class="editorial-hero__actions">
+          {block.primaryAction?.href && <a class="editorial-hero__primary" href={block.primaryAction.href}>{block.primaryAction.label} ↗</a>}
+          {block.secondaryAction?.href && <a class="editorial-hero__secondary" href={block.secondaryAction.href}>{block.secondaryAction.label}</a>}
+        </div>}
+      </div>
+      <HeroMedia image={block.image} label={block.mediaLabel ?? 'Ruang visual layanan'} class="editorial-hero__media" />
+    </div>
+    <div class="editorial-hero__rule"><span>PEI SINERGI</span><span>SISTEM • PROSES • PENINGKATAN</span></div>
+  </div>
+</section>
+<style>
+.editorial-hero{overflow:hidden;background:#f8f7f3;color:#172b3d}.editorial-hero__inner{width:min(100%,var(--layout-wide));margin:auto;padding:clamp(3rem,6vw,5.5rem) var(--layout-gutter) 2rem}
+.editorial-hero__masthead,.editorial-hero__rule{display:flex;justify-content:space-between;gap:1rem;color:var(--brand-contrast);font-size:.7rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}.editorial-hero__masthead{padding-bottom:1.25rem;border-bottom:1px solid #172b3d35}
+.editorial-hero__layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(17rem,.9fr);align-items:center;gap:clamp(2rem,5vw,5rem);padding-block:clamp(3rem,6vw,5rem)}
+.editorial-hero h1{max-width:13ch;margin:0;font-size:clamp(3.5rem,7vw,7rem);font-weight:850;line-height:.88;letter-spacing:-.075em;text-wrap:balance}.editorial-hero h1 em{color:var(--brand-orange);font-style:normal}
+.editorial-hero__copy>p{max-width:60ch;margin:1.5rem 0 0;color:#40566a;font-size:1.05rem;line-height:1.7}
+.editorial-hero__media{aspect-ratio:5/6;border-radius:45% 45% var(--radius-xl,1.5rem) var(--radius-xl,1.5rem);box-shadow:none}
+.editorial-hero__actions{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:1.75rem}.editorial-hero__primary{padding:.8rem 1.2rem;border-radius:3px;background:var(--brand-contrast-deep);color:white;text-decoration:none;font-weight:750}.editorial-hero__secondary{color:var(--brand-contrast-deep);font-weight:750}
+.editorial-hero__rule{padding-top:1rem;border-top:1px solid #172b3d35}
+@media(max-width:800px){.editorial-hero__layout{grid-template-columns:minmax(0,1fr);gap:2.5rem}.editorial-hero h1{font-size:clamp(3.4rem,13vw,5.8rem)}.editorial-hero__media{aspect-ratio:16/10;width:min(100%,38rem);margin-inline:auto}.editorial-hero__rule{font-size:.58rem}}
+</style>
