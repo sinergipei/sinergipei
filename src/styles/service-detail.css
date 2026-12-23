@@ -396,3 +396,135 @@
     background: #f6faff;
   }
 }
+
+
+/* ISO 45001: safety-focused treatment using the shared PEI blue/orange system. */
+.theme-service-blue .site-header { background: #f6faff; border-bottom-color: #cbd4d8; }
+.theme-service-blue .site-header__brand,
+.theme-service-blue .site-navigation__link { color: #102c47; }
+.theme-service-blue .site-footer { background: #0b2238; color: #dce5ea; }
+.theme-service-blue .site-footer__brand { color: #fff; }
+.site-page--service[data-entry-id="45001"] {
+  --md-sys-color-surface: #eaf3fb;
+  --md-sys-color-surface-container: #cfe3f2;
+  --md-sys-color-surface-container-low: #f6faff;
+  --md-sys-color-on-surface: #102c47;
+  --md-sys-color-on-surface-variant: #40596c;
+  --md-sys-color-outline-variant: #cbd4d8;
+  --brand-contrast: #17659b;
+  --brand-contrast-deep: #102c47;
+  --brand-contrast-container: #cfe3f2;
+  --brand-orange: #d84c19;
+  --brand-orange-deep: #ad3812;
+  --brand-orange-container: #fff0dc;
+  background: #eaf3fb;
+  color: #102c47;
+}
+.site-page--service[data-entry-id="45001"] .page-section { padding-block: clamp(4.5rem, 8vw, 7rem); }
+.site-page--service[data-entry-id="45001"] .page-section:nth-of-type(even) { background: #f6faff; }
+.site-page--service[data-entry-id="45001"] .block-title {
+  max-width: 18ch;
+  color: #102c47;
+  font-size: clamp(2.2rem, 4.5vw, 4.6rem);
+  line-height: 1.02;
+  letter-spacing: -.055em;
+}
+.site-page--service[data-entry-id="45001"] .block-description { color: #536b7b; }
+.site-page--service[data-entry-id="45001"] .page-section--problems .problem-section { margin-top: 2rem; }
+.site-page--service[data-entry-id="45001"] .page-section--problems .problem-section__marker { border-radius: 50%; background: #17659b; }
+.site-page--service[data-entry-id="45001"] .page-section--problems .problem-section__list,
+.site-page--service[data-entry-id="45001"] .page-section--problems .problem-section__item { border-color: #cbd4d8; }
+.site-page--service[data-entry-id="45001"] .page-section--problems .problem-section__title { color: #102c47; }
+.site-page--service[data-entry-id="45001"] .page-section--problems .problem-section__number { color: #ad3812; }
+.site-page--service[data-entry-id="45001"] .page-section--benefits .benefit-cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+}
+.site-page--service[data-entry-id="45001"] .page-section--benefits .benefit-card {
+  min-height: 16rem;
+  border-radius: 1rem;
+  box-shadow: 0 3px 12px rgb(16 44 71 / .06);
+}
+.site-page--service[data-entry-id="45001"] .page-section--benefits .benefit-card--featured {
+  border-color: #102c47;
+  background: #102c47;
+}
+.site-page--service[data-entry-id="45001"] .page-section--scope .scope-cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .85rem;
+  margin-top: 2rem;
+  border: 0;
+}
+.site-page--service[data-entry-id="45001"] .page-section--scope .scope-card {
+  display: block;
+  min-height: 18rem;
+  padding: 1.5rem;
+  border: 1px solid #cbd4d8;
+  border-radius: 1rem;
+  background: #f6faff;
+}
+.site-page--service[data-entry-id="45001"] .page-section--scope .scope-card:nth-child(2),
+.site-page--service[data-entry-id="45001"] .page-section--scope .scope-card:nth-child(5) { background: #c3dff0; }
+.site-page--service[data-entry-id="45001"] .page-section--scope .scope-card:nth-child(3) {
+  border-color: #d84c19;
+  background: #d84c19;
+  color: #fff;
+}
+.site-page--service[data-entry-id="45001"] .page-section--scope .scope-card:nth-child(6) {
+  border-color: #102c47;
+  background: #102c47;
+  color: #fff;
+}
+.site-page--service[data-entry-id="45001"] .page-section--scope .scope-card:nth-child(3) :is(.scope-card__category, .scope-card__description, .scope-card__points),
+.site-page--service[data-entry-id="45001"] .page-section--scope .scope-card:nth-child(6) :is(.scope-card__category, .scope-card__description, .scope-card__points) { color: #fff; }
+.site-page--service[data-entry-id="45001"] .page-section--howto { background: #102c47 !important; color: #fff; }
+.site-page--service[data-entry-id="45001"] .page-section--howto .block-howto {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(2rem, 6vw, 7rem);
+}
+.site-page--service[data-entry-id="45001"] .page-section--howto .block-title { color: #fff; }
+.site-page--service[data-entry-id="45001"] .page-section--howto .process-steps { margin: 0; }
+.site-page--service[data-entry-id="45001"] .page-section--howto .process-step {
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  margin: 0;
+  padding: 1.3rem 0;
+  border-top: 1px solid rgb(255 255 255 / .25);
+  border-left: 0;
+}
+.site-page--service[data-entry-id="45001"] .page-section--howto .process-step__marker {
+  margin: 0;
+  background: transparent;
+  color: #ffb066;
+  font-size: .85rem;
+}
+.site-page--service[data-entry-id="45001"] .page-section--howto .process-step__title { color: #fff; }
+.site-page--service[data-entry-id="45001"] .page-section--howto .process-step__description { color: #c4d2dc; }
+.site-page--service[data-entry-id="45001"] .page-section--faq .faq-list { margin-top: 2.5rem; }
+.site-page--service[data-entry-id="45001"] .page-section--faq .faq-list__item {
+  border-color: #cbd4d8;
+  border-radius: .75rem;
+  background: #f6faff;
+}
+.site-page--service[data-entry-id="45001"] .cta { border-radius: 1rem; background: #102c47; color: #fff; }
+.site-page--service[data-entry-id="45001"] .cta__title,
+.site-page--service[data-entry-id="45001"] .cta__description,
+.site-page--service[data-entry-id="45001"] .cta__eyebrow { color: #fff; }
+.site-page--service[data-entry-id="45001"] .cta__button--primary {
+  border-radius: .5rem;
+  background: #d84c19;
+  color: #fff;
+  box-shadow: 4px 4px 0 #f2b27f;
+}
+.site-page--service[data-entry-id="45001"] .cta__button--secondary { color: #fff; }
+@media (max-width: 767px) {
+  .site-page--service[data-entry-id="45001"] .page-section { padding-block: 4rem; }
+  .site-page--service[data-entry-id="45001"] .block-title { font-size: clamp(2.1rem, 9vw, 3.2rem); }
+  .site-page--service[data-entry-id="45001"] .page-section--benefits .benefit-cards,
+  .site-page--service[data-entry-id="45001"] .page-section--scope .scope-cards { grid-template-columns: minmax(0, 1fr); }
+  .site-page--service[data-entry-id="45001"] .page-section--scope .scope-card { min-height: 15rem; }
+  .site-page--service[data-entry-id="45001"] .page-section--howto .block-howto { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .site-page--service[data-entry-id="45001"] .page-section--scope .scope-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
