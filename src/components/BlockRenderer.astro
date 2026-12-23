@@ -2,6 +2,7 @@
 import SectionShell from './SectionShell.astro';
 import LayoutContainer from './LayoutContainer.astro';
 import ContentCard from './ContentCard.astro';
+import ProcessSteps from './ProcessSteps.astro';
 
 export interface ListingCardItem {
   id: number;
@@ -118,14 +119,7 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
           <div class="block-howto">
             {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
             {Array.isArray(block.steps) && block.steps.length > 0 && (
-              <ol class="howto-steps">
-                {block.steps.map((step: any, index: number) => (
-                  <li class="howto-steps__item" data-step-index={index + 1}>
-                    <h3 class="howto-steps__title">{step.title}</h3>
-                    {step.description && <p class="howto-steps__description">{step.description}</p>}
-                  </li>
-                ))}
-              </ol>
+              <ProcessSteps steps={block.steps} />
             )}
           </div>
         )}
@@ -354,53 +348,6 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
 
   .block-editorial__body p {
     margin: 0;
-  }
-
-  .howto-steps {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-    gap: 1.25rem;
-    margin: 1.5rem 0 0;
-    padding: 0;
-    list-style: none;
-    counter-reset: step;
-  }
-
-  .howto-steps__item {
-    counter-increment: step;
-    padding: var(--space-card, 1.5rem);
-    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    border-radius: 1.25rem;
-    background: var(--md-sys-color-surface-container-low, #fffdf9);
-  }
-
-  .howto-steps__item::before {
-    content: counter(step, decimal-leading-zero);
-    display: inline-grid;
-    place-items: center;
-    width: 2.5rem;
-    height: 2.5rem;
-    margin-bottom: .75rem;
-    border-radius: .75rem;
-    background: var(--brand-orange-container, #ffedd5);
-    color: var(--brand-orange-deep, #9a3412);
-    font-size: .9rem;
-    font-weight: 800;
-  }
-
-  .howto-steps__item:nth-child(even)::before {
-    background: var(--brand-contrast-container, #e6f0fa);
-    color: var(--brand-contrast-deep, #0b355b);
-  }
-
-  .howto-steps__title {
-    margin: 0;
-  }
-
-  .howto-steps__description {
-    margin: .6rem 0 0;
-    color: var(--md-sys-color-on-surface-variant, #6b5349);
-    line-height: 1.6;
   }
 
   .faq-list {
