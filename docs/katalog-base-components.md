@@ -1,9 +1,9 @@
 # Katalog Base Components PEI Sinergi
 
-Status: tahap fondasi komponen (4/7)  
+Status: base components dan varian awal (5/7)  
 Branch: `main`
 
-Dokumen ini mencatat base components yang mulai tersedia untuk halaman layanan. Varian visual lanjutan akan dibahas pada tahap 5/7 setelah base component dievaluasi pada konteks halaman nyata.
+Dokumen ini mencatat base components yang mulai tersedia untuk halaman layanan. Varian yang tercatat di bawah merupakan varian awal dengan perbedaan komposisi/penekanan yang jelas; evaluasi pada halaman nyata tetap diperlukan sebelum menambah varian lain.
 
 ## 1. Benefit Cards
 
@@ -19,7 +19,14 @@ Struktur visual:
 
 Props:
 - `items: BenefitCardItem[]`
+- `variant?: 'default' | 'accent' | 'compact' | 'featured'`
 - `BenefitCardItem`: `eyebrow?`, `title`, `description`, `detail?`.
+
+Varian:
+- `Benefit Cards` (`default`): grid manfaat dasar.
+- `Benefit Cards Accent` (`accent`): aksen border atas.
+- `Benefit Cards Compact` (`compact`): kepadatan lebih ringkas.
+- `Benefit Cards Featured` (`featured`): item pertama mendapat penekanan kontras dan span lebih lebar.
 
 Batas penggunaan:
 - Satu kartu menyampaikan satu manfaat.
@@ -40,7 +47,13 @@ Struktur visual:
 
 Props:
 - `items: ScopeCardItem[]`
+- `variant?: 'default' | 'compact' | 'featured'`
 - `ScopeCardItem`: `category?`, `title`, `description`, `points?`.
+
+Varian:
+- `Scope Cards` (`default`): dua kolom editorial.
+- `Scope Cards Compact` (`compact`): tiga kolom pada layar lebar dengan kepadatan lebih rapat.
+- `Scope Cards Featured` (`featured`): entri pertama diberi penekanan latar dan border.
 
 Batas penggunaan:
 - Dipakai untuk kelompok ruang lingkup atau area kerja.
@@ -60,7 +73,12 @@ Struktur visual:
 Props:
 - `intro?: string | null`
 - `items: ProblemItem[]`
+- `variant?: 'split' | 'stacked'`
 - `ProblemItem`: `title`, `description`.
+
+Varian:
+- `Problem Section Split` (`split`): pengantar dan daftar berdampingan.
+- `Problem Section Stacked` (`stacked`): pengantar berada di atas daftar.
 
 Batas penggunaan:
 - Gunakan untuk masalah/tantangan yang faktual dan relevan.
@@ -79,7 +97,12 @@ Struktur visual:
 
 Props:
 - `steps: ProcessStepItem[]`
+- `variant?: 'grid' | 'vertical'`
 - `ProcessStepItem`: `title`, `description?`.
+
+Varian:
+- `Process Steps` (`grid`): tahapan dalam grid.
+- `Process Steps Vertical` (`vertical`): timeline vertikal.
 
 Integrasi:
 - `BlockRenderer.astro` untuk blok `howto` sekarang menggunakan `ProcessSteps`.
@@ -98,9 +121,9 @@ Integrasi:
 
 | Komponen | Base tersedia | Terhubung ke renderer | Variants |
 |---|---:|---:|---|
-| Benefit Cards | Ya | Belum; menunggu kontrak blok/kebutuhan konten | Tahap 5 |
-| Scope Cards | Ya | Belum; menunggu kontrak blok/kebutuhan konten | Tahap 5 |
-| Problem Section | Ya | Belum; menunggu kontrak blok/kebutuhan konten | Tahap 5 |
-| Process Steps | Ya | Ya, untuk blok `howto` | Tahap 5 |
+| Benefit Cards | Ya | Belum; menunggu kontrak blok/kebutuhan konten | Default, Accent, Compact, Featured |
+| Scope Cards | Ya | Belum; menunggu kontrak blok/kebutuhan konten | Default, Compact, Featured |
+| Problem Section | Ya | Belum; menunggu kontrak blok/kebutuhan konten | Split, Stacked |
+| Process Steps | Ya | Ya, untuk blok `howto` | Grid, Vertical |
 
 Base components sudah dibuat, tetapi belum seluruhnya divalidasi melalui build lokal dalam sesi ini. Pemilik repository menyampaikan bahwa build lokal sebelumnya lulus; setelah perubahan komponen ini, build/check perlu dijalankan kembali untuk memverifikasi integrasi terbaru.
