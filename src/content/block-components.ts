@@ -1,5 +1,5 @@
 export const blockComponents = {
-  hero: ['shared-hero'],
+  hero: ['shared-hero', 'split-hero', 'editorial-hero', 'visual-hero'],
   bento: ['bento-grid', 'bento-2x2-featured', 'bento-2x2-editorial', 'bento-2x2-alternating'],
   benefits: ['benefit-cards'],
   scope: ['scope-cards'],
