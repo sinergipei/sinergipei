@@ -112,7 +112,7 @@ Token bersama tambahan untuk radius, border, elevation, grid gap, emphasis motio
 
 ## 6. Status tahapan
 
-Counter proyek: **6/7**
+Counter proyek: **7/7**
 
 | Tahap | Status |
 |---|---|
@@ -122,7 +122,7 @@ Counter proyek: **6/7**
 | 4/7 Pembuatan base components | Selesai; perlu validasi build setelah perubahan |
 | 5/7 Pembuatan component variants | Selesai; perlu validasi build setelah perubahan |
 | 6/7 Implementasi halaman Konsultan ISO 9001 | Draft implementasi tersedia; menunggu review dan uji browser |
-| 7/7 Pengujian, penyempurnaan, dokumentasi | Berikutnya |
+| 7/7 Pengujian, penyempurnaan, dokumentasi | Berjalan; pemeriksaan lokal dan browser masih menunggu |
 
 ### Batas audit
 
@@ -165,3 +165,10 @@ Build lokal setelah perubahan tahap 4 dan 5 belum dapat dijalankan dari sesi ini
 - Status entri tetap `draft: true` dan `contentStatus: needs-review`; halaman belum dipublikasikan.
 
 Tahap 6 dianggap selesai pada tingkat implementasi draft. Persetujuan isi, pemeriksaan render visual, validasi ID dan build setelah perubahan, serta keputusan publikasi masuk ke tahap 7.
+
+
+## 10. Hasil tahap 7/7 — Validasi dan penyempurnaan
+
+Review statis telah dilakukan terhadap registry, skema Zod, SectionShell, BlockRenderer, komponen, data layanan, dan perlakuan draft preview. Perbaikan kontras Benefit Cards Featured dan breakpoint Scope Cards Compact juga telah diterapkan.
+
+Validasi runtime belum selesai. `npm run check:ids`, `npm run check`, `npm run test`, `npm run build`, dan pemeriksaan visual browser harus dijalankan pada working tree lokal setelah sinkronisasi branch. Checklist rinci ada di `docs/validasi-pilot-konsultan-iso-9001.md`.
