@@ -19,7 +19,7 @@ export interface HeroBlock {
   descriptionInterval?: number;
   image?: { src: string | null; alt: string | null } | null;
   mediaLabel?: string | null;
-  visualVariant?: 'environmental' | null;
+  visualVariant?: 'environmental' | 'quality' | null;
   art?: { label: string; title: string }[];
   primaryAction?: HeroAction | null;
   secondaryAction?: HeroAction | null;
