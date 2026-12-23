@@ -90,18 +90,32 @@ blocks:
   - type: hero
     component: split-hero
     id: hero-konsultan-iso-9001
+    visualVariant: quality
     eyebrow: "Sistem Manajemen Mutu • Edisi 2026"
-    title: "Konsultan ISO 9001"
-    titleAccent: null
-    description: "Konsultan ISO 9001 adalah layanan pendampingan untuk membangun, menerapkan, dan mengevaluasi Sistem Manajemen Mutu (SMM) sesuai ISO 9001:2026, dengan lingkup yang dapat mencakup analisis kesenjangan, pemetaan proses, dokumentasi, audit internal, perbaikan, transisi dari ISO 9001:2015, serta persiapan audit oleh lembaga sertifikasi independen bila diperlukan."
+    title: "Konsultan"
+    titleAccent: "ISO 9001"
+    description: >-
+      Konsultan ISO 9001 adalah tenaga profesional yang mendampingi organisasi
+      dalam merancang, menerapkan, memelihara, dan meningkatkan Sistem Manajemen
+      Mutu (SMM) berdasarkan standar ISO 9001, termasuk meninjau kebutuhan
+      penyesuaian terhadap edisi 2026 dan mempersiapkan organisasi menghadapi
+      audit sertifikasi independen bila memilih sertifikasi.
+    descriptionSlides:
+      - >-
+        Konsultan ISO 9001 membantu organisasi membangun, menerapkan, dan
+        mengevaluasi Sistem Manajemen Mutu (SMM) berdasarkan ISO 9001:2026.
+        Pendampingan dapat mencakup pemetaan proses, penetapan sasaran mutu,
+        pengelolaan risiko dan peluang, pengendalian informasi terdokumentasi,
+        pemantauan kinerja, audit internal, serta tinjauan manajemen.
+      - >-
+        Konsultan ISO 9001 menjadi mitra organisasi dalam membangun sistem mutu
+        yang sesuai dengan proses dan kebutuhan pelanggan. Pendampingan dapat
+        mencakup evaluasi kesenjangan, penanganan ketidaksesuaian, perbaikan
+        berkelanjutan, dan persiapan transisi dari ISO 9001:2015 ke edisi 2026.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
     image: null
-    art:
-      - label: "Arah dan sistem"
-        title: "Tujuan menjadi cara kerja."
-      - label: "Orang"
-        title: "Peran yang jelas."
-      - label: "Perbaikan"
-        title: "Bergerak berulang."
+    mediaLabel: "Sistem mutu, proses organisasi, dan peningkatan berkelanjutan"
     primaryAction:
       label: "Diskusikan kebutuhan organisasi"
       href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%209001"
