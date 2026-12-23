@@ -1,0 +1,311 @@
+schemaVersion: 1
+type: service
+id: 45001
+slug: konsultan-iso-45001
+path: /services/konsultan-iso-45001/
+lang: id
+translationKey: service-konsultan-iso-45001
+title: "Konsultan ISO 45001"
+intro: "PEI Sinergi mendampingi organisasi membangun, menerapkan, dan mengevaluasi Sistem Manajemen Keselamatan dan Kesehatan Kerja agar bahaya serta risiko pekerjaan dikelola secara sistematis."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen K3 berdasarkan ISO 45001."
+metaDescription: "Konsultan ISO 45001 untuk membantu organisasi mengelola bahaya dan risiko K3, melibatkan pekerja, memenuhi kewajiban yang relevan, serta mempersiapkan audit sertifikasi independen."
+excerpt: "Pendampingan Sistem Manajemen K3 untuk mengenali bahaya, mengendalikan risiko, meningkatkan partisipasi pekerja, dan mengevaluasi kinerja keselamatan serta kesehatan kerja."
+serviceType: konsultansi sistem manajemen keselamatan dan kesehatan kerja
+standard:
+  code: "ISO 45001"
+  edition: "2018 + Amd 1:2024"
+  title: "Occupational health and safety management systems — Requirements with guidance for use"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Perusahaan konstruksi, rekayasa, dan infrastruktur"
+  - "Organisasi manufaktur dan pengolahan"
+  - "Perusahaan pertambangan, energi, dan utilitas"
+  - "Organisasi transportasi, logistik, dan pergudangan"
+  - "Fasilitas kesehatan, layanan, dan pengelola gedung"
+  - "Organisasi dengan pekerja, kontraktor, atau aktivitas berisiko"
+scope:
+  included:
+    - "Analisis konteks organisasi, kebutuhan pihak berkepentingan, dan ruang lingkup SMK3."
+    - "Identifikasi bahaya, penilaian risiko K3, serta penentuan peluang peningkatan."
+    - "Pemetaan kewajiban hukum dan persyaratan lain yang relevan dengan ruang lingkup."
+    - "Perancangan kebijakan, sasaran, program, peran, dan tanggung jawab K3."
+    - "Pengendalian operasional, kesiapsiagaan darurat, serta pengelolaan kontraktor dan pengadaan sesuai kebutuhan."
+    - "Penyusunan informasi terdokumentasi, kompetensi, komunikasi, dan partisipasi pekerja."
+    - "Pendampingan pemantauan, evaluasi, audit internal, tinjauan manajemen, dan tindakan perbaikan."
+  excluded:
+    - "Penerbitan sertifikat ISO atau keputusan sertifikasi."
+    - "Pelaksanaan audit sertifikasi oleh lembaga sertifikasi."
+    - "Penggantian fungsi ahli K3, dokter perusahaan, atau personel berwenang yang diwajibkan peraturan."
+    - "Penerbitan izin, lisensi, atau persetujuan pemerintah."
+    - "Opini hukum atau jaminan kepatuhan terhadap seluruh peraturan K3."
+    - "Jaminan bahwa organisasi pasti memperoleh sertifikat atau bebas dari kecelakaan kerja."
+deliverables:
+  - "Hasil analisis kesenjangan dan rencana tindak lanjut penerapan SMK3."
+  - "Register bahaya, penilaian risiko, serta rencana pengendalian sesuai ruang lingkup."
+  - "Pemetaan kewajiban hukum dan mekanisme evaluasi pemenuhannya."
+  - "Rancangan kebijakan, sasaran, program, peran, dan tanggung jawab K3."
+  - "Prosedur dan informasi terdokumentasi yang diperlukan untuk mendukung pengendalian."
+  - "Rencana kompetensi, komunikasi, konsultasi, dan partisipasi pekerja."
+  - "Rencana pemantauan, audit internal, tinjauan manajemen, dan tindak lanjut."
+process:
+  - "Diskusi kebutuhan, aktivitas, lokasi, dan ruang lingkup organisasi."
+  - "Analisis kesenjangan terhadap ISO 45001:2018 beserta Amd 1:2024."
+  - "Identifikasi bahaya, penilaian risiko, dan pemetaan kewajiban K3."
+  - "Perancangan kebijakan, sasaran, pengendalian, serta dokumentasi."
+  - "Pendampingan penerapan, kompetensi, komunikasi, dan partisipasi pekerja."
+  - "Evaluasi kinerja, audit internal, tinjauan manajemen, dan perbaikan."
+  - "Persiapan organisasi menghadapi audit independen bila memilih sertifikasi."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO 45001"
+  - "ISO 45001:2018"
+  - "Sistem Manajemen K3"
+  - "Keselamatan dan Kesehatan Kerja"
+  - "Occupational Health and Safety"
+relatedServiceIds:
+  - 9001
+  - 14001
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO 45001?"
+    answer: "ISO 45001 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3/K3). Standar ini membantu organisasi mengelola bahaya dan risiko pekerjaan, mencegah cedera serta gangguan kesehatan akibat kerja, dan meningkatkan kinerja K3."
+  - question: "Edisi ISO 45001 apa yang menjadi acuan saat ini?"
+    answer: "Acuan terbit saat ini adalah ISO 45001:2018 dengan Amendment 1:2024 tentang perubahan iklim. ISO sedang mengembangkan revisi berikutnya, tetapi dokumen DIS masih berstatus rancangan dan belum menggantikan edisi terbit."
+  - question: "Apa perbedaan ISO 45001 dan SMK3 PP 50 Tahun 2012?"
+    answer: "ISO 45001 merupakan standar internasional untuk sistem manajemen K3, sedangkan SMK3 PP 50 Tahun 2012 merupakan kerangka penerapan SMK3 berdasarkan peraturan Indonesia. Keduanya memiliki tujuan yang sejalan, tetapi persyaratan, mekanisme penilaian, dan dasar penerapannya tidak identik. Kebutuhan pemenuhan masing-masing perlu ditinjau tersendiri."
+  - question: "Apakah ISO 45001 menggantikan kewajiban K3 di Indonesia?"
+    answer: "Tidak. Penerapan ISO 45001 tidak menghapus kewajiban berdasarkan peraturan K3 yang berlaku, termasuk kewajiban yang relevan berdasarkan UU Nomor 1 Tahun 1970 dan PP Nomor 50 Tahun 2012. Organisasi tetap perlu mengidentifikasi dan memenuhi ketentuan yang berlaku untuk kegiatan serta tempat kerjanya."
+  - question: "Siapa yang dapat menerapkan ISO 45001?"
+    answer: "Organisasi dari berbagai ukuran dan sektor dapat menerapkan ISO 45001. Ruang lingkup sistem ditentukan dengan mempertimbangkan aktivitas, lokasi, pekerja, kontraktor, bahaya, serta risiko K3 yang berada dalam kendali atau pengaruh organisasi."
+  - question: "Apakah ISO 45001 hanya berfokus pada kecelakaan kerja?"
+    answer: "Tidak. Sistem ini juga mencakup pencegahan gangguan kesehatan akibat kerja, identifikasi bahaya, pengendalian risiko, konsultasi dan partisipasi pekerja, kesiapsiagaan darurat, evaluasi kinerja, serta peningkatan berkelanjutan."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 45001?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Audit sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
+  - question: "Apakah sertifikasi ISO 45001 dijamin setelah pendampingan?"
+    answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: true
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Konsultasi Sistem Manajemen K3"
+  title: "Mulai dari risiko kerja yang perlu dikendalikan"
+  description: "Diskusikan aktivitas, kondisi tempat kerja, bahaya, dan kebutuhan pengelolaan K3 bersama tim PEI Sinergi untuk menentukan ruang lingkup pendampingan yang relevan."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2045001"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iso-45001
+    visualVariant: safety
+    eyebrow: "Sistem Manajemen Keselamatan dan Kesehatan Kerja"
+    title: "Konsultan"
+    titleAccent: "ISO 45001"
+    description: >-
+      Konsultan ISO 45001 mendampingi organisasi membangun dan meningkatkan
+      Sistem Manajemen Keselamatan dan Kesehatan Kerja. Pendampingan berfokus
+      pada pengenalan bahaya, penilaian risiko, pengendalian pekerjaan,
+      keterlibatan pekerja, dan evaluasi kinerja K3.
+    descriptionSlides:
+      - >-
+        Sistem Manajemen K3 yang efektif membantu organisasi menghubungkan
+        identifikasi bahaya, pengendalian risiko, kompetensi, komunikasi,
+        kesiapsiagaan darurat, dan evaluasi kinerja ke dalam proses kerja sehari-hari.
+      - >-
+        PEI Sinergi mendampingi organisasi meninjau kondisi awal, menyusun
+        pendekatan pengendalian yang sesuai, melibatkan pekerja, serta
+        mempersiapkan evaluasi dan audit independen bila organisasi memilih sertifikasi.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual pengendalian risiko dan perlindungan pekerja"
+    primaryAction:
+      label: "Diskusikan kebutuhan K3 organisasi"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2045001"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-pengelolaan-k3
+    title: "Risiko kerja perlu dikelola sebagai satu sistem"
+    intro:
+      - "Bahaya dapat muncul dari mesin, bahan, lingkungan kerja, metode, beban kerja, interaksi manusia, kontraktor, maupun perubahan proses."
+      - "Jika pengendalian berjalan terpisah, organisasi dapat kesulitan memastikan bahwa risiko telah dinilai, tindakan pencegahan diterapkan, pekerja dilibatkan, dan efektivitasnya diperiksa."
+    variant: stacked
+    items:
+      - title: "Bahaya belum terpetakan menyeluruh"
+        description: "Identifikasi belum mencakup aktivitas rutin dan nonrutin, perubahan, kontraktor, serta kondisi darurat yang relevan."
+      - title: "Penilaian risiko tidak terhubung ke pengendalian"
+        description: "Hasil penilaian belum konsisten diterjemahkan menjadi eliminasi bahaya atau pengendalian risiko yang dapat diterapkan."
+      - title: "Partisipasi pekerja belum kuat"
+        description: "Pekerja belum selalu dilibatkan dalam identifikasi bahaya, penentuan pengendalian, pelaporan insiden, dan evaluasi."
+      - title: "Pengendalian operasional tidak seragam"
+        description: "Prosedur kerja, kompetensi, pengawasan kontraktor, dan pengendalian perubahan belum berjalan konsisten."
+      - title: "Insiden dan temuan tidak menjadi pembelajaran"
+        description: "Pelaporan, investigasi, tindakan koreksi, dan pemeriksaan efektivitas belum membentuk siklus peningkatan."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-iso-45001
+    title: "K3 lebih terarah, partisipatif, dan terukur"
+    description: "Pendampingan membantu organisasi membangun mekanisme pengelolaan K3 yang sesuai dengan konteks dan tingkat risikonya."
+    variant: featured
+    items:
+      - eyebrow: "Pencegahan"
+        title: "Bahaya dan risiko lebih dipahami"
+        description: "Organisasi memiliki dasar untuk menentukan prioritas bahaya, menilai risiko, dan memilih pengendalian yang tepat."
+        detail: "Fokus pada pencegahan, bukan hanya respons insiden."
+      - eyebrow: "Partisipasi"
+        title: "Pekerja terlibat dalam K3"
+        description: "Konsultasi, komunikasi, dan partisipasi pekerja diperkuat dalam proses yang relevan."
+      - eyebrow: "Konsistensi"
+        title: "Pengendalian masuk ke operasi"
+        description: "Kriteria kerja, kompetensi, kontraktor, pengadaan, dan kesiapsiagaan diselaraskan dengan risiko."
+      - eyebrow: "Evaluasi"
+        title: "Kinerja dapat ditinjau"
+        description: "Pemantauan, investigasi, audit internal, dan tinjauan manajemen menjadi dasar perbaikan."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iso-45001
+    layout: wide
+    title: "Mengenal ISO 45001"
+    intro: "ISO 45001 menetapkan persyaratan Sistem Manajemen Keselamatan dan Kesehatan Kerja. Kerangka ini membantu organisasi menyediakan tempat kerja yang aman dan sehat melalui pencegahan cedera serta gangguan kesehatan akibat kerja dan peningkatan kinerja K3 secara proaktif."
+    source: standard
+    facts:
+      - id: sistem-manajemen
+        label: "Kerangka sistem"
+        text: "Persyaratan untuk menetapkan, menerapkan, memelihara, dan meningkatkan sistem manajemen K3."
+      - id: edisi-terbit
+        label: "Edisi terbit"
+        text: "ISO 45001:2018, dilengkapi Amendment 1:2024 tentang perubahan iklim."
+      - id: pendekatan
+        label: "Pendekatan"
+        text: "Kepemimpinan, partisipasi pekerja, identifikasi bahaya, pengendalian risiko, evaluasi, dan peningkatan berkelanjutan."
+  - type: bento
+    component: bento-2x2-editorial
+    id: elemen-penting-iso-45001
+    eyebrow: "Fokus penerapan"
+    title: "Empat elemen yang saling terhubung"
+    description: "Pengelolaan K3 tidak berhenti pada prosedur. Sistem perlu menghubungkan keputusan, perilaku, pengendalian, dan evaluasi."
+    items:
+      - eyebrow: "01 · Identifikasi"
+        title: "Kenali bahaya"
+        description: "Tinjau aktivitas, lokasi, peralatan, bahan, manusia, dan perubahan yang dapat memengaruhi K3."
+      - eyebrow: "02 · Pengendalian"
+        title: "Kurangi risiko"
+        description: "Tentukan pengendalian dengan mengutamakan eliminasi bahaya dan pilihan pengendalian yang sesuai."
+      - eyebrow: "03 · Keterlibatan"
+        title: "Libatkan pekerja"
+        description: "Bangun konsultasi dan partisipasi pekerja dalam keputusan K3 yang relevan."
+      - eyebrow: "04 · Peningkatan"
+        title: "Evaluasi hasil"
+        description: "Gunakan pemantauan, investigasi, audit, dan tinjauan untuk memperbaiki sistem."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-iso-45001
+    layout: wide
+    title: "Dapat diterapkan lintas sektor dan ukuran organisasi"
+    intro: "Ruang lingkup pendampingan ditentukan berdasarkan aktivitas, lokasi, pekerja, kontraktor, bahaya, serta risiko K3 yang relevan."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-iso-45001
+    layout: wide
+    title: "Hasil pendampingan yang dapat digunakan"
+    intro: "Hasil kerja disepakati berdasarkan kebutuhan dan kondisi awal. Dokumen serta perangkat kerja harus membantu pengendalian di lapangan dan evaluasi sistem."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-k3
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan disesuaikan dengan konteks organisasi dan hasil analisis awal."
+    variant: default
+    items:
+      - category: "Konteks dan kepemimpinan"
+        title: "Menetapkan arah sistem"
+        description: "Meninjau konteks, pihak berkepentingan, kebijakan, tanggung jawab, dan ruang lingkup SMK3."
+        points:
+          - "Konteks dan ruang lingkup"
+          - "Kebijakan, peran, dan tanggung jawab"
+      - category: "Identifikasi bahaya"
+        title: "Mengenali sumber risiko"
+        description: "Menilai bahaya dari aktivitas, tempat kerja, pekerja, kontraktor, perubahan, dan keadaan darurat."
+        points:
+          - "Aktivitas rutin dan nonrutin"
+          - "Bahaya dan peluang peningkatan"
+      - category: "Penilaian risiko"
+        title: "Menentukan prioritas"
+        description: "Menetapkan kriteria penilaian, tingkat risiko, dan prioritas tindakan berdasarkan kondisi organisasi."
+        points:
+          - "Metode penilaian risiko"
+          - "Prioritas tindakan pengendalian"
+      - category: "Pengendalian operasional"
+        title: "Mengendalikan pekerjaan"
+        description: "Menentukan pengendalian, prosedur, kompetensi, pengadaan, kontraktor, dan pengelolaan perubahan."
+        points:
+          - "Hierarki pengendalian risiko"
+          - "Pengendalian proses dan kontraktor"
+      - category: "Partisipasi pekerja"
+        title: "Membangun keterlibatan"
+        description: "Mendukung konsultasi, komunikasi, kesadaran, pelaporan, dan partisipasi pekerja dalam K3."
+        points:
+          - "Konsultasi dan komunikasi"
+          - "Kompetensi dan partisipasi"
+      - category: "Evaluasi dan peningkatan"
+        title: "Menilai efektivitas sistem"
+        description: "Mendukung pemantauan, investigasi insiden, audit internal, tinjauan manajemen, dan tindakan koreksi."
+        points:
+          - "Evaluasi kinerja dan kepatuhan"
+          - "Audit, tinjauan, dan perbaikan"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iso-45001
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan ruang lingkup"
+        description: "Memahami aktivitas, lokasi, jumlah dan karakteristik pekerja, proses, serta tujuan organisasi."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau sistem yang berjalan terhadap persyaratan ISO 45001 dan kebutuhan organisasi."
+      - title: "Identifikasi bahaya dan risiko"
+        description: "Mendampingi pemetaan bahaya, penilaian risiko, kewajiban yang relevan, dan prioritas pengendalian."
+      - title: "Perancangan sistem"
+        description: "Menyusun atau menyesuaikan kebijakan, sasaran, peran, proses, pengendalian, dan dokumentasi."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung kompetensi, komunikasi, konsultasi, partisipasi pekerja, dan pelaksanaan pengendalian."
+      - title: "Evaluasi dan perbaikan"
+        description: "Mendampingi pemantauan, investigasi, audit internal, tinjauan manajemen, dan tindak lanjut."
+      - title: "Persiapan audit independen"
+        description: "Membantu organisasi meninjau kesiapan sebelum audit oleh lembaga sertifikasi independen bila memilih sertifikasi."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-45001
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO 45001?"
+        answer: "ISO 45001 adalah standar internasional untuk Sistem Manajemen Keselamatan dan Kesehatan Kerja. Standar ini membantu organisasi mengelola bahaya dan risiko pekerjaan, mencegah cedera serta gangguan kesehatan akibat kerja, dan meningkatkan kinerja K3."
+      - question: "Edisi ISO 45001 apa yang menjadi acuan saat ini?"
+        answer: "Acuan terbit saat ini adalah ISO 45001:2018 dengan Amendment 1:2024 tentang perubahan iklim. Revisi berikutnya masih dalam pengembangan dan belum menggantikan edisi terbit."
+      - question: "Apa perbedaan ISO 45001 dan SMK3 PP 50 Tahun 2012?"
+        answer: "ISO 45001 merupakan standar internasional, sedangkan SMK3 PP 50 Tahun 2012 merupakan kerangka penerapan SMK3 berdasarkan peraturan Indonesia. Tujuannya sejalan, tetapi persyaratan dan mekanisme penilaiannya tidak identik."
+      - question: "Apakah ISO 45001 menggantikan kewajiban K3 di Indonesia?"
+        answer: "Tidak. Penerapan ISO 45001 tidak menghapus kewajiban berdasarkan peraturan K3 yang berlaku. Organisasi tetap perlu mengidentifikasi ketentuan yang berlaku untuk kegiatan dan tempat kerjanya."
+      - question: "Apakah semua sektor dapat menerapkan ISO 45001?"
+        answer: "Ya. Organisasi dari berbagai ukuran dan sektor dapat menerapkan ISO 45001. Ruang lingkup sistem ditentukan berdasarkan aktivitas, lokasi, pekerja, kontraktor, bahaya, dan risiko yang relevan."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 45001?"
+        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Audit dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi independen."
+      - question: "Apakah sertifikasi ISO 45001 dijamin setelah pendampingan?"
+        answer: "Tidak. PEI Sinergi membantu organisasi membangun dan mengevaluasi sistem. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
