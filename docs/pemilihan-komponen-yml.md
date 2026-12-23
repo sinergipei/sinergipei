@@ -13,7 +13,7 @@ Tanggal: 22 Desember 2026
 
 - Tiap blok tingkat halaman dalam `pages`, `services`, `trainings`, `schedules`, dan `articles` menyebut **`type` dan `component`**. `type` menjelaskan isi/semantik; `component` memilih tampilan Astro.
 - Daftar pasangan yang diizinkan berada di `src/content/block-components.ts`. Skema Zod (`src/content.config.ts`) dan renderer harus menolak pasangan yang tidak terdaftar. Renderer harus melempar galat yang menyebut file dan ID blok bila komponen tidak tersedia; jangan diam-diam menghilangkan blok.
-- `hero` selalu `component: shared-hero` agar tinggi dan lebar konsisten di semua halaman. Komponen ini sudah ada di `src/components/SharedHero.astro`.
+- `hero` memilih komposisi melalui `component`: `shared-hero`, `split-hero`, `editorial-hero`, atau `visual-hero`. Semua variant memakai kontrak data yang sama dan slot media opsional dari `HeroMedia.astro`; gambar kosong atau gagal dimuat tetap menampilkan fallback tanpa merusak layout.
 - `layout`/`variant` boleh mengatur susunan di dalam komponen yang sama, tetapi tidak boleh bertentangan dengan pasangan `type`/`component` yang diizinkan.
 - Tidak ada blok paragraf polos. Teks editorial diurutkan dalam komponen visual terstruktur. Jika tautan perlu berada di tengah paragraf, gunakan `linked-paragraph` dengan `segments` yang memuat setidaknya satu `href`; skema menolak `RichParagraph` tanpa tautan.
 
@@ -21,7 +21,7 @@ Pasangan yang saat ini terdaftar di `src/content/block-components.ts`:
 
 | `type` | `component` yang diizinkan | Catatan |
 | --- | --- | --- |
-| `hero` | `shared-hero` | Hero bersama seluruh halaman. |
+| `hero` | `shared-hero`, `split-hero`, `editorial-hero`, `visual-hero` | Pilih komposisi hero; seluruh variant mendukung image opsional dan fallback visual. |
 | `bento` | `bento-grid`, `bento-2x2-featured`, `bento-2x2-editorial`, `bento-2x2-alternating` | Grid umum tetap untuk konten lama. Komponen 2×2 wajib menerima empat item; pilih varian sesuai komposisi visual. |
 | `benefits` | `benefit-cards` | Kartu manfaat; varian melalui `variant`. |
 | `scope` | `scope-cards` | Cakupan pendampingan; varian melalui `variant`. |
