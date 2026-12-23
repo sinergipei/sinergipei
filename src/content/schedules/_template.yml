@@ -58,12 +58,6 @@ blocks:
     id: ringkasan
     title: Ringkasan jadwal
     items: []
-  - type: content-section
-    component: editorial-section
-    id: persiapan
-    layout: editorial
-    title: Persiapan peserta
-    content: []
   - type: faq
     component: faq-accordion
     id: pertanyaan

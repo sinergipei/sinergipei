@@ -6,8 +6,8 @@ export function selectFooterServices(entries, relatedIds = [], limit = 6) {
     && data.id > 0
     && typeof data.path === 'string'
     && data.path.startsWith('/services/')
-    && typeof data.title === 'string'
-    && data.title.length > 0
+    && typeof data.blocks?.find((block) => block.type === 'hero')?.title === 'string'
+    && data.blocks.find((block) => block.type === 'hero').title.length > 0
   );
 
   const byId = new Map(published.map((entry) => [entry.data.id, entry]));

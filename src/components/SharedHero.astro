@@ -15,6 +15,7 @@ export interface HeroBlock {
   titleAccent?: string | null;
   description: string;
   image?: { src: string | null; alt: string | null } | null;
+  art?: { label: string; title: string }[];
   primaryAction?: HeroAction | null;
   secondaryAction?: HeroAction | null;
 }
@@ -42,7 +43,7 @@ const image = block.image?.src ? block.image : null;
     />
   )}
   <div class="shared-hero__veil" aria-hidden="true"></div>
-  <div class="shared-hero__inner">
+  <div class:list={['shared-hero__inner', block.art?.length === 3 && 'shared-hero__inner--art']}>
     <div class="shared-hero__copy">
       {block.eyebrow && <p class="shared-hero__eyebrow">{block.eyebrow}</p>}
       <h1 id={headingId} class="shared-hero__title">{block.title}{block.titleAccent && <> <em>{block.titleAccent}</em></>}</h1>
@@ -54,6 +55,17 @@ const image = block.image?.src ? block.image : null;
         </div>
       )}
     </div>
+    {block.art?.length === 3 && (
+      <div class="shared-hero__art">
+        {block.art.map((item, index) => (
+          <div class:list={['shared-hero__art-card', `shared-hero__art-card--${index + 1}`]}>
+            <span class="shared-hero__art-label">{item.label}</span>
+            <span class="shared-hero__art-title">{item.title}</span>
+            <span class="shared-hero__art-orb" aria-hidden="true"></span>
+          </div>
+        ))}
+      </div>
+    )}
   </div>
 </section>
 
@@ -105,6 +117,16 @@ const image = block.image?.src ? block.image : null;
   }
 
   .shared-hero__copy { max-width: 46rem; }
+  .shared-hero__inner--art { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(2rem, 5vw, 6rem); }
+  .shared-hero__inner--art .shared-hero__copy { max-width: 38rem; }
+  .shared-hero__inner--art .shared-hero__title { font-size: clamp(3.4rem, 6vw, 6.7rem); line-height: .94; letter-spacing: -.07em; }
+  .shared-hero__art { display: grid; min-height: 34rem; grid-template-columns: 1.05fr .95fr; grid-template-rows: 1fr .72fr; gap: .85rem; transform: rotate(2deg); filter: drop-shadow(0 24px 38px rgb(16 44 71 / .2)); }
+  .shared-hero__art-card { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; padding: clamp(1.2rem, 2.5vw, 2rem); border-radius: 1.15rem; background: #b5d5e9; color: #102c47; }
+  .shared-hero__art-card--1 { grid-row: span 2; background: #102c47; color: white; }
+  .shared-hero__art-card--3 { background: #d84c19; color: white; }
+  .shared-hero__art-label { position: relative; z-index: 1; font-size: .7rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  .shared-hero__art-title { position: relative; z-index: 1; max-width: 10ch; margin-top: auto; font-size: clamp(1.6rem, 2.7vw, 3.1rem); font-weight: 780; line-height: 1; letter-spacing: -.055em; }
+  .shared-hero__art-orb { position: absolute; right: -2rem; bottom: -2rem; width: 11rem; aspect-ratio: 1; border: 1px solid currentColor; border-radius: 50%; opacity: .23; box-shadow: 0 0 0 1.5rem transparent, 0 0 0 1.6rem currentColor, 0 0 0 3rem transparent, 0 0 0 3.1rem currentColor; }
   .shared-hero__eyebrow {
     display: inline-flex;
     align-items: center;
@@ -188,6 +210,9 @@ const image = block.image?.src ? block.image : null;
   @media (max-width: 767px) {
     .shared-hero { min-height: 34rem; }
     .shared-hero__inner { padding-block: 4rem; }
+    .shared-hero__inner--art { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+    .shared-hero__inner--art .shared-hero__title { font-size: clamp(3.2rem, 12vw, 5rem); }
+    .shared-hero__art { display: none; }
     .shared-hero__veil { background: linear-gradient(90deg, #fff3e6fa 0%, #fff3e6e8 68%, #fff3e6b8 100%); }
     .shared-hero__title { max-width: 22ch; }
   }

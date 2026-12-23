@@ -36,6 +36,7 @@ interface FooterProps {
 
 interface Props {
   title: string;
+  siteName?: string;
   description: string;
   canonicalPath: string;
   lang?: string;
@@ -45,10 +46,12 @@ interface Props {
   footer: FooterProps;
   graph?: Record<string, unknown> | null;
   noindex?: boolean;
+  visualTheme?: 'service-blue';
 }
 
 const {
   title,
+  siteName,
   description,
   canonicalPath,
   lang = 'id',
@@ -58,29 +61,31 @@ const {
   footer,
   graph = null,
   noindex = false,
+  visualTheme,
 } = Astro.props;
 
 const canonical = new URL(canonicalPath, Astro.site).href;
+const documentTitle = siteName && title !== siteName ? `${title} | ${siteName}` : title;
 ---
 <!doctype html>
 <html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
+    <title>{documentTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={documentTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
+    <meta name="twitter:title" content={documentTitle} />
     <meta name="twitter:description" content={description} />
     {noindex && <meta name="robots" content="noindex,nofollow" />}
     {graph && <StructuredData graph={graph} />}
   </head>
-  <body>
+  <body class:list={[visualTheme && `theme-${visualTheme}`]}>
     <a class="skip-link" href="#main-content">{skipToContentLabel}</a>
     <header class="site-header">
       <div class="layout-container site-header__inner" data-size="wide">

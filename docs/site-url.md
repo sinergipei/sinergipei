@@ -25,8 +25,8 @@ Saat domain produksi ditetapkan, gunakan `www` sebagai canonical pada semua meta
 Contoh perintah lokal:
 
 ```sh
-SITE_URL=http://konsultan-iso.lan npm run dev -- --host
-SITE_URL=http://konsultan-iso.lan npm run build
+SITE_URL=http://sinergipei.lan npm run dev -- --host
+SITE_URL=http://sinergipei.lan npm run build
 SITE_URL=https://www.domain-produksi-yang-sudah-ditetapkan.example npm run build
 ```
 

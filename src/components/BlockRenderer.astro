@@ -8,6 +8,9 @@ import ScopeCards from './ScopeCards.astro';
 import ProblemSection from './ProblemSection.astro';
 import CTA from './CTA.astro';
 import RichParagraph from './RichParagraph.astro';
+import AudienceMosaic from './AudienceMosaic.astro';
+import DeliverablesPanel from './DeliverablesPanel.astro';
+import StandardOverview from './StandardOverview.astro';
 
 export interface ListingCardItem {
   id: number;
@@ -23,6 +26,7 @@ export interface ListingCardItem {
 export interface Props {
   blocks: Record<string, any>[];
   detailActionLabel: string;
+  contentSources?: { standard?: { code: string; edition?: string | null }; audience?: string[]; deliverables?: string[] };
   collections?: {
     services?: ListingCardItem[];
     trainings?: ListingCardItem[];
@@ -31,8 +35,16 @@ export interface Props {
   };
 }
 
-const { blocks, detailActionLabel, collections = {} } = Astro.props;
+const { blocks, detailActionLabel, collections = {}, contentSources = {} } = Astro.props;
 const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
+for (const block of renderableBlocks) {
+  if (block.type === 'content-section' && block.source === 'standard' && !contentSources.standard?.code) {
+    throw new Error(`Blok ${block.id} memerlukan sumber standard yang tidak kosong.`);
+  }
+  if (block.type === 'content-section' && (block.source === 'audience' || block.source === 'deliverables') && !contentSources[block.source]?.length) {
+    throw new Error(`Blok ${block.id} memerlukan sumber ${block.source} yang tidak kosong.`);
+  }
+}
 ---
 
 {renderableBlocks.map((block) => {
@@ -54,7 +66,7 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
               {block.description && <p class="block-description">{block.description}</p>}
             </header>
             {Array.isArray(block.items) && block.items.length > 0 && (
-              <div class="bento-grid">
+              <div class:list={['bento-grid', block.component !== 'bento-grid' && `bento-grid--${block.component.replace('bento-2x2-', '2x2-')}`]}>
                 {block.items.map((item: any, index: number) => (
                   <article
                     class:list={[
@@ -79,9 +91,9 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
           </div>
         )}
 
-        {block.type === 'paragraph' && (
-          <div class="block-paragraph">
-            <RichParagraph text={block.text} segments={block.segments} />
+        {block.type === 'linked-paragraph' && (
+          <div class="block-linked-paragraph">
+            <RichParagraph segments={block.segments} />
           </div>
         )}
 
@@ -142,15 +154,27 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
           </div>
         )}
 
-        {block.type === 'content-section' && (
+        {block.type === 'content-section' && block.component === 'editorial-section' && (
           <div class:list={['block-editorial', `block-editorial--${block.component}`]}>
             {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
             {Array.isArray(block.content) && block.content.length > 0 && (
               <div class="block-editorial__body">
-                {block.content.map((item: any) => item.type === 'paragraph' && <RichParagraph text={item.text} segments={item.segments} />)}
+                {block.content.map((item: any) => <RichParagraph segments={item.segments} />)}
               </div>
             )}
           </div>
+        )}
+
+        {block.type === 'content-section' && block.component === 'standard-overview' && (
+          <StandardOverview title={block.title} titleId={titleId} intro={block.intro} standard={contentSources.standard!} facts={block.facts} />
+        )}
+
+        {block.type === 'content-section' && block.component === 'audience-mosaic' && (
+          <AudienceMosaic title={block.title} titleId={titleId} intro={block.intro} items={contentSources.audience!} />
+        )}
+
+        {block.type === 'content-section' && block.component === 'deliverables-panel' && (
+          <DeliverablesPanel title={block.title} titleId={titleId} intro={block.intro} items={contentSources.deliverables!} />
         )}
 
         {block.type === 'howto' && (
@@ -302,6 +326,23 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
   .bento-grid__item--wide {
     grid-column: span 2;
   }
+
+  .bento-grid--2x2-featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento-grid--2x2-featured .bento-grid__item:first-child { grid-row: span 2; min-height: 24rem; background: var(--brand-contrast-deep, #0b355b); border-color: var(--brand-contrast-deep, #0b355b); color: #fff; }
+  .bento-grid--2x2-featured .bento-grid__item:first-child :is(.bento-grid__title, .bento-grid__description) { color: #fff; }
+  .bento-grid--2x2-featured .bento-grid__item:first-child .bento-grid__eyebrow { color: var(--brand-orange-container, #ffedd5); }
+
+  .bento-grid--2x2-editorial { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; border-top: 2px solid var(--brand-contrast-deep, #0b355b); }
+  .bento-grid--2x2-editorial .bento-grid__item { padding: 1.5rem 0; border: 0; border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9); border-radius: 0; background: transparent; box-shadow: none; }
+  .bento-grid--2x2-editorial .bento-grid__item--wide { grid-column: auto; }
+
+  .bento-grid--2x2-alternating { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento-grid--2x2-alternating .bento-grid__item:nth-child(1) { background: var(--brand-contrast-deep, #0b355b); border-color: var(--brand-contrast-deep, #0b355b); color: #fff; }
+  .bento-grid--2x2-alternating .bento-grid__item:nth-child(1) :is(.bento-grid__title, .bento-grid__description) { color: #fff; }
+  .bento-grid--2x2-alternating .bento-grid__item:nth-child(2) { transform: translateY(1.5rem); }
+  .bento-grid--2x2-alternating .bento-grid__item:nth-child(3) { transform: translateY(-1.5rem); background: var(--brand-orange-container, #ffedd5); }
+  .bento-grid--2x2-alternating .bento-grid__item:nth-child(4) { background: var(--brand-orange, #c2410c); border-color: var(--brand-orange, #c2410c); color: #fff; }
+  .bento-grid--2x2-alternating .bento-grid__item:nth-child(4) :is(.bento-grid__title, .bento-grid__description) { color: #fff; }
 
   .bento-grid__item--tall {
     grid-row: span 2;
@@ -460,6 +501,7 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
     .bento-grid__item--wide {
       grid-column: span 2;
     }
+    .bento-grid--2x2-featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 
   @media (max-width: 639px) {
@@ -472,5 +514,11 @@ const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
       grid-column: auto;
       grid-row: auto;
     }
+    .bento-grid--2x2-featured,
+    .bento-grid--2x2-editorial,
+    .bento-grid--2x2-alternating { grid-template-columns: minmax(0, 1fr); }
+    .bento-grid--2x2-featured .bento-grid__item:first-child { grid-row: auto; min-height: 16rem; }
+    .bento-grid--2x2-alternating .bento-grid__item:nth-child(2),
+    .bento-grid--2x2-alternating .bento-grid__item:nth-child(3) { transform: none; }
   }
 </style>

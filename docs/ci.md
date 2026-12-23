@@ -10,7 +10,7 @@ Workflow CI berada di `.github/workflows/ci.yml`.
 
 ## Pemeriksaan yang dijalankan
 
-Job `Validate, test, and build` berjalan di Ubuntu dengan Node.js 22.23.4 (sesuai batas minimum di `package.json`). Workflow menetapkan `SITE_URL=http://konsultan-iso.lan` pada level job agar konfigurasi Astro memiliki origin ketika dijalankan di runner CI.\n\nPemeriksaan terakhir pada commit `38b97f6` (run #3) berstatus **success**; seluruh langkah validasi, test, dan build selesai tanpa kegagalan.\n\nLangkah yang dijalankan:
+Job `Validate, test, and build` berjalan di Ubuntu dengan Node.js 22.23.4 (sesuai batas minimum di `package.json`). Workflow menetapkan `SITE_URL=http://sinergipei.lan` pada level job agar konfigurasi Astro memiliki origin ketika dijalankan di runner CI.\n\nPemeriksaan terakhir pada commit `38b97f6` (run #3) berstatus **success**; seluruh langkah validasi, test, dan build selesai tanpa kegagalan.\n\nLangkah yang dijalankan:
 
 1. `npm ci` — memasang dependency secara deterministik dari `package-lock.json`.
 2. `npm run check` — menjalankan validasi ID konten, `astro sync`, dan pemeriksaan TypeScript.

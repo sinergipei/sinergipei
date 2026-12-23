@@ -50,12 +50,6 @@ blocks:
     primaryAction:
       label: "[Label ajakan konsultasi]"
       href: null
-  - type: content-section
-    component: editorial-section
-    id: ruang-lingkup
-    layout: editorial
-    title: "Ruang lingkup layanan"
-    content: []
   - type: howto
     component: numbered-steps
     id: tahapan

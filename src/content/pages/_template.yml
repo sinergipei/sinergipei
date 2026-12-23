@@ -30,12 +30,6 @@ blocks:
     primaryAction:
       label: "[Label tindakan utama halaman]"
       href: null
-  - type: content-section
-    component: editorial-section
-    id: isi-utama
-    layout: editorial
-    title: "[Judul bagian utama]"
-    content: []
   - type: cta
     component: call-to-action
     id: tindakan

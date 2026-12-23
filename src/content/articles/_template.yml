@@ -41,14 +41,6 @@ blocks:
     primaryAction:
       label: "[Label tindakan terkait artikel, jika diperlukan]"
       href: null
-  - type: content-section
-    component: editorial-section
-    id: pembahasan
-    layout: editorial
-    title: "[Judul bagian utama]"
-    content:
-      - type: paragraph
-        text: "[Paragraf utama]"
   - type: faq
     component: faq-accordion
     id: pertanyaan

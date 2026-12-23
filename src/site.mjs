@@ -25,6 +25,7 @@ if (document.errors.length) throw new Error(`src/content/site.yml: ${document.er
 const data = document.toJS();
 if (typeof data?.legalName !== 'string' || !data.legalName.trim()) throw new Error('site.yml: legalName wajib diisi.');
 if (typeof data?.brandName !== 'string' || !data.brandName.trim()) throw new Error('site.yml: brandName wajib diisi.');
+if (typeof data?.siteName !== 'string' || !data.siteName.trim()) throw new Error('site.yml: siteName wajib diisi.');
 if (typeof data?.language !== 'string' || !data.language.trim()) throw new Error('site.yml: language wajib diisi.');
 if (!/^\+[1-9]\d{7,14}$/.test(data?.contact?.phoneE164)) throw new Error('site.yml: contact.phoneE164 tidak valid.');
 if (data.contact.phoneHref !== `tel:${data.contact.phoneE164}`) throw new Error('site.yml: phoneHref tidak cocok dengan phoneE164.');

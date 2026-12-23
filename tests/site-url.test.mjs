@@ -3,8 +3,8 @@ import test from 'node:test';
 import { resolveSiteUrl } from '../scripts/site-url.mjs';
 
 test('SITE_URL overrides platform URLs and accepts local .lan', () => {
-  assert.equal(resolveSiteUrl({ SITE_URL: 'http://konsultan-iso.lan', VERCEL_ENV: 'preview', VERCEL_URL: 'preview.vercel.app' }), 'http://konsultan-iso.lan');
-  assert.equal(resolveSiteUrl({ SITE_URL: 'https://konsultan-iso.lan/' }), 'https://konsultan-iso.lan');
+  assert.equal(resolveSiteUrl({ SITE_URL: 'http://sinergipei.lan', VERCEL_ENV: 'preview', VERCEL_URL: 'preview.vercel.app' }), 'http://sinergipei.lan');
+  assert.equal(resolveSiteUrl({ SITE_URL: 'https://sinergipei.lan/' }), 'https://sinergipei.lan');
 });
 
 test('Vercel preview uses the preview deployment origin', () => {

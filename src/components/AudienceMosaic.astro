@@ -1,0 +1,75 @@
+---
+interface Props {
+  title: string;
+  titleId: string;
+  intro: string;
+  items: string[];
+}
+
+const { title, titleId, intro, items } = Astro.props;
+---
+
+<div class="audience-mosaic">
+  <div class="audience-mosaic__lead">
+    <h2 id={titleId} class="block-title audience-mosaic__title">{title}</h2>
+    <p class="audience-mosaic__intro">{intro}</p>
+  </div>
+  <ul class="audience-mosaic__list">
+    {items.map((item, index) => (
+      <li class="audience-mosaic__item">
+        <span class="audience-mosaic__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+        <span class="audience-mosaic__text">{item}</span>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .audience-mosaic {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    align-items: start;
+    gap: clamp(2rem, 7vw, 7rem);
+  }
+  .audience-mosaic__lead { max-width: 40rem; }
+  .audience-mosaic__title { margin: 0; }
+  .audience-mosaic__intro {
+    max-width: 42ch;
+    margin: 1.5rem 0 0;
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: clamp(1rem, 1.45vw, 1.18rem);
+    line-height: 1.7;
+  }
+  .audience-mosaic__list {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 2px solid var(--brand-contrast-deep);
+  }
+  .audience-mosaic__item {
+    display: grid;
+    grid-template-columns: 3rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: 1rem;
+    padding: 1.3rem 0;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  }
+  .audience-mosaic__number {
+    color: var(--brand-orange-deep);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+    font-variant-numeric: tabular-nums;
+  }
+  .audience-mosaic__text {
+    color: var(--md-sys-color-on-surface);
+    font-size: clamp(1.1rem, 1.8vw, 1.45rem);
+    font-weight: 650;
+    line-height: 1.35;
+  }
+  @media (max-width: 767px) {
+    .audience-mosaic { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .audience-mosaic__item { grid-template-columns: 2.5rem minmax(0, 1fr); padding-block: 1.1rem; }
+  }
+</style>

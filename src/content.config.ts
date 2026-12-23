@@ -57,26 +57,23 @@ const paragraphSegment = z.strictObject({
   href: z.string().min(1).optional(),
 });
 
-const paragraphContent = z.strictObject({
-  type: z.literal('paragraph'),
-  text: z.string().min(1).optional(),
-  segments: z.array(paragraphSegment).min(1).optional(),
-}).superRefine((value, ctx) => {
-  if (!value.text && !value.segments?.length) {
-    ctx.addIssue({ code: 'custom', message: 'Paragraf harus memiliki text atau segments.' });
+const linkedSegments = z.array(paragraphSegment).min(1).superRefine((segments, ctx) => {
+  if (!segments.some((segment) => segment.href)) {
+    ctx.addIssue({ code: 'custom', message: 'RichParagraph hanya untuk paragraf yang memiliki tautan.' });
   }
-  for (const [index, segment] of (value.segments ?? []).entries()) {
+  for (const [index, segment] of segments.entries()) {
     if (segment.href && !/^(\/|https:\/\/|mailto:|tel:)/.test(segment.href)) {
-      ctx.addIssue({
-        code: 'custom',
-        message: 'Tautan paragraf harus berupa path internal absolut atau URL https/mailto/tel.',
-        path: ['segments', index, 'href'],
-      });
+      ctx.addIssue({ code: 'custom', message: 'Tautan paragraf harus berupa path internal absolut atau URL https/mailto/tel.', path: [index, 'href'] });
     }
   }
 });
 
-const contentItem = z.discriminatedUnion('type', [paragraphContent]);
+const linkedParagraphContent = z.strictObject({
+  type: z.literal('linked-paragraph'),
+  segments: linkedSegments,
+});
+
+const contentItem = linkedParagraphContent;
 
 const faqItem = z.strictObject({
   question: z.string().min(1),
@@ -112,15 +109,10 @@ const blockBase = {
 };
 
 const paragraphBlock = z.strictObject({
-  type: z.literal('paragraph'),
+  type: z.literal('linked-paragraph'),
   component: z.literal('rich-paragraph'),
   ...blockBase,
-  text: z.string().min(1).optional(),
-  segments: z.array(paragraphSegment).min(1).optional(),
-}).superRefine((value, ctx) => {
-  if (!value.text && !value.segments?.length) {
-    ctx.addIssue({ code: 'custom', message: 'Paragraf harus memiliki text atau segments.' });
-  }
+  segments: linkedSegments,
 });
 
 
@@ -133,18 +125,26 @@ const heroBlock = z.strictObject({
   titleAccent: z.string().min(1).nullable().optional(),
   description: z.string().min(1),
   image: imageValue.optional(),
+  art: z.array(z.strictObject({
+    label: z.string().min(1),
+    title: z.string().min(1),
+  })).length(3).optional(),
   primaryAction: actionValue.optional(),
   secondaryAction: actionValue.optional(),
 });
 
 const bentoBlock = z.strictObject({
   type: z.literal('bento'),
-  component: z.literal('bento-grid'),
+  component: z.enum(['bento-grid', 'bento-2x2-featured', 'bento-2x2-editorial', 'bento-2x2-alternating']),
   ...blockBase,
   eyebrow: z.string().min(1).nullable().optional(),
   title: z.string().min(1).optional(),
   description: z.string().min(1).nullable().optional(),
   items: z.array(bentoItem).default([]),
+}).superRefine((block, ctx) => {
+  if (block.component.startsWith('bento-2x2-') && block.items.length !== 4) {
+    ctx.addIssue({ code: 'custom', message: `${block.component} memerlukan tepat empat item.`, path: ['items'] });
+  }
 });
 
 const benefitsBlock = z.strictObject({
@@ -189,11 +189,37 @@ const listingBlock = z.strictObject({
 
 const contentSectionBlock = z.strictObject({
   type: z.literal('content-section'),
-  component: z.enum(['editorial-section', 'feature-list']),
+  component: z.enum(['editorial-section', 'standard-overview', 'audience-mosaic', 'deliverables-panel']),
   ...blockBase,
   layout: z.string().min(1).optional(),
   title: z.string().min(1).optional(),
+  intro: z.string().min(1).optional(),
+  source: z.enum(['standard', 'audience', 'deliverables']).optional(),
+  facts: z.array(z.strictObject({
+    id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+    label: z.string().min(1),
+    text: z.string().min(1),
+  })).min(2).optional(),
   content: z.array(contentItem).default([]),
+}).superRefine((block, ctx) => {
+  const expectedSource = block.component === 'standard-overview' ? 'standard'
+    : block.component === 'audience-mosaic' ? 'audience'
+    : block.component === 'deliverables-panel' ? 'deliverables' : undefined;
+  if (block.source !== expectedSource) {
+    ctx.addIssue({ code: 'custom', message: `Komponen ${block.component} memerlukan source ${expectedSource ?? 'kosong'}.`, path: ['source'] });
+  }
+  if (expectedSource && (!block.title || !block.intro || block.content.length)) {
+    ctx.addIssue({ code: 'custom', message: 'Komponen visual memerlukan title dan intro tanpa content duplikat.' });
+  }
+  if (block.component === 'standard-overview' && !block.facts?.length) {
+    ctx.addIssue({ code: 'custom', message: 'StandardOverview memerlukan facts.' });
+  }
+  if (block.component !== 'standard-overview' && block.facts) {
+    ctx.addIssue({ code: 'custom', message: 'Facts hanya untuk StandardOverview.' });
+  }
+  if (block.component === 'editorial-section' && (!block.content.length || block.intro)) {
+    ctx.addIssue({ code: 'custom', message: 'EditorialSection hanya menerima content bertautan.' });
+  }
 });
 
 const howtoBlock = z.strictObject({

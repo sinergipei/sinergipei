@@ -18,6 +18,8 @@ Tanggal: 22 Desember 2026
 - Lebar section selalu 100% viewport. Lebar kotak konten memakai token `--layout-wide: 85rem` (1360px), termasuk gutter `2rem` per sisi di desktop, `1.5rem` di tablet, dan `1rem` di ponsel. Lebar ruang dalam maksimum pada desktop adalah 1296px.
 - Tinggi minimum hero adalah `44rem` di layar lebar dan `34rem` di bawah 768px. Konten yang lebih panjang boleh memperbesar tinggi agar teks dan tombol tidak terpotong. Target editorialnya adalah menjaga panjang judul/deskripsi sehingga semua hero normal tampak setinggi sama.
 - Hero memakai satu H1, gambar opsional, lapisan kontras untuk keterbacaan, dan maksimal dua aksi. Tanpa gambar, ukuran section tetap sama.
+- Bila `art` berisi tepat tiga kartu berlabel, `SharedHero` menampilkan ilustrasi sistem berbasis HTML di samping isi hero. Teks kartu tetap berasal dari YAML. Opsi ini dipakai pada detail ISO 9001 untuk mengikuti komposisi `public/design/rancangan-beranda-03.html` tanpa membuat hero khusus koleksi; tinggi minimum dan lebar kontainer tetap sama.
+- Pada ponsel, kartu art disembunyikan agar isi dan aksi tetap berada dalam format hero minimum 34rem yang sama dengan halaman lain.
 - Tidak ada slider, marquee, panel harga, jadwal, atau variasi tinggi per jenis halaman di dalam hero. Informasi spesifik jenis halaman dirender dalam blok setelah hero.
 - Gambar hero yang dipakai lewat path YAML disiapkan sebagai WebP `1536 × 900` sesuai `docs/IMAGE-ASSET-PIPELINE.md` dan harus punya alt yang sesuai isi visual (atau kosong jika dekoratif).
 

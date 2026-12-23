@@ -51,12 +51,6 @@ blocks:
     id: ringkasan
     title: Ringkasan program
     items: []
-  - type: content-section
-    component: feature-list
-    id: materi
-    layout: feature-list
-    title: Materi pelatihan
-    content: []
   - type: schedule-list
     component: schedule-list
     id: jadwal

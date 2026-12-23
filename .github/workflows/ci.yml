@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      SITE_URL: http://konsultan-iso.lan
+      SITE_URL: http://sinergipei.lan
 
     steps:
       - name: Checkout repository

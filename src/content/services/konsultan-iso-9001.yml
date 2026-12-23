@@ -5,10 +5,10 @@ slug: konsultan-iso-9001
 path: /services/konsultan-iso-9001/
 lang: id
 translationKey: service-konsultan-iso-9001
-title: "Konsultan ISO 9001:2026 | PEI Sinergi"
+title: "Konsultan ISO 9001:2026"
 intro: "PEI Sinergi mendampingi organisasi memahami, merancang, menerapkan, dan mengevaluasi Sistem Manajemen Mutu berdasarkan ISO 9001:2026."
 description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Mutu ISO 9001:2026."
-metaDescription: "Konsultan ISO 9001:2026 untuk pendampingan Sistem Manajemen Mutu, dokumentasi, penerapan proses, audit internal, dan persiapan audit sertifikasi."
+metaDescription: "Konsultan ISO 9001 adalah pendampingan penerapan Sistem Manajemen Mutu ISO 9001:2026, dari analisis kesenjangan hingga audit internal dan persiapan audit independen."
 excerpt: "Pendampingan penerapan Sistem Manajemen Mutu ISO 9001:2026 agar proses organisasi lebih konsisten, terukur, dan berorientasi pada kepuasan pelanggan."
 serviceType: konsultansi sistem manajemen mutu
 standard:
@@ -91,8 +91,15 @@ blocks:
     eyebrow: "Sistem Manajemen Mutu • Edisi 2026"
     title: "Konsultan ISO 9001"
     titleAccent: null
-    description: "Bangun proses kerja yang konsisten dan berorientasi pada pelanggan melalui pendampingan penerapan Sistem Manajemen Mutu ISO 9001:2026."
+    description: "Konsultan ISO 9001 adalah layanan pendampingan untuk membangun, menerapkan, dan mengevaluasi Sistem Manajemen Mutu (SMM) sesuai ISO 9001:2026, dengan lingkup yang dapat mencakup analisis kesenjangan, pemetaan proses, dokumentasi, audit internal, perbaikan, transisi dari ISO 9001:2015, serta persiapan audit oleh lembaga sertifikasi independen bila diperlukan."
     image: null
+    art:
+      - label: "Arah dan sistem"
+        title: "Tujuan menjadi cara kerja."
+      - label: "Orang"
+        title: "Peran yang jelas."
+      - label: "Perbaikan"
+        title: "Bergerak berulang."
     primaryAction:
       label: "Diskusikan kebutuhan organisasi"
       href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%209001"
@@ -132,31 +139,36 @@ blocks:
         title: "Keputusan berbasis evaluasi"
         description: "Data pemantauan, audit, dan tinjauan digunakan untuk menentukan perbaikan."
   - type: content-section
-    component: editorial-section
+    component: standard-overview
     id: mengenal-iso-9001
-    layout: reading
+    layout: wide
     title: "Mengenal ISO 9001:2026"
-    content:
-      - type: paragraph
-        text: "ISO 9001:2026 adalah edisi keenam standar Sistem Manajemen Mutu. Standar ini menyediakan kerangka untuk menetapkan, menerapkan, memelihara, dan meningkatkan sistem manajemen mutu sesuai konteks organisasi."
-      - type: paragraph
-        text: "Edisi 2026 mempertahankan struktur utama sistem manajemen, dengan penjelasan yang diperjelas, perhatian lebih kuat pada kepemimpinan dan budaya mutu, serta kejelasan dalam menangani risiko dan peluang. Penerapannya perlu disesuaikan dengan ukuran, aktivitas, produk, jasa, dan kebutuhan organisasi."
+    intro: "Edisi keenam standar Sistem Manajemen Mutu ini membantu organisasi membangun sistem yang sesuai dengan proses dan kebutuhannya."
+    source: standard
+    facts:
+      - id: kerangka
+        label: "Kerangka sistem"
+        text: "Persyaratan untuk menetapkan, menerapkan, memelihara, dan meningkatkan Sistem Manajemen Mutu."
+      - id: edisi-2026
+        label: "Pembaruan 2026"
+        text: "Struktur utama dipertahankan, dengan penjelasan lebih jelas tentang kepemimpinan, budaya mutu, serta risiko dan peluang."
+      - id: konteks
+        label: "Sesuai organisasi"
+        text: "Penerapan disesuaikan dengan ukuran, aktivitas, produk, jasa, dan kebutuhan organisasi."
   - type: content-section
-    component: editorial-section
+    component: audience-mosaic
     id: target-pengguna
-    layout: reading
+    layout: wide
     title: "Siapa yang dapat menggunakan layanan ini?"
-    content:
-      - type: paragraph
-        text: "Pendampingan dapat disesuaikan untuk organisasi jasa, manufaktur, instansi publik, usaha kecil dan menengah, maupun perusahaan besar. Layanan juga relevan bagi organisasi yang baru membangun Sistem Manajemen Mutu atau sedang meninjau kembali penerapan ISO 9001:2015 menuju edisi 2026."
+    intro: "Pendampingan disesuaikan dengan proses, ukuran, dan kondisi awal organisasi, baik yang baru membangun Sistem Manajemen Mutu maupun yang sedang meninjau penerapan edisi sebelumnya."
+    source: audience
   - type: content-section
-    component: editorial-section
+    component: deliverables-panel
     id: hasil-pendampingan
-    layout: reading
+    layout: wide
     title: "Hasil kerja yang disiapkan bersama"
-    content:
-      - type: paragraph
-        text: "Hasil pendampingan dapat mencakup analisis kesenjangan, rencana penerapan, peta proses, dokumentasi yang diperlukan, catatan evaluasi, serta persiapan audit internal dan tinjauan manajemen. Rincian disesuaikan dengan ruang lingkup dan kondisi organisasi."
+    intro: "Rincian hasil kerja disepakati sesuai ruang lingkup dan kondisi organisasi; setiap dokumen dan catatan disiapkan untuk mendukung penerapan yang nyata."
+    source: deliverables
   - type: scope
     component: scope-cards
     id: ruang-lingkup-pendampingan
@@ -204,7 +216,7 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: grid
+    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan ruang lingkup"
         description: "Memahami konteks organisasi, proses, tujuan, dan kondisi sistem manajemen yang sudah berjalan."

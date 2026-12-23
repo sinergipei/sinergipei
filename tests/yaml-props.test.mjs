@@ -9,8 +9,8 @@ const pageEntries = [
   { data: { id: 2, draft: true, menuKey: 'services', menuLabel: 'Layanan', menuOrder: 2, path: '/services/' } },
 ];
 const serviceEntries = [
-  { data: { id: 3, draft: false, title: 'Pendampingan ISO', path: '/services/pendampingan-iso/' } },
-  { data: { id: 4, draft: true, title: 'Draft', path: '/services/draft/' } },
+  { data: { id: 3, draft: false, title: 'Pendampingan ISO', path: '/services/pendampingan-iso/', blocks: [{ type: 'hero', title: 'Konsultan ISO' }] } },
+  { data: { id: 4, draft: true, title: 'Draft', path: '/services/draft/', blocks: [{ type: 'hero', title: 'Draft' }] } },
 ];
 
 test('footer props come from site.yml and published collection entries', () => {
@@ -20,6 +20,7 @@ test('footer props come from site.yml and published collection entries', () => {
   assert.equal(props.contact.phone, siteIdentity.contact.phone);
   assert.deepEqual(props.pages.map((item) => item.id), [1]);
   assert.deepEqual(props.services.map((item) => item.id), [3]);
+  assert.equal(props.services[0].title, 'Konsultan ISO');
 });
 
 test('navigation includes the services entry and only published service links by default', () => {

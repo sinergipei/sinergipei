@@ -9,7 +9,7 @@
 
 ## Pola yang dipakai
 
-`SiteFooter.astro` hanya merender props. `src/lib/footer-data.mjs` menyiapkan props dari `src/content/site.yml` dan entri koleksi yang diberikan layout. Kalimat identitas berbentuk **“{companyName} {serviceClaimVerb} {service.title}.”** Judul layanan adalah tautan ke `service.path`. Nama perusahaan, telepon/WhatsApp, dan semua label footer berasal dari YAML bersama.
+`SiteFooter.astro` hanya merender props. `src/lib/footer-data.mjs` menyiapkan props dari `src/content/site.yml` dan entri koleksi yang diberikan layout. Kalimat identitas berbentuk **“{companyName} {serviceClaimVerb} {service.title}.”** `service.title` berasal dari judul konten `blocks[0].title` pada hero layanan, sedangkan `title` tingkat atas dipakai untuk page title. Judul layanan adalah tautan ke `service.path`. Nama perusahaan, telepon/WhatsApp, dan semua label footer berasal dari YAML bersama.
 
 Pada halaman detail layanan, layout mengirim `currentServiceId` ke `prepareFooterData`. Pada halaman artikel, pelatihan, atau halaman umum, layout dapat mengirim `relatedServiceIds` dari YAML. Layanan pertama yang valid menjadi isi kalimat; urutannya adalah layanan halaman saat ini, layanan terkait, layanan dengan `footerFeatured: true`, lalu layanan terbit lain menurut `footerOrder` dan judul. Footer juga menampilkan sampai enam tautan layanan yang sama tanpa duplikasi.
 

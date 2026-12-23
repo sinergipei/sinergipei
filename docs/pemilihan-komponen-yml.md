@@ -15,20 +15,20 @@ Tanggal: 22 Desember 2026
 - Daftar pasangan yang diizinkan berada di `src/content/block-components.ts`. Skema Zod (`src/content.config.ts`) dan renderer harus menolak pasangan yang tidak terdaftar. Renderer harus melempar galat yang menyebut file dan ID blok bila komponen tidak tersedia; jangan diam-diam menghilangkan blok.
 - `hero` selalu `component: shared-hero` agar tinggi dan lebar konsisten di semua halaman. Komponen ini sudah ada di `src/components/SharedHero.astro`.
 - `layout`/`variant` boleh mengatur susunan di dalam komponen yang sama, tetapi tidak boleh bertentangan dengan pasangan `type`/`component` yang diizinkan.
-- Item isi sederhana di dalam `content-section`, misalnya `paragraph`, tidak perlu field `component` sendiri karena dirender oleh komponen bagian induknya. Registry `paragraph: rich-paragraph` disediakan untuk pemakaian mandiri di masa mendatang.
+- Tidak ada blok paragraf polos. Teks editorial diurutkan dalam komponen visual terstruktur. Jika tautan perlu berada di tengah paragraf, gunakan `linked-paragraph` dengan `segments` yang memuat setidaknya satu `href`; skema menolak `RichParagraph` tanpa tautan.
 
 Pasangan yang saat ini terdaftar di `src/content/block-components.ts`:
 
 | `type` | `component` yang diizinkan | Catatan |
 | --- | --- | --- |
 | `hero` | `shared-hero` | Hero bersama seluruh halaman. |
-| `bento` | `bento-grid` | Susunan kartu bento. |
+| `bento` | `bento-grid`, `bento-2x2-featured`, `bento-2x2-editorial`, `bento-2x2-alternating` | Grid umum tetap untuk konten lama. Komponen 2×2 wajib menerima empat item; pilih varian sesuai komposisi visual. |
 | `benefits` | `benefit-cards` | Kartu manfaat; varian melalui `variant`. |
 | `scope` | `scope-cards` | Cakupan pendampingan; varian melalui `variant`. |
 | `problems` | `problem-section` | Daftar tantangan; varian split/stacked. |
 | `listing` | `collection-listing` | Daftar entri koleksi terbit. |
-| `content-section` | `editorial-section`, `feature-list` | Bagian konten editorial/daftar fitur. Memuat paragraf sebagai item konten. |
-| `paragraph` | `rich-paragraph` | Paragraf mandiri dengan teks dan segmen tautan. Di dalam `content-section`, paragraf tetap menjadi item konten dan dirender oleh komponen yang sama. |
+| `content-section` | `editorial-section`, `standard-overview`, `audience-mosaic`, `deliverables-panel` | Overview standar memakai fakta visual; audiens dan hasil kerja mengambil daftar dari field layanan melalui `source`. EditorialSection hanya untuk paragraf bertautan. |
+| `linked-paragraph` | `rich-paragraph` | Paragraf mandiri khusus segmen yang memuat setidaknya satu tautan. |
 | `howto` | `numbered-steps` | Langkah/tahapan. |
 | `faq` | `faq-accordion` | Pertanyaan umum. |
 | `cta` | `call-to-action` | Ajakan tindakan akhir bagian. |
@@ -47,9 +47,9 @@ blocks:
     id: hero-home
     title: "[Judul halaman]"
     description: "[Pengantar]"
-  - type: content-section
-    component: feature-list
-    id: manfaat
-    title: "[Judul bagian]"
-    content: []
+  - type: scope
+    component: scope-cards
+    id: cakupan
+    title: "[Judul cakupan]"
+    items: []
 ```

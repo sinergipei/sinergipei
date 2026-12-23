@@ -8,7 +8,7 @@ export function prepareFooterData({ site, pageEntries, serviceEntries, currentSe
     .map(({ data }) => ({ id: data.id, path: data.path, menuLabel: data.menuLabel }));
   const relatedIds = [currentServiceId, ...relatedServiceIds].filter((id) => Number.isSafeInteger(id) && id > 0);
   const serviceItems = selectFooterServices(serviceEntries, relatedIds)
-    .map(({ data }) => ({ id: data.id, path: data.path, title: data.title }));
+    .map(({ data }) => ({ id: data.id, path: data.path, title: data.blocks.find((block) => block.type === 'hero').title }));
 
   return {
     brandLabel: site.brandName,

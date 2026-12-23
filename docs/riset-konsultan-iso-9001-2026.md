@@ -78,3 +78,7 @@ Konten belum boleh dipublikasikan sebelum review teknis internal, konfirmasi det
 6. ISO/TC 176/SC 2 — ringkasan perubahan dan panduan transisi: https://committee.iso.org/sites/tc176sc2/home/news/content-left-area/news-and-updates/news-2.html
 
 Sumber standar adalah sumber utama untuk status dan ruang lingkup. Dokumen Global ACI menjadi sumber untuk jadwal transisi; informasi tersebut tidak boleh diatribusikan kepada ISO sebagai penerbit standar.
+
+## Catatan editorial 23 Desember 2026
+
+Paragraf hero dan meta description diawali definisi langsung “Konsultan ISO 9001 adalah…” lalu menyebut pekerjaan konsultansi yang tampak pada halaman. Persiapan audit disebut sebagai dukungan sebelum penilaian oleh lembaga sertifikasi independen, tanpa janji hasil. ISO telah mengumumkan edisi 2026 pada 16 September 2026 (sumber 3 di atas). [Panduan Google Search untuk fitur AI](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) menekankan konten yang dapat diakses, jelas, dan berguna; susunan satu kalimat tidak menjamin halaman ditampilkan atau dikutip oleh fitur AI.

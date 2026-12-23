@@ -4,18 +4,15 @@ interface Segment {
   href?: string;
 }
 interface Props {
-  text?: string;
-  segments?: Segment[];
+  segments: Segment[];
 }
-const { text, segments } = Astro.props;
+const { segments } = Astro.props;
 ---
 
 <p class="rich-paragraph">
-  {segments?.length
-    ? segments.map((segment) => segment.href
-      ? <a href={segment.href}>{segment.text}</a>
-      : segment.text)
-    : text}
+  {segments.map((segment) => segment.href
+    ? <a href={segment.href}>{segment.text}</a>
+    : segment.text)}
 </p>
 
 <style>

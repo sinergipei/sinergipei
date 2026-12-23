@@ -17,7 +17,6 @@ const { items, variant = 'default' } = Astro.props;
 <div class:list={["benefit-cards", `benefit-cards--${variant}`]} role="list">
   {items.map((item, index) => (
     <article class:list={["benefit-card", variant === "featured" && index === 0 && "benefit-card--featured"]} role="listitem">
-      <span class="benefit-card__index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
       <div class="benefit-card__content">
         {item.eyebrow && <p class="benefit-card__eyebrow">{item.eyebrow}</p>}
         <h3 class="benefit-card__title">{item.title}</h3>
@@ -33,17 +32,21 @@ const { items, variant = 'default' } = Astro.props;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--space-grid-gap, 1.5rem);
+    counter-reset: benefit-card;
   }
 
   .benefit-card {
-    display: flex;
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
     min-width: 0;
-    gap: 1rem;
+    align-items: start;
+    gap: .85rem;
     padding: var(--space-card, 1.5rem);
     border: var(--border-width-default, 1px) solid var(--md-sys-color-outline-variant, #e7d5c9);
     border-radius: var(--radius-xl, 1.5rem);
     background: var(--md-sys-color-surface-container-low, #fffdf9);
     box-shadow: var(--elevation-1, 0 1px 2px rgb(41 29 24 / .06));
+    counter-increment: benefit-card;
     transition: border-color var(--motion-standard, 240ms) var(--ease-standard, ease),
       box-shadow var(--motion-standard, 240ms) var(--ease-standard, ease),
       transform var(--motion-standard, 240ms) var(--ease-standard, ease);
@@ -55,11 +58,10 @@ const { items, variant = 'default' } = Astro.props;
     transform: translateY(-2px);
   }
 
-  .benefit-card__index {
+  .benefit-card::before {
     display: grid;
-    flex: 0 0 2.5rem;
-    width: 2.5rem;
-    height: 2.5rem;
+    width: 2rem;
+    height: 2rem;
     place-items: center;
     border-radius: var(--radius-sm, .75rem);
     background: var(--brand-orange-container, #ffedd5);
@@ -67,19 +69,20 @@ const { items, variant = 'default' } = Astro.props;
     font-size: .8rem;
     font-weight: 800;
     font-variant-numeric: tabular-nums;
+    content: counter(benefit-card, decimal-leading-zero);
   }
 
   .benefit-card__content { min-width: 0; }
 
   .benefit-cards--accent .benefit-card { border-top: 3px solid var(--brand-orange, #c2410c); }
-  .benefit-cards--compact .benefit-card { padding: 1rem; gap: .75rem; }
-  .benefit-cards--compact .benefit-card__index { width: 2rem; height: 2rem; flex-basis: 2rem; }
+  .benefit-cards--compact .benefit-card { padding: 1rem; gap: .65rem; }
+  .benefit-cards--compact .benefit-card::before { width: 1.75rem; height: 1.75rem; }
   .benefit-card--featured { grid-column: span 2; background: var(--brand-contrast-deep, #0b355b); border-color: var(--brand-contrast-deep, #0b355b); color: #fff; }
   .benefit-card--featured .benefit-card__title,
   .benefit-card--featured .benefit-card__detail { color: #fff; }
   .benefit-card--featured .benefit-card__description { color: #e6f0fa; }
   .benefit-card--featured .benefit-card__eyebrow { color: var(--brand-orange-container, #ffedd5); }
-  .benefit-card--featured .benefit-card__index { background: var(--brand-orange-container, #ffedd5); color: var(--brand-orange-deep, #9a3412); }
+  .benefit-card--featured::before { background: var(--brand-orange-container, #ffedd5); color: var(--brand-orange-deep, #9a3412); }
   .benefit-card__eyebrow {
     margin: 0 0 .35rem;
     color: var(--brand-contrast, #0f4c81);
