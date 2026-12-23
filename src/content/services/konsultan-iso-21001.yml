@@ -1,0 +1,315 @@
+schemaVersion: 1
+type: service
+id: 21001
+slug: konsultan-iso-21001
+path: /services/konsultan-iso-21001/
+lang: id
+translationKey: service-konsultan-iso-21001
+title: "Konsultan ISO 21001"
+intro: "PEI Sinergi mendampingi organisasi pendidikan membangun dan menerapkan Sistem Manajemen Organisasi Pendidikan yang berfokus pada kebutuhan peserta didik, penerima manfaat, mutu layanan, dan pengembangan kompetensi."
+description: "Konsultasi dan pendampingan penerapan Sistem Manajemen Organisasi Pendidikan berdasarkan ISO 21001:2025."
+metaDescription: "Konsultan ISO 21001:2025 untuk pendampingan EOMS: analisis kesenjangan, proses pendidikan, kurikulum, kompetensi pendidik, evaluasi layanan, audit internal, dan persiapan sertifikasi."
+excerpt: "Pendampingan Sistem Manajemen Organisasi Pendidikan untuk membantu lembaga pendidikan meningkatkan konsistensi layanan dan fokus pada peserta didik."
+serviceType: konsultansi sistem manajemen organisasi pendidikan
+standard:
+  code: "ISO 21001"
+  edition: "2025"
+  title: "Educational organizations — Management systems for educational organizations — Requirements with guidance for use"
+categoryIds: []
+footerFeatured: false
+footerOrder: null
+audience:
+  - "Sekolah, madrasah, dan satuan pendidikan lainnya"
+  - "Perguruan tinggi dan lembaga pendidikan tinggi"
+  - "Lembaga kursus, pelatihan, dan pengembangan kompetensi"
+  - "Penyelenggara pendidikan nonformal"
+  - "Unit pendidikan atau pelatihan internal di perusahaan dan organisasi"
+  - "Organisasi yang menyelenggarakan pembelajaran atau penelitian berbasis kurikulum"
+scope:
+  included:
+    - "Analisis konteks organisasi pendidikan, pihak berkepentingan, kebutuhan peserta didik, dan ruang lingkup EOMS."
+    - "Analisis kesenjangan terhadap ISO 21001:2025 serta pemetaan proses dan prioritas penerapan."
+    - "Pendampingan kebijakan, sasaran, peran, tanggung jawab, risiko, dan peluang organisasi pendidikan."
+    - "Pemetaan proses utama pendidikan, termasuk desain dan pengembangan kurikulum atau layanan pembelajaran."
+    - "Peninjauan kompetensi pendidik dan tenaga kependidikan, sumber daya, fasilitas, serta dukungan pembelajaran."
+    - "Pendampingan pengendalian proses penerimaan, penyelenggaraan pembelajaran, evaluasi, dan dukungan peserta didik."
+    - "Pengembangan mekanisme pemantauan kepuasan, pengaduan, evaluasi layanan, dan pengukuran kinerja EOMS."
+    - "Pendampingan audit internal, tinjauan manajemen, tindakan koreksi, dan persiapan audit sertifikasi independen."
+  excluded:
+    - "Penerbitan sertifikat ISO 21001, pelaksanaan audit sertifikasi, atau keputusan sertifikasi."
+    - "Penerbitan izin operasional, akreditasi institusi atau program pendidikan, maupun pengakuan regulator."
+    - "Jaminan kelulusan audit sertifikasi atau jaminan hasil akreditasi pendidikan."
+    - "Penetapan atau pengesahan kurikulum atas nama kementerian, regulator, atau otoritas pendidikan."
+    - "Jaminan hasil belajar tertentu tanpa mempertimbangkan konteks, peserta didik, kurikulum, dan proses pembelajaran."
+    - "Pengambilalihan tanggung jawab pimpinan dan kewajiban hukum organisasi pendidikan."
+deliverables:
+  - "Laporan analisis kesenjangan ISO 21001:2025 dan rekomendasi prioritas penerapan."
+  - "Pemetaan konteks, pihak berkepentingan, kebutuhan peserta didik, serta ruang lingkup EOMS."
+  - "Peta proses organisasi pendidikan dan rancangan pengendalian proses layanan."
+  - "Kebijakan, sasaran, prosedur, formulir, dan informasi terdokumentasi EOMS."
+  - "Matriks kompetensi dan kebutuhan pengembangan pendidik serta tenaga kependidikan."
+  - "Perangkat pemantauan kepuasan, pengaduan, evaluasi layanan, dan pengukuran kinerja."
+  - "Rencana audit internal, bahan tinjauan manajemen, dan daftar kesiapan audit sertifikasi."
+process:
+  - "Diskusi kebutuhan, jenis layanan pendidikan, karakteristik peserta didik, dan tujuan penerapan."
+  - "Analisis kesenjangan terhadap ISO 21001:2025 dan pemetaan ruang lingkup EOMS."
+  - "Pemetaan proses pendidikan, pihak berkepentingan, risiko, dan peluang."
+  - "Penyusunan atau penyesuaian kebijakan, sasaran, dokumentasi, dan pengendalian proses."
+  - "Pendampingan penerapan EOMS dalam proses layanan pendidikan dan pembelajaran."
+  - "Evaluasi melalui pemantauan, pengukuran, audit internal, dan tinjauan manajemen."
+  - "Persiapan organisasi menghadapi audit sertifikasi oleh lembaga sertifikasi independen."
+featuredImage:
+  src: null
+  alt: null
+author: "PEI Sinergi"
+tags:
+  - "Konsultan ISO 21001"
+  - "ISO 21001:2025"
+  - "Sistem Manajemen Organisasi Pendidikan"
+  - "EOMS"
+  - "Manajemen Mutu Pendidikan"
+  - "Layanan Pendidikan"
+relatedServiceIds:
+  - 9001
+  - 17025
+relatedTrainingIds: []
+relatedArticleIds: []
+faq:
+  - question: "Apa itu ISO 21001?"
+    answer: "ISO 21001 adalah standar internasional yang menetapkan persyaratan dan panduan Sistem Manajemen Organisasi Pendidikan (EOMS) untuk membantu organisasi mengelola layanan pendidikan dan mendukung pengembangan kompetensi peserta didik."
+  - question: "Edisi ISO 21001 apa yang menjadi acuan saat ini?"
+    answer: "Acuan terbaru adalah ISO 21001:2025 edisi kedua yang diterbitkan pada 7 Juli 2025. ISO 21001:2018 beserta Amd 1:2024 telah berstatus withdrawn pada katalog resmi ISO."
+  - question: "Apa tujuan penerapan ISO 21001?"
+    answer: "Penerapan EOMS membantu organisasi menyelaraskan layanan dengan kebutuhan peserta didik dan penerima manfaat, mengelola proses pendidikan secara konsisten, mengevaluasi kinerja, serta melakukan peningkatan berkelanjutan."
+  - question: "Siapa yang dapat menerapkan ISO 21001?"
+    answer: "Standar ini dapat diterapkan berbagai organisasi yang menggunakan kurikulum untuk mendukung pengembangan kompetensi melalui pengajaran, pembelajaran, pelatihan, atau penelitian, tanpa dibatasi ukuran maupun metode penyelenggaraannya."
+  - question: "Apakah ISO 21001 hanya untuk sekolah dan perguruan tinggi?"
+    answer: "Tidak. Standar ini juga dapat diterapkan lembaga kursus dan pelatihan, penyelenggara pendidikan nonformal, serta unit pendidikan atau pelatihan di dalam organisasi yang kegiatan utamanya bukan pendidikan."
+  - question: "Apakah ISO 21001 berlaku untuk produsen buku atau produk pendidikan?"
+    answer: "ISO 21001 tidak ditujukan bagi organisasi yang hanya memproduksi atau membuat produk pendidikan. Fokusnya adalah organisasi yang menyelenggarakan layanan pendidikan atau pembelajaran berbasis kurikulum."
+  - question: "Apa perbedaan ISO 21001 dengan ISO 9001?"
+    answer: "Keduanya merupakan standar sistem manajemen, tetapi ISO 21001 dirancang khusus untuk organisasi pendidikan dan menempatkan peserta didik serta penerima manfaat layanan pendidikan sebagai fokus penting. ISO 9001 merupakan standar sistem manajemen mutu yang lebih umum dan lintas sektor."
+  - question: "Apakah ISO 21001 menggantikan akreditasi pendidikan?"
+    answer: "Tidak. Sertifikasi sistem manajemen ISO 21001, akreditasi institusi atau program pendidikan, dan izin operasional merupakan proses yang berbeda. Penerapan ISO 21001 tidak menggantikan kewajiban organisasi terhadap regulator dan ketentuan pendidikan yang berlaku."
+  - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 21001?"
+    answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping sistem manajemen, bukan lembaga sertifikasi. Audit sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
+  - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat ISO 21001?"
+    answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun EOMS, dan mengevaluasi kesiapan. Keputusan sertifikasi sepenuhnya berada pada lembaga sertifikasi independen berdasarkan hasil audit."
+pubDate: "2026-12-24T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
+reviewedAt: null
+contentStatus: needs-review
+draft: false
+cta:
+  enabled: true
+  variant: split
+  eyebrow: "Sistem Manajemen Organisasi Pendidikan"
+  title: "Bangun layanan pendidikan yang berfokus pada peserta didik"
+  description: "Diskusikan karakteristik lembaga, layanan pendidikan, dan kebutuhan peserta didik untuk menentukan pendampingan ISO 21001:2025 yang sesuai."
+  primaryAction:
+    label: "Konsultasi melalui WhatsApp"
+    href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2021001"
+  secondaryAction:
+    label: "Lihat layanan lainnya"
+    href: "/services/"
+blocks:
+  - type: hero
+    component: split-hero
+    id: hero-konsultan-iso-21001
+    eyebrow: "Sistem Manajemen Organisasi Pendidikan"
+    title: "Konsultan"
+    titleAccent: "ISO 21001"
+    description: >-
+      Konsultan ISO 21001 adalah tenaga profesional yang mendampingi organisasi
+      pendidikan dalam memahami persyaratan, membangun, menerapkan, dan
+      mengevaluasi Sistem Manajemen Organisasi Pendidikan berdasarkan
+      ISO 21001:2025 agar proses layanan lebih terarah pada kebutuhan peserta
+      didik, penerima manfaat, dan pengembangan kompetensi.
+    descriptionSlides:
+      - >-
+        Pendampingan membantu organisasi menghubungkan kebijakan, kurikulum,
+        kompetensi pendidik, proses pembelajaran, dukungan peserta didik,
+        serta evaluasi layanan dalam satu sistem yang konsisten.
+      - >-
+        EOMS disesuaikan dengan jenis layanan, karakteristik peserta didik,
+        pihak berkepentingan, dan konteks organisasi; bukan sekadar kumpulan
+        dokumen atau prosedur administratif.
+    descriptionEffect: "slide-up"
+    descriptionInterval: 6500
+    image: null
+    mediaLabel: "Visual konseptual proses pendidikan, pembelajaran, dan peningkatan mutu layanan"
+    primaryAction:
+      label: "Diskusikan kebutuhan organisasi pendidikan"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20Konsultan%20ISO%2021001"
+    secondaryAction:
+      label: "Lihat layanan lainnya"
+      href: "/services/"
+  - type: problems
+    component: problem-section
+    id: tantangan-manajemen-organisasi-pendidikan
+    title: "Mutu layanan pendidikan perlu dikelola sebagai sebuah sistem"
+    intro:
+      - "Kualitas pengalaman belajar dipengaruhi oleh kesesuaian kurikulum, kompetensi pendidik, sumber daya, dukungan peserta didik, proses evaluasi, dan komunikasi dengan pihak berkepentingan."
+      - "Ketika proses tersebut berjalan sendiri-sendiri, organisasi dapat kesulitan menjaga konsistensi layanan, mengevaluasi kepuasan, dan membuktikan peningkatan kinerja pendidikan."
+    variant: stacked
+    items:
+      - title: "Kebutuhan peserta didik belum terpetakan"
+        description: "Harapan peserta didik, penerima manfaat, dan pihak berkepentingan belum selalu diterjemahkan menjadi persyaratan layanan."
+      - title: "Proses pendidikan belum terintegrasi"
+        description: "Perencanaan kurikulum, pembelajaran, evaluasi, dan dukungan peserta didik belum dikelola sebagai rangkaian proses yang saling terkait."
+      - title: "Kompetensi pendidik perlu dikembangkan"
+        description: "Kualifikasi, pengembangan kompetensi, evaluasi, dan dukungan bagi pendidik serta tenaga kependidikan perlu dikelola secara sistematis."
+      - title: "Evaluasi layanan belum menyeluruh"
+        description: "Data kepuasan, pengaduan, hasil evaluasi, dan kinerja proses belum selalu digunakan untuk menentukan perbaikan."
+      - title: "Bukti penerapan belum konsisten"
+        description: "Kebijakan, prosedur, rekaman, audit internal, dan tindak lanjut belum sepenuhnya terhubung."
+  - type: benefits
+    component: benefit-cards
+    id: manfaat-pendampingan-iso-21001
+    title: "Layanan pendidikan lebih konsisten dan terukur"
+    description: "Pendampingan membantu organisasi mengelola proses pendidikan berdasarkan kebutuhan peserta didik dan sasaran mutu yang ditetapkan."
+    variant: featured
+    items:
+      - eyebrow: "Fokus peserta didik"
+        title: "Kebutuhan lebih terarah"
+        description: "Kebutuhan peserta didik dan penerima manfaat dipetakan sebagai masukan perencanaan layanan."
+        detail: "Persyaratan layanan disesuaikan dengan konteks organisasi."
+      - eyebrow: "Proses pendidikan"
+        title: "Kegiatan lebih terintegrasi"
+        description: "Kurikulum, pembelajaran, evaluasi, dan dukungan peserta didik dihubungkan dalam EOMS."
+      - eyebrow: "Kompetensi"
+        title: "Pengembangan personel terencana"
+        description: "Kebutuhan kompetensi pendidik dan tenaga kependidikan dikelola sesuai peran."
+      - eyebrow: "Peningkatan"
+        title: "Evaluasi menjadi dasar perbaikan"
+        description: "Pemantauan, pengaduan, audit, dan tinjauan manajemen mendukung peningkatan berkelanjutan."
+  - type: content-section
+    component: standard-overview
+    id: mengenal-iso-21001
+    layout: wide
+    title: "Mengenal ISO 21001:2025"
+    intro: "ISO 21001:2025 menetapkan persyaratan dan panduan untuk Sistem Manajemen Organisasi Pendidikan (EOMS). Standar ini membantu organisasi yang menyelenggarakan pengajaran, pembelajaran, pelatihan, atau penelitian berbasis kurikulum mengelola layanan dan pengembangan kompetensi secara konsisten."
+    source: standard
+    facts:
+      - id: edisi-acuan
+        label: "Edisi acuan"
+        text: "ISO 21001:2025, edisi kedua, diterbitkan pada 7 Juli 2025."
+      - id: cakupan
+        label: "Penerapan"
+        text: "Organisasi pendidikan berbagai ukuran dan metode penyelenggaraan, termasuk unit pelatihan dalam organisasi yang kegiatan utamanya bukan pendidikan."
+      - id: fokus
+        label: "Fokus"
+        text: "Peserta didik, penerima manfaat, personel, proses pendidikan, pengembangan kompetensi, evaluasi, dan peningkatan EOMS."
+  - type: bento
+    component: bento-2x2-editorial
+    id: pilar-sistem-manajemen-organisasi-pendidikan
+    eyebrow: "Fokus penerapan"
+    title: "Empat area yang menguatkan layanan pendidikan"
+    description: "EOMS menghubungkan kebutuhan peserta didik dengan kepemimpinan, proses pembelajaran, sumber daya, dan evaluasi kinerja."
+    items:
+      - eyebrow: "01 · Peserta didik"
+        title: "Pahami kebutuhan dan pengalaman belajar"
+        description: "Identifikasi kebutuhan peserta didik, penerima manfaat, dan pihak berkepentingan yang relevan."
+      - eyebrow: "02 · Kurikulum dan layanan"
+        title: "Kelola proses pendidikan"
+        description: "Rencanakan desain layanan, kurikulum, pembelajaran, evaluasi, dan dukungan peserta didik."
+      - eyebrow: "03 · Personel dan sumber daya"
+        title: "Dukung kompetensi dan kapasitas"
+        description: "Kelola kompetensi pendidik, tenaga kependidikan, fasilitas, serta sumber daya pembelajaran."
+      - eyebrow: "04 · Evaluasi dan peningkatan"
+        title: "Gunakan bukti untuk perbaikan"
+        description: "Pantau kinerja, kepuasan, pengaduan, audit internal, dan efektivitas tindakan perbaikan."
+  - type: content-section
+    component: audience-mosaic
+    id: organisasi-pengguna-iso-21001
+    layout: wide
+    title: "Untuk berbagai jenis organisasi pendidikan"
+    intro: "ISO 21001 dapat diterapkan pada organisasi yang menggunakan kurikulum untuk mendukung pengembangan kompetensi melalui pengajaran, pembelajaran, pelatihan, atau penelitian. Penerapan disesuaikan dengan karakteristik layanan dan peserta didik."
+    source: audience
+  - type: content-section
+    component: deliverables-panel
+    id: hasil-pendampingan-iso-21001
+    layout: wide
+    title: "Hasil kerja yang disiapkan bersama"
+    intro: "Dokumen dan perangkat kerja disesuaikan dengan jenis layanan, proses, kebutuhan peserta didik, dan ruang lingkup organisasi. Hasil pendampingan bukan sertifikat, akreditasi pendidikan, atau izin operasional."
+    source: deliverables
+  - type: scope
+    component: scope-cards
+    id: ruang-lingkup-pendampingan-iso-21001
+    title: "Ruang lingkup konsultasi dan pendampingan"
+    description: "Area pendampingan disusun berdasarkan konteks organisasi, jenis layanan pendidikan, dan kebutuhan peserta didik serta penerima manfaat."
+    variant: default
+    items:
+      - category: "Konteks dan kepemimpinan"
+        title: "Menetapkan arah EOMS"
+        description: "Memahami konteks, pihak berkepentingan, ruang lingkup, kebijakan, sasaran, dan tanggung jawab."
+        points:
+          - "Konteks dan ruang lingkup organisasi pendidikan"
+          - "Kebijakan, sasaran, dan peran manajemen"
+      - category: "Peserta didik dan penerima manfaat"
+        title: "Memetakan kebutuhan layanan"
+        description: "Mengidentifikasi kebutuhan, harapan, akses, komunikasi, dan dukungan yang relevan bagi peserta didik."
+        points:
+          - "Pemetaan pihak berkepentingan"
+          - "Persyaratan dan pengalaman peserta didik"
+      - category: "Kurikulum dan pembelajaran"
+        title: "Mengendalikan proses pendidikan"
+        description: "Meninjau perencanaan, desain dan pengembangan kurikulum, penyelenggaraan pembelajaran, serta evaluasi."
+        points:
+          - "Peta proses layanan pendidikan"
+          - "Pengendalian desain dan penyelenggaraan pembelajaran"
+      - category: "Personel dan sumber daya"
+        title: "Memastikan dukungan kompetensi"
+        description: "Meninjau kompetensi pendidik dan tenaga kependidikan, fasilitas, sumber daya, serta dukungan pembelajaran."
+        points:
+          - "Matriks kompetensi dan pengembangan personel"
+          - "Pengelolaan fasilitas dan sumber daya"
+      - category: "Evaluasi layanan"
+        title: "Memantau kinerja dan kepuasan"
+        description: "Membangun mekanisme pemantauan, pengukuran, pengaduan, evaluasi layanan, dan pengendalian informasi."
+        points:
+          - "Indikator kinerja dan evaluasi layanan"
+          - "Mekanisme umpan balik dan pengaduan"
+      - category: "Audit dan peningkatan"
+        title: "Menilai efektivitas EOMS"
+        description: "Menghubungkan audit internal, tinjauan manajemen, tindakan koreksi, dan peningkatan berkelanjutan."
+        points:
+          - "Audit internal dan tinjauan manajemen"
+          - "Tindakan koreksi dan evaluasi kesiapan"
+  - type: howto
+    component: numbered-steps
+    id: tahapan-pendampingan-iso-21001
+    title: "Tahapan pendampingan PEI Sinergi"
+    variant: vertical
+    steps:
+      - title: "Diskusi kebutuhan dan karakteristik layanan"
+        description: "Memahami jenis organisasi, layanan pendidikan, peserta didik, penerima manfaat, dan sasaran penerapan."
+      - title: "Analisis kesenjangan"
+        description: "Meninjau kondisi organisasi terhadap ISO 21001:2025 dan menentukan prioritas pengembangan EOMS."
+      - title: "Pemetaan proses dan pihak berkepentingan"
+        description: "Mengidentifikasi kebutuhan, proses pendidikan, risiko, peluang, serta tanggung jawab organisasi."
+      - title: "Penyusunan sistem dan dokumentasi"
+        description: "Menyusun atau menyesuaikan kebijakan, sasaran, prosedur, dan informasi terdokumentasi."
+      - title: "Pendampingan penerapan"
+        description: "Mendukung penerapan proses pendidikan, pengembangan kompetensi personel, dan evaluasi layanan."
+      - title: "Audit internal dan tinjauan manajemen"
+        description: "Mengevaluasi kesesuaian serta efektivitas EOMS dan mendampingi tindak lanjut perbaikan."
+      - title: "Persiapan audit sertifikasi"
+        description: "Menilai kesiapan organisasi sebelum menghadapi audit oleh lembaga sertifikasi independen."
+  - type: faq
+    component: faq-accordion
+    id: faq-konsultan-iso-21001
+    title: "Pertanyaan umum"
+    items:
+      - question: "Apa itu ISO 21001?"
+        answer: "ISO 21001 adalah standar internasional untuk Sistem Manajemen Organisasi Pendidikan (EOMS) yang membantu organisasi mengelola layanan pendidikan dan mendukung pengembangan kompetensi peserta didik."
+      - question: "Apakah acuan terbaru ISO 21001:2025?"
+        answer: "Ya. ISO 21001:2025 edisi kedua diterbitkan pada 7 Juli 2025 dan menggantikan ISO 21001:2018 beserta Amd 1:2024 yang kini berstatus withdrawn."
+      - question: "Apakah ISO 21001 hanya berlaku untuk sekolah?"
+        answer: "Tidak. Standar ini dapat diterapkan berbagai organisasi yang menggunakan kurikulum untuk pengajaran, pembelajaran, pelatihan, atau penelitian, termasuk unit pelatihan internal perusahaan."
+      - question: "Apakah ISO 21001 menggantikan akreditasi pendidikan?"
+        answer: "Tidak. Sertifikasi ISO 21001, akreditasi institusi atau program pendidikan, dan izin operasional merupakan proses yang berbeda serta tidak saling menggantikan."
+      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 21001?"
+        answer: "Tidak. PEI Sinergi menyediakan konsultasi dan pendampingan sistem manajemen. Audit sertifikasi dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi independen."
+      - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat?"
+        answer: "Tidak. Pendampingan membantu organisasi membangun EOMS dan mengevaluasi kesiapan, sedangkan keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."
