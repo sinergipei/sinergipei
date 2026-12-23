@@ -1,6 +1,9 @@
 export const blockComponents = {
   hero: ['shared-hero'],
   bento: ['bento-grid'],
+  benefits: ['benefit-cards'],
+  scope: ['scope-cards'],
+  problems: ['problem-section'],
   listing: ['collection-listing'],
   'content-section': ['editorial-section', 'feature-list'],
   howto: ['numbered-steps'],
