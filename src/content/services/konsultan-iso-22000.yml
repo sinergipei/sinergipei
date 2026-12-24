@@ -15,7 +15,7 @@ standard:
   code: "ISO 22000"
   edition: "2018 + Amd 1:2024"
   title: "Food safety management systems — Requirements for any organization in the food chain"
-categoryIds: []
+categoryIds: [102]
 footerFeatured: false
 footerOrder: null
 audience:
