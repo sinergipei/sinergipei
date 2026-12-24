@@ -301,14 +301,3 @@ blocks:
     variant: minimal
     id: faq-konsultan-iso-13485
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu ISO 13485?"
-        answer: "ISO 13485 adalah standar internasional untuk Sistem Manajemen Mutu organisasi alat kesehatan, dengan perhatian pada persyaratan pelanggan dan regulasi yang berlaku."
-      - question: "Apakah ISO 13485 sama dengan ISO 9001?"
-        answer: "Tidak. ISO 13485 dirancang khusus untuk sektor alat kesehatan, sedangkan ISO 9001 berlaku lintas sektor. Kesesuaian terhadap ISO 13485 tidak otomatis menunjukkan pemenuhan seluruh persyaratan ISO 9001."
-      - question: "Apakah ISO 13485 memberikan izin edar?"
-        answer: "Tidak. ISO 13485 tidak dengan sendirinya menerbitkan izin edar atau menggantikan registrasi dan persetujuan regulator. Persyaratan tersebut bergantung pada produk, peran organisasi, dan pasar tujuan."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 13485?"
-        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Sertifikasi dilakukan oleh lembaga sertifikasi independen."
-      - question: "Apakah sertifikasi dijamin setelah pendampingan?"
-        answer: "Tidak. PEI Sinergi membantu organisasi membangun sistem dan mengevaluasi kesiapan. Keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."

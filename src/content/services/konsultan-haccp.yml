@@ -308,20 +308,3 @@ blocks:
     variant: numbered
     id: faq-konsultan-haccp
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu HACCP?"
-        answer: "HACCP (Hazard Analysis and Critical Control Point) adalah pendekatan sistematis untuk mengidentifikasi, mengevaluasi, dan mengendalikan bahaya keamanan pangan yang signifikan pada tahapan proses yang relevan."
-      - question: "Apakah HACCP merupakan standar ISO?"
-        answer: "Bukan. HACCP adalah sistem atau pendekatan pengendalian bahaya. ISO 22000 adalah standar sistem manajemen keamanan pangan yang mengintegrasikan prinsip dan tahapan HACCP bersama elemen sistem manajemen lainnya."
-      - question: "Mengapa GHP dan PRP harus diperhatikan?"
-        answer: "GHP dan program prasyarat membentuk kondisi dasar yang higienis dan mendukung keamanan pangan. HACCP tidak menggantikan fondasi tersebut, melainkan menambahkan pengendalian terarah terhadap bahaya signifikan."
-      - question: "Apakah semua organisasi harus memiliki CCP?"
-        answer: "Tidak. CCP ditetapkan berdasarkan hasil analisis bahaya dan kriteria yang sesuai dengan produk serta proses. Tidak semua tahapan proses otomatis menjadi CCP."
-      - question: "Apakah HACCP hanya untuk pabrik makanan?"
-        answer: "Tidak. Penerapan dapat disesuaikan untuk produksi primer, pengolahan, pengemasan, penyimpanan, transportasi, distribusi, jasa boga, dan berbagai aktivitas lain dalam rantai pangan."
-      - question: "Apakah PEI Sinergi melakukan pengujian laboratorium?"
-        answer: "Pengujian laboratorium dan penerbitan hasil uji bukan bagian dari jasa konsultansi HACCP ini. Bila diperlukan, organisasi perlu menggunakan laboratorium yang sesuai dan kompeten."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat HACCP?"
-        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem keamanan pangan, bukan lembaga sertifikasi. Penilaian atau keputusan sertifikasi dilakukan oleh pihak independen sesuai skema yang digunakan."
-      - question: "Apakah sertifikasi HACCP dijamin setelah pendampingan?"
-        answer: "Tidak. PEI Sinergi membantu organisasi membangun dan mengevaluasi sistem. Hasil penilaian atau keputusan sertifikasi berada di luar kewenangan konsultan."

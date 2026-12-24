@@ -312,20 +312,3 @@ blocks:
     variant: cards
     id: faq-konsultan-iso-22000
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu ISO 22000?"
-        answer: "ISO 22000 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Keamanan Pangan bagi organisasi dalam rantai pangan."
-      - question: "Edisi apa yang digunakan sebagai acuan?"
-        answer: "Acuan standar terbit adalah ISO 22000:2018 dengan Amendment 1:2024 tentang perubahan iklim. ISO/DIS 22000 masih dalam pengembangan dan belum menggantikan edisi terbit."
-      - question: "Apakah ISO 22000 hanya untuk pabrik makanan?"
-        answer: "Tidak. Standar ini dapat diterapkan oleh organisasi di berbagai tahap rantai pangan, termasuk produksi primer, pengolahan, pengemasan, penyimpanan, transportasi, distribusi, dan penyajian."
-      - question: "Apa hubungan ISO 22000 dengan HACCP?"
-        answer: "ISO 22000 mengintegrasikan prinsip dan tahapan penerapan HACCP ke dalam sistem manajemen yang lebih luas, termasuk komunikasi, PRP, pengelolaan sistem, evaluasi, dan peningkatan."
-      - question: "Apakah semua organisasi harus memiliki CCP?"
-        answer: "Tidak selalu. Penentuan PRP, OPRP, dan CCP didasarkan pada karakteristik produk, proses, bahaya, serta hasil analisis bahaya organisasi."
-      - question: "Apakah PEI Sinergi melakukan pengujian laboratorium?"
-        answer: "Pengujian laboratorium bukan bagian dari pendampingan sistem manajemen ini. Bila diperlukan, organisasi perlu menggunakan laboratorium yang sesuai dan kompeten."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 22000?"
-        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Audit dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi independen."
-      - question: "Apakah sertifikasi ISO 22000 dijamin setelah pendampingan?"
-        answer: "Tidak. PEI Sinergi membantu organisasi membangun dan mengevaluasi sistem. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."

@@ -312,18 +312,3 @@ blocks:
     variant: minimal
     id: faq-konsultan-iso-28000
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu ISO 28000?"
-        answer: "ISO 28000 adalah standar internasional yang menetapkan persyaratan sistem manajemen keamanan, termasuk aspek yang relevan dengan rantai pasok."
-      - question: "Apakah ISO 28000 hanya untuk perusahaan logistik?"
-        answer: "Tidak. Standar ini dapat diterapkan oleh berbagai jenis organisasi lintas sektor, termasuk perusahaan komersial, instansi pemerintah, dan organisasi nirlaba."
-      - question: "Apa perbedaan ISO 28000 dan ISO 28001?"
-        answer: "ISO 28000:2022 menetapkan persyaratan sistem manajemen keamanan secara luas. ISO 28001:2007 merupakan standar terpisah yang berfokus pada praktik, penilaian, dan rencana keamanan rantai pasok."
-      - question: "Apakah ISO 28000 sama dengan ISO 27001?"
-        answer: "Tidak. ISO 28000 membahas sistem manajemen keamanan secara luas, termasuk aspek rantai pasok. ISO/IEC 27001 secara khusus membahas Sistem Manajemen Keamanan Informasi."
-      - question: "Apakah ISO 28000 otomatis memberikan status AEO?"
-        answer: "Tidak. Status Authorized Economic Operator mengikuti ketentuan dan proses penilaian otoritas kepabeanan yang berwenang, bukan otomatis diperoleh melalui ISO 28000."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 28000?"
-        answer: "Tidak. PEI Sinergi menyediakan konsultasi dan pendampingan, bukan sertifikasi. Audit dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi independen."
-      - question: "Apakah pendampingan menjamin sertifikasi?"
-        answer: "Tidak. Pendampingan membantu organisasi membangun sistem dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan lembaga sertifikasi independen berdasarkan hasil audit."

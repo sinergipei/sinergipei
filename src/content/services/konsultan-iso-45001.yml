@@ -301,18 +301,3 @@ blocks:
     variant: numbered
     id: faq-konsultan-iso-45001
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu ISO 45001?"
-        answer: "ISO 45001 adalah standar internasional untuk Sistem Manajemen Keselamatan dan Kesehatan Kerja. Standar ini membantu organisasi mengelola bahaya dan risiko pekerjaan, mencegah cedera serta gangguan kesehatan akibat kerja, dan meningkatkan kinerja K3."
-      - question: "Edisi ISO 45001 apa yang menjadi acuan saat ini?"
-        answer: "Acuan terbit saat ini adalah ISO 45001:2018 dengan Amendment 1:2024 tentang perubahan iklim. Revisi berikutnya masih dalam pengembangan dan belum menggantikan edisi terbit."
-      - question: "Apa perbedaan ISO 45001 dan SMK3 PP 50 Tahun 2012?"
-        answer: "ISO 45001 merupakan standar internasional, sedangkan SMK3 PP 50 Tahun 2012 merupakan kerangka penerapan SMK3 berdasarkan peraturan Indonesia. Tujuannya sejalan, tetapi persyaratan dan mekanisme penilaiannya tidak identik."
-      - question: "Apakah ISO 45001 menggantikan kewajiban K3 di Indonesia?"
-        answer: "Tidak. Penerapan ISO 45001 tidak menghapus kewajiban berdasarkan peraturan K3 yang berlaku. Organisasi tetap perlu mengidentifikasi ketentuan yang berlaku untuk kegiatan dan tempat kerjanya."
-      - question: "Apakah semua sektor dapat menerapkan ISO 45001?"
-        answer: "Ya. Organisasi dari berbagai ukuran dan sektor dapat menerapkan ISO 45001. Ruang lingkup sistem ditentukan berdasarkan aktivitas, lokasi, pekerja, kontraktor, bahaya, dan risiko yang relevan."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 45001?"
-        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Audit dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi independen."
-      - question: "Apakah sertifikasi ISO 45001 dijamin setelah pendampingan?"
-        answer: "Tidak. PEI Sinergi membantu organisasi membangun dan mengevaluasi sistem. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."

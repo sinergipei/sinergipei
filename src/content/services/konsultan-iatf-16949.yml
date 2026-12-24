@@ -309,22 +309,3 @@ blocks:
     variant: cards
     id: faq-konsultan-iatf-16949
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu IATF 16949?"
-        answer: "IATF 16949 adalah standar sistem manajemen mutu untuk industri otomotif yang menetapkan persyaratan khusus sektor otomotif dan diterapkan bersama ISO 9001:2015."
-      - question: "Apa edisi IATF 16949 yang menjadi acuan?"
-        answer: "Publikasi resmi IATF masih mencantumkan IATF 16949:2016; proses revisi Revision 2 telah diumumkan, tetapi edisi pengganti belum tercantum sebagai publikasi standar. Organisasi perlu memeriksa SI, FAQ, CSR pelanggan, dan publikasi pendukung terbaru."
-      - question: "Apakah IATF 16949 sama dengan ISO 9001?"
-        answer: "Tidak. IATF 16949 dibangun di atas ISO 9001:2015 dan menambahkan persyaratan khusus industri otomotif. Penerapan perlu mempertimbangkan keduanya serta CSR pelanggan yang relevan."
-      - question: "Siapa yang dapat disertifikasi IATF 16949?"
-        answer: "Organisasi harus memenuhi ketentuan ruang lingkup dan kelayakan skema IATF. Tidak semua perusahaan yang berhubungan dengan otomotif otomatis memenuhi syarat; aktivitas serta produk perlu diperiksa berdasarkan aturan yang berlaku."
-      - question: "Apa itu Customer-Specific Requirements (CSR)?"
-        answer: "CSR adalah persyaratan khusus yang ditetapkan pelanggan otomotif dan perlu diidentifikasi serta dievaluasi sesuai pelanggan, produk, lokasi, dan ruang lingkup yang relevan."
-      - question: "Apakah APQP, PPAP, FMEA, Control Plan, MSA, dan SPC termasuk dalam pendampingan?"
-        answer: "Perangkat tersebut dapat dibahas dan didampingi sesuai proses, kebutuhan pelanggan, CSR, serta manual industri yang berlaku. Penerapannya ditentukan berdasarkan ruang lingkup dan persyaratan yang relevan."
-      - question: "Apa itu IATF Rules edisi ke-6?"
-        answer: "IATF Rules edisi ke-6 adalah aturan skema untuk mencapai dan mempertahankan pengakuan IATF bagi lembaga sertifikasi dan proses sertifikasi. Edisi ini berlaku sejak 1 Januari 2025 dan bukan edisi baru standar IATF 16949."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat IATF 16949?"
-        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping sistem manajemen, bukan lembaga sertifikasi yang diakui IATF. Audit sertifikasi dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi yang berwenang dalam skema IATF."
-      - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat?"
-        answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan oleh lembaga sertifikasi yang diakui IATF berdasarkan hasil audit."

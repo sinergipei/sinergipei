@@ -319,22 +319,3 @@ blocks:
     variant: split
     id: faq-konsultan-smk3
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu SMK3 berdasarkan PP 50 Tahun 2012?"
-        answer: "SMK3 adalah bagian dari sistem manajemen perusahaan untuk mengendalikan risiko kegiatan kerja dan menciptakan tempat kerja yang aman, efisien, serta produktif."
-      - question: "Siapa yang wajib menerapkan SMK3?"
-        answer: "PP 50 Tahun 2012 menyebut perusahaan yang mempekerjakan paling sedikit 100 pekerja/buruh atau mempunyai tingkat potensi bahaya tinggi. Ketentuan terbaru dalam UU 27 Tahun 2026 juga perlu diperhatikan, termasuk frasa tingkat risiko tinggi."
-      - question: "Apa saja unsur utama SMK3?"
-        answer: "Lima unsur utamanya adalah penetapan kebijakan K3, perencanaan K3, pelaksanaan rencana K3, pemantauan dan evaluasi kinerja, serta peninjauan dan peningkatan kinerja SMK3."
-      - question: "Apa perbedaan SMK3 dan ISO 45001?"
-        answer: "SMK3 PP 50 Tahun 2012 merupakan kerangka regulasi nasional, sedangkan ISO 45001 merupakan standar internasional. Keduanya dapat dipetakan dan diintegrasikan, tetapi tidak saling menggantikan secara otomatis."
-      - question: "Apa yang dimaksud tingkat awal, transisi, dan lanjutan?"
-        answer: "Lampiran II PP 50 Tahun 2012 menetapkan kriteria penilaian kumulatif: 64 kriteria untuk tingkat awal, 122 untuk tingkat transisi, dan 166 untuk tingkat lanjutan. Penetapan tingkat penilaian mengikuti ketentuan dan kebutuhan perusahaan."
-      - question: "Apakah PEI Sinergi melakukan audit eksternal SMK3?"
-        answer: "Tidak. PEI Sinergi melakukan konsultasi, pendampingan, evaluasi internal, dan simulasi kesiapan. Audit eksternal resmi dilakukan oleh lembaga audit SMK3 sesuai ketentuan."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat SMK3?"
-        answer: "Tidak. PEI Sinergi bukan lembaga audit SMK3 dan tidak menerbitkan sertifikat atau bendera penghargaan. Hasil penilaian mengikuti mekanisme dan kewenangan yang ditetapkan pemerintah."
-      - question: "Apakah hasil audit dijamin?"
-        answer: "Tidak. Hasil audit ditentukan oleh penerapan aktual dan bukti objektif yang dinilai auditor eksternal. Konsultan tidak dapat menjamin hasil audit."
-      - question: "Apakah PP 50 Tahun 2012 masih berlaku?"
-        answer: "JDIH Kementerian Ketenagakerjaan menampilkan PP 50 Tahun 2012 sebagai peraturan berstatus berlaku. UU 27 Tahun 2026 juga memuat ketentuan SMK3 dan mengamanatkan pengaturan lebih lanjut dengan Peraturan Pemerintah, sehingga perkembangan aturan pelaksana perlu dipantau."

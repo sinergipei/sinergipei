@@ -306,16 +306,3 @@ blocks:
     variant: split
     id: faq-konsultan-iso-17025
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu ISO/IEC 17025?"
-        answer: "ISO/IEC 17025 adalah standar untuk kompetensi, ketidakberpihakan, dan operasi yang konsisten bagi laboratorium pengujian dan kalibrasi."
-      - question: "Apakah ISO/IEC 17025 merupakan sertifikasi?"
-        answer: "Dalam konteks laboratorium, istilah yang tepat adalah akreditasi. Badan akreditasi menilai kompetensi laboratorium berdasarkan ISO/IEC 17025 dan kriteria akreditasi yang berlaku."
-      - question: "Apakah ISO/IEC 17025 hanya berlaku untuk laboratorium pengujian?"
-        answer: "Tidak. Standar ini mencakup laboratorium pengujian dan laboratorium kalibrasi, termasuk sampling yang terkait dengan kegiatan pengujian atau kalibrasi berikutnya."
-      - question: "Apakah akreditasi berlaku untuk semua jenis pengujian?"
-        answer: "Tidak otomatis. Akreditasi ditetapkan untuk ruang lingkup tertentu. Laboratorium perlu memastikan metode, parameter, rentang, dan kegiatan yang diakui tercantum dalam ruang lingkup akreditasinya."
-      - question: "Apakah PEI Sinergi adalah badan akreditasi?"
-        answer: "Bukan. PEI Sinergi menyediakan konsultasi dan pendampingan. Asesmen serta keputusan akreditasi dilakukan oleh badan akreditasi yang berwenang."
-      - question: "Apakah pendampingan menjamin laboratorium terakreditasi?"
-        answer: "Tidak. Pendampingan membantu laboratorium membangun sistem dan menilai kesiapan, tetapi keputusan akreditasi ditetapkan oleh badan akreditasi berdasarkan hasil asesmen."

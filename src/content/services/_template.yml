@@ -58,11 +58,3 @@ blocks:
   - type: faq
     component: faq-accordion
     id: pertanyaan
-    items: []
-  - type: cta
-    component: call-to-action
-    id: tindakan
-    title: "[Ajakan tindakan yang sesuai]"
-    action:
-      label: "[Label tombol]"
-      href: null

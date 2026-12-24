@@ -306,16 +306,3 @@ blocks:
     variant: numbered
     id: faq-konsultan-iso-21001
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu ISO 21001?"
-        answer: "ISO 21001 adalah standar internasional untuk Sistem Manajemen Organisasi Pendidikan (EOMS) yang membantu organisasi mengelola layanan pendidikan dan mendukung pengembangan kompetensi peserta didik."
-      - question: "Apakah acuan terbaru ISO 21001:2025?"
-        answer: "Ya. ISO 21001:2025 edisi kedua diterbitkan pada 7 Juli 2025 dan menggantikan ISO 21001:2018 beserta Amd 1:2024 yang kini berstatus withdrawn."
-      - question: "Apakah ISO 21001 hanya berlaku untuk sekolah?"
-        answer: "Tidak. Standar ini dapat diterapkan berbagai organisasi yang menggunakan kurikulum untuk pengajaran, pembelajaran, pelatihan, atau penelitian, termasuk unit pelatihan internal perusahaan."
-      - question: "Apakah ISO 21001 menggantikan akreditasi pendidikan?"
-        answer: "Tidak. Sertifikasi ISO 21001, akreditasi institusi atau program pendidikan, dan izin operasional merupakan proses yang berbeda serta tidak saling menggantikan."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 21001?"
-        answer: "Tidak. PEI Sinergi menyediakan konsultasi dan pendampingan sistem manajemen. Audit sertifikasi dan keputusan sertifikasi dilakukan oleh lembaga sertifikasi independen."
-      - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat?"
-        answer: "Tidak. Pendampingan membantu organisasi membangun EOMS dan mengevaluasi kesiapan, sedangkan keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."

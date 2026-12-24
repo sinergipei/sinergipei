@@ -303,20 +303,3 @@ blocks:
     variant: featured
     id: faq-konsultan-iso-14001
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu ISO 14001:2026?"
-        answer: "ISO 14001:2026 adalah edisi keempat standar internasional untuk Sistem Manajemen Lingkungan. Standar ini menyediakan kerangka untuk mengelola aspek dan dampak lingkungan, kewajiban penaatan, serta peningkatan kinerja lingkungan."
-      - question: "Apa perbedaan ISO 14001:2015 dan ISO 14001:2026?"
-        answer: "Edisi 2026 mempertahankan fondasi dan tujuan utama sistem, tetapi memperjelas panduan dan memperkuat perhatian pada konteks lingkungan, kepemimpinan, tata kelola, rantai nilai, serta hasil kinerja yang dapat dievaluasi."
-      - question: "Organisasi kami sudah tersertifikasi ISO 14001:2015. Apakah perlu transisi?"
-        answer: "Organisasi yang telah tersertifikasi edisi 2015 perlu menyelesaikan transisi ke edisi 2026 dalam masa transisi yang ditetapkan. Batas akhir yang ditetapkan Global ACI adalah 30 April 2029. Jadwal dan mekanisme audit harus dikonfirmasi dengan lembaga sertifikasi organisasi."
-      - question: "Apakah PEI Sinergi membantu transisi ISO 14001:2015 ke 2026?"
-        answer: "Ya. Pendampingan dapat mencakup analisis kesenjangan, penentuan prioritas penyesuaian, pembaruan proses dan dokumentasi yang diperlukan, serta evaluasi penerapan. Audit transisi tetap dilakukan oleh lembaga sertifikasi independen."
-      - question: "Apakah ISO 14001 menggantikan AMDAL atau persetujuan lingkungan?"
-        answer: "Tidak. ISO 14001 adalah standar sistem manajemen. Penerapannya tidak menggantikan AMDAL, UKL-UPL, SPPL, persetujuan lingkungan, persetujuan teknis, atau kewajiban hukum lain yang berlaku."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 14001?"
-        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping penerapan sistem manajemen, bukan lembaga sertifikasi. Sertifikat diterbitkan oleh lembaga sertifikasi independen setelah audit dan keputusan sertifikasi."
-      - question: "Apakah sertifikasi ISO 14001 dijamin setelah pendampingan?"
-        answer: "Tidak. PEI Sinergi membantu organisasi membangun dan mengevaluasi sistem. Keputusan sertifikasi sepenuhnya menjadi kewenangan lembaga sertifikasi independen berdasarkan hasil audit."
-      - question: "Apakah semua organisasi harus menerapkan ISO 14001?"
-        answer: "Tidak semua organisasi diwajibkan memiliki sertifikasi ISO 14001. Organisasi dapat mempertimbangkan penerapan SML berdasarkan konteks, dampak lingkungan, kebutuhan pelanggan atau pasar, strategi, dan kewajiban yang berlaku."

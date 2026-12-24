@@ -311,18 +311,3 @@ blocks:
     variant: split
     id: faq-konsultan-api-q1-q2
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu API Q1?"
-        answer: "API Q1 adalah spesifikasi sistem manajemen mutu bagi organisasi penyedia produk untuk industri minyak dan gas bumi, termasuk sejumlah aktivitas terkait produk sesuai ruang lingkup edisi ke-10."
-      - question: "Apa itu API Q2?"
-        answer: "API Q2 adalah spesifikasi sistem manajemen mutu bagi penyedia layanan industri migas. Edisi ketiga yang diterbitkan pada September 2026 memperjelas fokus pada layanan well-site."
-      - question: "Bagaimana menentukan apakah organisasi memerlukan Q1 atau Q2?"
-        answer: "Penentuan perlu mempertimbangkan output, aktivitas, lokasi, pelanggan, dan ruang lingkup program API. Q1 berorientasi pada produk dan aktivitas terkait produk, sedangkan Q2 edisi ketiga berfokus pada layanan well-site."
-      - question: "Apakah API Q1 sama dengan ISO 9001?"
-        answer: "Tidak. API Q1 merupakan spesifikasi sistem manajemen mutu untuk konteks produk industri petroleum dan natural gas. Persyaratannya memiliki penyesuaian dan ketentuan khusus industri, meskipun edisi ke-10 selaras dengan struktur ISO 9001:2015."
-      - question: "Apakah API Q1 otomatis memberikan lisensi API Monogram?"
-        answer: "Tidak. Registrasi sistem manajemen melalui APIQR dan lisensi produk melalui API Monogram merupakan dua program yang berbeda."
-      - question: "Apakah PEI Sinergi melakukan audit sertifikasi API?"
-        answer: "Tidak. PEI Sinergi menyediakan konsultansi dan pendampingan. Audit serta keputusan registrasi atau sertifikasi dilakukan oleh API melalui program yang berlaku."
-      - question: "Apakah pendampingan menjamin sertifikasi API Q1 atau API Q2?"
-        answer: "Tidak. Pendampingan membantu organisasi membangun dan mengevaluasi sistem. Keputusan registrasi atau sertifikasi mengikuti audit dan evaluasi API."

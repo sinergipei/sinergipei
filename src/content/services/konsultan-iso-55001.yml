@@ -311,20 +311,3 @@ blocks:
     variant: cards
     id: faq-konsultan-iso-55001
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu ISO 55001?"
-        answer: "ISO 55001 adalah standar internasional yang menetapkan persyaratan Sistem Manajemen Aset (Asset Management System/AMS) untuk membantu organisasi mengelola aset dan merealisasikan nilai sepanjang siklus hidupnya."
-      - question: "Edisi ISO 55001 apa yang menjadi acuan saat ini?"
-        answer: "Acuan terbaru adalah ISO 55001:2024 edisi kedua yang diterbitkan pada Juli 2024. Edisi ini menggantikan ISO 55001:2014."
-      - question: "Apakah ISO 55001 hanya untuk mesin dan peralatan?"
-        answer: "Tidak. Standar ini dapat diterapkan pada berbagai jenis aset. Organisasi menentukan portofolio aset yang masuk dalam ruang lingkup AMS sesuai konteks dan tujuan pengelolaannya."
-      - question: "Apa perbedaan ISO 55001 dengan program pemeliharaan?"
-        answer: "Pemeliharaan merupakan salah satu bagian pengelolaan aset. ISO 55001 mencakup sistem yang lebih luas, termasuk tujuan, keputusan, risiko, perencanaan, pengelolaan siklus hidup, data, kinerja, dan peningkatan."
-      - question: "Apa itu Strategic Asset Management Plan (SAMP)?"
-        answer: "SAMP adalah rencana strategis manajemen aset yang menghubungkan tujuan organisasi dengan tujuan dan arah pengelolaan aset agar keputusan dan rencana manajemen aset selaras dengan sasaran organisasi."
-      - question: "Apakah ISO 55001 menetapkan metode teknis untuk setiap jenis aset?"
-        answer: "Tidak. ISO 55001 menetapkan persyaratan sistem manajemen aset, bukan spesifikasi teknis, akuntansi, atau keuangan untuk setiap jenis aset. Organisasi menentukan metode teknis sesuai kebutuhan dan standar terkait."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 55001?"
-        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping sistem manajemen, bukan lembaga sertifikasi. Audit sertifikasi dan keputusan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
-      - question: "Apakah pendampingan menjamin organisasi memperoleh sertifikat ISO 55001?"
-        answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun AMS, dan mengevaluasi kesiapan. Keputusan sertifikasi ditetapkan oleh lembaga sertifikasi independen berdasarkan hasil audit."

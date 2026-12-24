@@ -299,16 +299,3 @@ blocks:
     variant: split
     id: faq-konsultan-iso-37001
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu ISO 37001?"
-        answer: "ISO 37001 adalah standar internasional untuk Sistem Manajemen Anti-Penyuapan yang membantu organisasi mencegah, mendeteksi, dan merespons risiko penyuapan."
-      - question: "Apakah acuan terbaru ISO 37001:2025?"
-        answer: "Ya. ISO 37001:2025 edisi kedua diterbitkan pada Februari 2025 dan menggantikan edisi 2016 yang kini berstatus withdrawn pada katalog ISO."
-      - question: "Apakah ISO 37001 berlaku untuk perusahaan swasta saja?"
-        answer: "Tidak. Standar ini dapat digunakan organisasi publik, swasta, maupun nirlaba dari berbagai ukuran dan sektor."
-      - question: "Apakah sertifikasi menjamin organisasi bebas penyuapan?"
-        answer: "Tidak. Sistem membantu membangun kontrol untuk mengelola risiko, tetapi tidak menghapus seluruh risiko atau menjamin tidak terjadi pelanggaran."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO 37001?"
-        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping sistem manajemen, bukan lembaga sertifikasi. Sertifikasi dilakukan oleh lembaga sertifikasi independen."
-      - question: "Apakah pendampingan menjamin hasil audit?"
-        answer: "Tidak. PEI Sinergi mendampingi penerapan dan evaluasi kesiapan. Keputusan sertifikasi berada pada lembaga sertifikasi independen berdasarkan hasil audit."

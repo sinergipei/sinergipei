@@ -258,14 +258,3 @@ blocks:
     variant: minimal
     id: faq-konsultan-iso-9001
     title: "Pertanyaan umum"
-    items:
-      - question: "Apa itu ISO 9001:2026?"
-        answer: "ISO 9001:2026 adalah edisi keenam standar internasional yang menetapkan persyaratan Sistem Manajemen Mutu untuk organisasi dari berbagai ukuran dan sektor."
-      - question: "Apakah PEI Sinergi menerbitkan sertifikat ISO?"
-        answer: "Tidak. PEI Sinergi adalah konsultan dan pendamping. Sertifikasi dan penerbitan sertifikat dilakukan oleh lembaga sertifikasi independen."
-      - question: "Apakah ISO 9001 harus disertifikasi?"
-        answer: "Tidak selalu. Organisasi dapat menerapkan Sistem Manajemen Mutu tanpa mengambil sertifikasi. Kebutuhan sertifikasi bergantung pada kebutuhan bisnis, pelanggan, pasar, atau kontrak."
-      - question: "Apakah PEI Sinergi membantu transisi dari ISO 9001:2015?"
-        answer: "Ya. Pendampingan dapat mencakup analisis kesenjangan, penyesuaian sistem dan dokumentasi, serta persiapan organisasi. Jadwal audit transisi ditentukan bersama lembaga sertifikasi."
-      - question: "Apakah hasil sertifikasi dijamin?"
-        answer: "Tidak. PEI Sinergi tidak menjamin sertifikasi. Keputusan sertifikasi merupakan kewenangan lembaga sertifikasi independen setelah audit."
