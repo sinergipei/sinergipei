@@ -26,6 +26,7 @@ export interface ListingCardItem {
 export interface Props {
   blocks: Record<string, any>[];
   detailActionLabel: string;
+  faqItems?: { question: string; answer: string }[];
   contentSources?: { standard?: { code: string; edition?: string | null }; audience?: string[]; deliverables?: string[] };
   collections?: {
     services?: ListingCardItem[];
@@ -35,7 +36,7 @@ export interface Props {
   };
 }
 
-const { blocks, detailActionLabel, collections = {}, contentSources = {} } = Astro.props;
+const { blocks, detailActionLabel, faqItems = [], collections = {}, contentSources = {} } = Astro.props;
 const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
 for (const block of renderableBlocks) {
   if (block.type === 'content-section' && block.source === 'standard' && !contentSources.standard?.code) {
@@ -189,9 +190,9 @@ for (const block of renderableBlocks) {
         {block.type === 'faq' && (
           <div class="block-faq">
             {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-            {Array.isArray(block.items) && block.items.length > 0 && (
+            {Array.isArray(faqItems) && faqItems.length > 0 && (
               <div class:list={['faq-list', 'faq-list--' + (block.variant ?? 'default')]} data-faq-variant={block.variant ?? 'default'}>
-                {block.items.map((item: any, index: number) => (
+                {faqItems.map((item: any, index: number) => (
                   <details class="faq-list__item" data-faq-item={index + 1}>
                     <summary class="faq-list__question">
                       <span class="faq-list__question-text">{item.question}</span>
