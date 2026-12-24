@@ -300,6 +300,7 @@ blocks:
         description: "Membantu organisasi meninjau kesiapan dan berkoordinasi dengan lembaga sertifikasi jika organisasi memilih sertifikasi."
   - type: faq
     component: faq-accordion
+    variant: featured
     id: faq-konsultan-iso-14001
     title: "Pertanyaan umum"
     items:
