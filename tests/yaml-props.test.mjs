@@ -75,3 +75,14 @@ test('navigation can include draft service links in local previews', () => {
     '/services/pendampingan-iso/',
   ]);
 });
+
+test('navigation excludes published pages whose menuKey is null (home covered by brand)', () => {
+  const entries = [
+    { data: { id: 1, draft: false, menuKey: null, menuLabel: 'Beranda', menuOrder: 1, path: '/' } },
+    { data: { id: 2, draft: false, menuKey: 'articles', menuLabel: 'Artikel', menuOrder: 2, path: '/artikel/' } },
+  ];
+  const props = prepareNavigationData({ site: siteIdentity, pageEntries: entries });
+  const keys = props.items.map((item) => item.key);
+  assert.ok(!keys.includes('home'), 'Beranda (menuKey null) tidak boleh masuk menu utama');
+  assert.ok(keys.includes('articles'), 'halaman dengan menuKey tetap masuk menu utama');
+});

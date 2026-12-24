@@ -11,7 +11,7 @@ intro: "Pendampingan sistem manajemen ISO untuk organisasi yang ingin membangun,
 metaDescription: "PEI Sinergi mendampingi organisasi dalam konsultasi dan pendampingan sistem manajemen ISO, dari pemetaan kebutuhan hingga evaluasi penerapan."
 menuLabel: Beranda
 menuOrder: 1
-menuKey: home
+menuKey: null
 featuredImage:
   src: /images/hero/konsultan-iso-beranda.webp
   alt: "Konsultan ISO merupakan mitra organisasi dalam merancang dan menerapkan sistem manajemen."

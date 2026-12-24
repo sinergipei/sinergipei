@@ -11,7 +11,7 @@ Tanggal: 22 Desember 2026
 ## Pilihan untuk Konsultan ISO
 
 - Gunakan **satu komponen `SiteNavigation.astro`** untuk desktop dan ponsel, mengikuti TNV agar status aktif dan urutan menu tidak berbeda antarperangkat.
-- Di ponsel tampilkan **lima tujuan** mengikuti kepadatan Adyutainfo: Beranda, Layanan, Pelatihan, Jadwal, Artikel. Desktop menampilkan label tanpa ikon; ponsel menampilkan ikon dan label.
+- Di ponsel tampilkan **empat tujuan** berikut kepadatan Adyutainfo: Layanan, Pelatihan, Jadwal, Artikel. Desktop menampilkan label tanpa ikon; ponsel menampilkan ikon dan label. Item Beranda **tidak** menjadi tujuan menu utama karena tautan logo/brand di header (`site-header__brand` ke `/`) sudah mengarah ke beranda; `pages/home.yml` menyatakan `menuKey: null` agar tidak ikut terdaftar sebagai item menu.
 - Data label dan URL berasal dari entri `pages/*.yml` yang diterbitkan (`menuLabel`, `menuOrder`, `path`); komponen menerima array `items`. Jangan menaruh menu editorial sebagai daftar kedua di komponen.
 - Kontak menjadi CTA tersendiri di header atau hero saat tujuan dan URL resminya tersedia. Pencarian dan halaman tambahan dapat ditempatkan di menu header bila dibutuhkan.
 - Penanda aktif menggunakan `aria-current="page"` dan mencakup halaman detail dalam bagian yang sama. Gaya aktif memakai indikator berbentuk pil pada ikon, selaras dengan Material 3.
