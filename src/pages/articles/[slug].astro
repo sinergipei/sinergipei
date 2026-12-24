@@ -41,6 +41,7 @@ const graph = createPageGraph({
     {hero && <SharedHero block={hero} />}
     <BlockRenderer
       blocks={entry.data.blocks}
+        faqItems={entry.data.faq}
       detailActionLabel={siteIdentity.cards.detailActionLabel}
       collections={{ services: toListingCards(services, 'service') }}
     />
