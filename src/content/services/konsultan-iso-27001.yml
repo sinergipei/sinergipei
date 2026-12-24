@@ -305,6 +305,7 @@ blocks:
         description: "Membantu organisasi meninjau kesiapan sebelum audit oleh lembaga sertifikasi independen bila memilih sertifikasi."
   - type: faq
     component: faq-accordion
+    variant: featured
     id: faq-konsultan-iso-27001
     title: "Pertanyaan umum"
     items:
