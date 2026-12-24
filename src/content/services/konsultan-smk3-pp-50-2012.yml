@@ -316,6 +316,7 @@ blocks:
         description: "Membantu perusahaan menyiapkan proses koordinasi dengan lembaga audit SMK3 eksternal bila akan menjalani penilaian."
   - type: faq
     component: faq-accordion
+    variant: split
     id: faq-konsultan-smk3
     title: "Pertanyaan umum"
     items:
