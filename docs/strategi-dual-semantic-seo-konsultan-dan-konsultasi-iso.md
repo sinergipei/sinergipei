@@ -14,7 +14,7 @@ PEI Sinergi akan mengembangkan strategi SEO yang membedakan dua kelompok istilah
 1. **Konsultan ISO** — berpusat pada pihak penyedia jasa: siapa konsultan, kompetensi dan kapabilitasnya, ruang lingkup pendampingan, serta standar yang ditangani.
 2. **Konsultasi ISO** — berpusat pada layanan konsultasi: kebutuhan organisasi, masalah yang hendak diselesaikan, proses konsultasi, analisis, rekomendasi, dan hasil kerja konsultatif.
 
-Arah strategis yang dipilih adalah membangun **14 pasangan halaman layanan**, yaitu 14 halaman Konsultan ISO yang telah tersedia dan 14 halaman Konsultasi ISO yang akan dikembangkan. Target arsitektur akhirnya adalah **28 halaman layanan** yang saling berhubungan tetapi mempunyai tujuan, substansi, dan pengalaman informasi yang berbeda.
+Arah strategis yang dipilih adalah membangun **15 pasangan halaman layanan**, yaitu 15 halaman Konsultan ISO yang telah tersedia dan 15 halaman Konsultasi ISO yang direncanakan. Target arsitektur akhirnya adalah **30 halaman layanan** yang saling berhubungan tetapi mempunyai tujuan, substansi, dan pengalaman informasi yang berbeda.
 
 Strategi ini diperlakukan sebagai eksperimen SEO jangka panjang. PEI Sinergi tidak dapat memerintahkan atau menjamin bagaimana Google menafsirkan istilah tersebut. Yang dapat dilakukan adalah menyajikan sinyal semantik dan struktur informasi yang jelas, konsisten, bermanfaat, serta mengukur respons Google melalui data pencarian aktual.
 
@@ -24,13 +24,13 @@ Strategi ini diperlakukan sebagai eksperimen SEO jangka panjang. PEI Sinergi tid
 
 PEI Sinergi telah mengembangkan kelompok halaman layanan Konsultan ISO berdasarkan standar yang ditangani. Dalam diskusi strategi, muncul gagasan untuk tidak berhenti pada optimasi frasa “Konsultan ISO”, tetapi juga mengembangkan kelompok “Konsultasi ISO”.
 
-Pada awal pembahasan, risiko duplikasi konten dan keyword cannibalization menjadi perhatian. Salah satu alternatif yang sempat dibahas adalah membuat satu halaman umum Konsultasi ISO terlebih dahulu. Namun, arah yang kemudian ditegaskan oleh pemilik proyek adalah mengeksplorasi pendekatan yang lebih ambisius: membangun 14 pasangan halaman dan menguji apakah diferensiasi makna tersebut dapat dipahami oleh mesin pencari.
+Pada awal pembahasan, risiko duplikasi konten dan keyword cannibalization menjadi perhatian. Salah satu alternatif yang sempat dibahas adalah membuat satu halaman umum Konsultasi ISO terlebih dahulu. Namun, arah yang kemudian ditegaskan oleh pemilik proyek adalah mengeksplorasi pendekatan yang lebih ambisius: membangun 15 pasangan halaman dan menguji apakah diferensiasi makna tersebut dapat dipahami oleh mesin pencari.
 
 Dengan demikian, keputusan strategi untuk perencanaan ini adalah:
 
-- Mempertahankan 14 halaman Konsultan ISO sebagai kelompok pertama.
-- Merencanakan 14 halaman Konsultasi ISO sebagai kelompok kedua.
-- Menargetkan total 28 halaman layanan.
+- Mempertahankan 15 halaman layanan Konsultan sebagai kelompok pertama.
+- Merencanakan 15 halaman Konsultasi ISO sebagai kelompok kedua.
+- Menargetkan total 30 halaman layanan, dengan satu halaman pasangan untuk setiap halaman layanan existing.
 - Membedakan kedua kelompok pada tingkat maksud pengguna, substansi, struktur, metadata, dan internal linking.
 - Tidak menganggap perbedaan dua frasa itu otomatis berarti Google akan memperlakukannya sebagai dua maksud pencarian terpisah.
 - Menguji hipotesis menggunakan hasil pencarian dan Google Search Console, lalu memperbaiki strategi berdasarkan data.
@@ -77,9 +77,9 @@ Karena itu, diferensiasi harus dibuktikan melalui:
 
 Kita tidak boleh menyimpulkan bahwa strategi berhasil hanya karena dua URL telah diterbitkan atau terindeks.
 
-## 4. Arsitektur 14 pasangan halaman
+## 4. Arsitektur 15 pasangan halaman
 
-Daftar berikut merupakan pemetaan kerja berdasarkan kelompok layanan yang dibahas dalam proyek. Sebelum produksi, nama standar, ejaan resmi, edisi, dan slug masing-masing harus dicocokkan kembali dengan 14 berkas layanan aktif di `src/content/services/`.
+Daftar berikut dikoreksi berdasarkan inventaris repository yang diaudit pada 24 Desember 2026. Kelompok A memiliki 15 halaman layanan aktif. Karena API Q1 dan API Q2 saat ini berada dalam satu berkas dan satu URL, keduanya diperlakukan sebagai satu pasangan halaman untuk tahap perencanaan ini. Jangan memecahnya menjadi dua URL tanpa keputusan arsitektur dan alasan kebutuhan pengguna yang jelas.
 
 | No. | Kelompok A — halaman yang sudah ada | Kelompok B — halaman yang direncanakan |
 |---:|---|---|
@@ -98,7 +98,7 @@ Daftar berikut merupakan pemetaan kerja berdasarkan kelompok layanan yang dibaha
 | 13 | Konsultan API Q1 | Konsultasi API Q1 |
 | 14 | Konsultan API Q2 | Konsultasi API Q2 |
 
-**Catatan nomenklatur dan verifikasi inventaris:** API Q1 dan API Q2 serta IATF 16949 bukan standar ISO, meskipun berada dalam portofolio layanan sistem manajemen dan konsultansi PEI Sinergi. Istilah “14 pasangan layanan” lebih akurat daripada menyebut seluruh 14 layanan sebagai standar ISO. Nama halaman harus tetap mengikuti nomenklatur standar yang benar.\n\nPada pemeriksaan repository tanggal 24 Desember 2026, 12 berkas layanan yang sesuai dengan pola nama `konsultan-*.yml` berhasil dikonfirmasi untuk 12 entri pertama pada tabel. Berkas API Q1 dan API Q2 belum ditemukan pada dua nama path yang diperkirakan (`src/content/services/konsultan-api-q1.yml` dan `konsultan-api-q2.yml`), maupun beberapa variasi nama umum. Karena itu, dua entri API tetap dicatat sebagai bagian dari daftar kerja yang dibahas, tetapi status keberadaan/slug aktifnya harus diverifikasi dari inventaris konten sebelum dianggap sebagai dua halaman existing atau sebelum menentukan pasangan URL. Jangan membuat halaman duplikat jika konten API tersebut ternyata sudah ada dengan slug berbeda.
+**Catatan nomenklatur dan inventaris:** API Q1, API Q2, dan IATF 16949 bukan standar ISO, meskipun termasuk portofolio layanan PEI Sinergi. HACCP dan SMK3 PP 50/2012 juga termasuk inventaris layanan dan harus diperlakukan sebagai pasangan konten tersendiri. Repository memiliki 15 berkas layanan aktif: 12 layanan ISO, satu halaman IATF 16949, satu halaman HACCP, satu halaman SMK3 PP 50/2012, serta satu halaman gabungan API Q1 & API Q2. Karena API Q1/Q2 berbagi satu slug (`konsultan-api-q1-q2`), rencana Kelompok B saat ini adalah satu halaman konsultasi gabungan dengan slug yang sepadan. Perubahan menjadi dua halaman hanya boleh dilakukan setelah analisis intent, substansi layanan, dan keputusan URL secara eksplisit. Jangan membuat halaman API duplikat.
 
 ## 5. Pedoman diferensiasi konten
 
@@ -311,13 +311,13 @@ Jangan mempertahankan dua halaman hanya demi memenuhi target 28 URL jika data da
 ## 11. Tahapan pelaksanaan yang disarankan
 
 ### Tahap 1 — Audit dan inventarisasi
-- verifikasi seluruh 14 layanan Konsultan ISO yang aktif;
+- verifikasi seluruh 15 halaman layanan Konsultan yang aktif;
 - catat slug, title, H1, meta description, struktur konten, FAQ, CTA, dan status publikasi;
 - catat baseline Google Search Console;
 - pastikan nomenklatur dan edisi standar akurat.
 
 ### Tahap 2 — Master Content Architecture
-- buat matriks 14 pasangan halaman;
+- buat matriks 15 pasangan halaman;
 - definisikan search intent hipotesis tiap pasangan;
 - tentukan pembeda editorial dan outline;
 - tetapkan slug, title, H1, meta description, CTA, FAQ, serta internal link;
@@ -390,7 +390,7 @@ Jangan mempertahankan dua halaman hanya demi memenuhi target 28 URL jika data da
 
 Strategi Dual Semantic SEO merupakan eksperimen pengembangan arsitektur konten PEI Sinergi untuk membangun diferensiasi yang konsisten antara “Konsultan ISO” dan “Konsultasi ISO”.
 
-Rencana awalnya adalah 14 pasangan atau 28 halaman layanan. Kelompok Konsultan ISO menekankan identitas, kompetensi, peran, dan kapabilitas pendampingan. Kelompok Konsultasi ISO menekankan kebutuhan organisasi, proses konsultatif, analisis, rekomendasi, dan keluaran konsultasi.
+Rencana yang dikoreksi adalah 15 pasangan atau 30 halaman layanan, dengan API Q1 dan API Q2 tetap berada dalam satu pasangan halaman gabungan selama struktur layanan dan URL existing belum diubah. Kelompok Konsultan ISO menekankan identitas, kompetensi, peran, dan kapabilitas pendampingan. Kelompok Konsultasi ISO menekankan kebutuhan organisasi, proses konsultatif, analisis, rekomendasi, dan keluaran konsultasi.
 
 Kekuatan strategi ini tidak terletak pada banyaknya halaman, tetapi pada kemampuan setiap halaman menjawab kebutuhan pengguna yang berbeda dengan informasi yang akurat dan bermanfaat. Jika sinyal tersebut konsisten, Google dapat menunjukkan pemahaman melalui pola indeksasi dan hasil pencarian. Hal itu harus diuji, bukan diasumsikan.
 
