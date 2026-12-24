@@ -1,21 +1,22 @@
 ---
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
 interface Props {
-  title: string;
-  titleId: string;
-  intro: string;
-  items: string[];
+  block: Record<string, any>;
+  ctx: BlockContext;
 }
 
-const { title, titleId, intro, items } = Astro.props;
+const { block, ctx } = Astro.props;
+const items = ctx.contentSources.deliverables ?? [];
 ---
-
 <div class="deliverables-panel">
   <div class="deliverables-panel__head">
-    <h2 id={titleId} class="block-title deliverables-panel__title">{title}</h2>
-    <p class="deliverables-panel__intro">{intro}</p>
+    <h2 id={ctx.titleId} class="block-title deliverables-panel__title">{block.title}</h2>
+    <p class="deliverables-panel__intro">{block.intro}</p>
   </div>
   <ol class="deliverables-panel__list">
-    {items.map((item, index) => (
+    {items.map((item: string, index: number) => (
       <li class="deliverables-panel__item">
         <span class="deliverables-panel__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
         <p class="deliverables-panel__text">{item}</p>

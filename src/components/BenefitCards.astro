@@ -1,5 +1,8 @@
 ---
-export interface BenefitCardItem {
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
+interface BenefitCardItem {
   eyebrow?: string | null;
   title: string;
   description: string;
@@ -7,24 +10,30 @@ export interface BenefitCardItem {
 }
 
 interface Props {
-  items: BenefitCardItem[];
-  variant?: 'default' | 'accent' | 'compact' | 'featured';
+  block: Record<string, any>;
+  ctx: BlockContext;
 }
 
-const { items, variant = 'default' } = Astro.props;
+const { block, ctx } = Astro.props;
+const items = Array.isArray(block.items) ? block.items : [];
 ---
-
-<div class:list={["benefit-cards", `benefit-cards--${variant}`]} role="list">
-  {items.map((item, index) => (
-    <article class:list={["benefit-card", variant === "featured" && index === 0 && "benefit-card--featured"]} role="listitem">
-      <div class="benefit-card__content">
-        {item.eyebrow && <p class="benefit-card__eyebrow">{item.eyebrow}</p>}
-        <h3 class="benefit-card__title">{item.title}</h3>
-        <p class="benefit-card__description">{item.description}</p>
-        {item.detail && <p class="benefit-card__detail">{item.detail}</p>}
-      </div>
-    </article>
-  ))}
+<div class="block-benefits">
+  {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+  {block.description && <p class="block-description">{block.description}</p>}
+  {items.length > 0 && (
+    <div class="benefit-cards" role="list">
+      {items.map((item: BenefitCardItem, index: number) => (
+        <article class:list={["benefit-card", index === 0 && "benefit-card--featured"]} role="listitem">
+          <div class="benefit-card__content">
+            {item.eyebrow && <p class="benefit-card__eyebrow">{item.eyebrow}</p>}
+            <h3 class="benefit-card__title">{item.title}</h3>
+            <p class="benefit-card__description">{item.description}</p>
+            {item.detail && <p class="benefit-card__detail">{item.detail}</p>}
+          </div>
+        </article>
+      ))}
+    </div>
+  )}
 </div>
 
 <style>
@@ -74,9 +83,6 @@ const { items, variant = 'default' } = Astro.props;
 
   .benefit-card__content { min-width: 0; }
 
-  .benefit-cards--accent .benefit-card { border-top: 3px solid var(--brand-orange, #c2410c); }
-  .benefit-cards--compact .benefit-card { padding: 1rem; gap: .65rem; }
-  .benefit-cards--compact .benefit-card::before { width: 1.75rem; height: 1.75rem; }
   .benefit-card--featured { grid-column: span 2; background: var(--brand-contrast-deep, #0b355b); border-color: var(--brand-contrast-deep, #0b355b); color: #fff; }
   .benefit-card--featured .benefit-card__title,
   .benefit-card--featured .benefit-card__detail { color: #fff; }

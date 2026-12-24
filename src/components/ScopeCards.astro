@@ -1,5 +1,8 @@
 ---
-export interface ScopeCardItem {
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
+interface ScopeCardItem {
   category?: string | null;
   title: string;
   description: string;
@@ -7,33 +10,39 @@ export interface ScopeCardItem {
 }
 
 interface Props {
-  items: ScopeCardItem[];
-  variant?: 'default' | 'compact' | 'featured';
+  block: Record<string, any>;
+  ctx: BlockContext;
 }
 
-const { items, variant = 'default' } = Astro.props;
+const { block, ctx } = Astro.props;
+const items = Array.isArray(block.items) ? block.items : [];
 ---
-
-<div class:list={["scope-cards", `scope-cards--${variant}`]}>
-  {items.map((item, index) => (
-    <article class:list={["scope-card", variant === "featured" && index === 0 && "scope-card--featured"]}>
-      <div class="scope-card__body">
-        <div class="scope-card__heading">
-          <span class="scope-card__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-          <div class="scope-card__heading-copy">
-            {item.category && <p class="scope-card__category">{item.category}</p>}
-            <h3 class="scope-card__title">{item.title}</h3>
+<div class="block-scope">
+  {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+  {block.description && <p class="block-description">{block.description}</p>}
+  {items.length > 0 && (
+    <div class="scope-cards">
+      {items.map((item: ScopeCardItem, index: number) => (
+        <article class="scope-card">
+          <div class="scope-card__body">
+            <div class="scope-card__heading">
+              <span class="scope-card__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+              <div class="scope-card__heading-copy">
+                {item.category && <p class="scope-card__category">{item.category}</p>}
+                <h3 class="scope-card__title">{item.title}</h3>
+              </div>
+            </div>
+            <p class="scope-card__description">{item.description}</p>
+            {item.points && item.points.length > 0 && (
+              <ul class="scope-card__points">
+                {item.points.map((point) => <li>{point}</li>)}
+              </ul>
+            )}
           </div>
-        </div>
-        <p class="scope-card__description">{item.description}</p>
-        {item.points && item.points.length > 0 && (
-          <ul class="scope-card__points">
-            {item.points.map((point) => <li>{point}</li>)}
-          </ul>
-        )}
-      </div>
-    </article>
-  ))}
+        </article>
+      ))}
+    </div>
+  )}
 </div>
 
 <style>
@@ -109,18 +118,11 @@ const { items, variant = 'default' } = Astro.props;
     font-size: 1em;
   }
 
-  .scope-cards--compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.25rem; }
-  .scope-cards--compact .scope-card { grid-template-columns: 2.25rem minmax(0, 1fr); gap: .75rem; padding-block: 1rem; }
-  .scope-cards--compact .scope-card__number { width: 2rem; height: 2rem; }
-  .scope-card--featured { padding: 1.25rem; border: 1px solid var(--brand-orange, #c2410c); border-radius: var(--radius-lg, 1.25rem); background: var(--brand-orange-soft, #fff3e6); }
-  .scope-card--featured .scope-card__number { background: var(--brand-orange-container, #ffedd5); border-color: var(--brand-orange-deep, #9a3412); }
-
   @media (max-width: 1023px) {
-    .scope-cards--compact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .scope-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 
   @media (max-width: 767px) {
-    .scope-cards,
-    .scope-cards--compact { grid-template-columns: minmax(0, 1fr); }
+    .scope-cards { grid-template-columns: minmax(0, 1fr); }
   }
 </style>

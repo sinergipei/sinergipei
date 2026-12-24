@@ -1,26 +1,33 @@
 ---
+import '../styles/blocks.css';
+import type { AstroComponentFactory } from 'astro';
 import SectionShell from './SectionShell.astro';
 import LayoutContainer from './LayoutContainer.astro';
-import ContentCard from './ContentCard.astro';
-import ProcessSteps from './ProcessSteps.astro';
+import BentoGrid from './BentoGrid.astro';
+import BentoMosaic from './BentoMosaic.astro';
+import EditorialSection from './EditorialSection.astro';
+import StandardOverview from './StandardOverview.astro';
+import AudienceMosaic from './AudienceMosaic.astro';
+import DeliverablesPanel from './DeliverablesPanel.astro';
+import StatementBand from './StatementBand.astro';
+import ConsultantIntro from './ConsultantIntro.astro';
+import LinkedParagraph from './LinkedParagraph.astro';
 import BenefitCards from './BenefitCards.astro';
 import ScopeCards from './ScopeCards.astro';
 import ProblemSection from './ProblemSection.astro';
-import CTA from './CTA.astro';
-import RichParagraph from './RichParagraph.astro';
-import AudienceMosaic from './AudienceMosaic.astro';
-import DeliverablesPanel from './DeliverablesPanel.astro';
-import StandardOverview from './StandardOverview.astro';
+import ProblemSectionSplit from './ProblemSectionSplit.astro';
+import CollectionListing from './CollectionListing.astro';
+import NumberedSteps from './NumberedSteps.astro';
+import ProcessSplit from './ProcessSplit.astro';
 import FaqAccordion from './FaqAccordion.astro';
 import FaqAccordionNumbered from './FaqAccordionNumbered.astro';
 import FaqAccordionSplit from './FaqAccordionSplit.astro';
 import FaqAccordionCards from './FaqAccordionCards.astro';
 import FaqAccordionFeatured from './FaqAccordionFeatured.astro';
 import FaqAccordionMinimal from './FaqAccordionMinimal.astro';
-import StatementBand from './StatementBand.astro';
-import ConsultantIntro from './ConsultantIntro.astro';
-import BentoMosaic from './BentoMosaic.astro';
-import ProcessSplit from './ProcessSplit.astro';
+import SummaryBlock from './SummaryBlock.astro';
+import ScheduleList from './ScheduleList.astro';
+import CallToAction from './CallToAction.astro';
 
 export interface ListingCardItem {
   id: number;
@@ -34,21 +41,83 @@ export interface ListingCardItem {
   image?: { src: string; alt: string } | null;
 }
 
+export interface ContentSources {
+  standard?: { code: string; edition?: string | null };
+  audience?: string[];
+  deliverables?: string[];
+}
+
+export interface BlockCollections {
+  services?: ListingCardItem[];
+  trainings?: ListingCardItem[];
+  schedules?: ListingCardItem[];
+  articles?: ListingCardItem[];
+}
+
+/** Konteks seragam yang dikirim ke setiap komponen blok bersama `block`.
+ *  Komponen blok hanya menerima `{ block, ctx }` (satu pola pemanggilan). */
+export interface BlockContext {
+  titleId?: string;
+  detailActionLabel: string;
+  faqItems: { question: string; answer: string }[];
+  contentSources: ContentSources;
+  collections: BlockCollections;
+}
+
 export interface Props {
   blocks: Record<string, any>[];
   detailActionLabel: string;
   faqItems?: { question: string; answer: string }[];
-  contentSources?: { standard?: { code: string; edition?: string | null }; audience?: string[]; deliverables?: string[] };
-  collections?: {
-    services?: ListingCardItem[];
-    trainings?: ListingCardItem[];
-    schedules?: ListingCardItem[];
-    articles?: ListingCardItem[];
-  };
+  contentSources?: ContentSources;
+  collections?: BlockCollections;
+}
+
+/** Registry tunggal: `component:` dari frontmatter memilih komponen Astro.
+ *  Nama yang tidak dikenal harus gagal, bukan diam-diam difallback. */
+const components: Record<string, AstroComponentFactory> = {
+  'bento-grid': BentoGrid,
+  'bento-mosaic': BentoMosaic,
+  'bento-2x2-featured': BentoGrid,
+  'bento-2x2-editorial': BentoGrid,
+  'bento-2x2-alternating': BentoGrid,
+  'benefit-cards': BenefitCards,
+  'scope-cards': ScopeCards,
+  'problem-section': ProblemSection,
+  'problem-section-split': ProblemSectionSplit,
+  'collection-listing': CollectionListing,
+  'editorial-section': EditorialSection,
+  'standard-overview': StandardOverview,
+  'audience-mosaic': AudienceMosaic,
+  'deliverables-panel': DeliverablesPanel,
+  'statement-band': StatementBand,
+  'consultant-intro': ConsultantIntro,
+  'rich-paragraph': LinkedParagraph,
+  'numbered-steps': NumberedSteps,
+  'process-split': ProcessSplit,
+  'faq-accordion': FaqAccordion,
+  'faq-accordion-numbered': FaqAccordionNumbered,
+  'faq-accordion-split': FaqAccordionSplit,
+  'faq-accordion-cards': FaqAccordionCards,
+  'faq-accordion-featured': FaqAccordionFeatured,
+  'faq-accordion-minimal': FaqAccordionMinimal,
+  'summary-grid': SummaryBlock,
+  'schedule-list': ScheduleList,
+  'call-to-action': CallToAction,
+};
+
+function componentFor(block: Record<string, any>): AstroComponentFactory {
+  const Component = components[block.component as string];
+  if (!Component) {
+    throw new Error(
+      `Blok ${block.id} memakai component "${String(block.component)}" yang tidak dikenal. Daftar: ${Object.keys(components).join(', ')}.`,
+    );
+  }
+  return Component;
 }
 
 const { blocks, detailActionLabel, faqItems = [], collections = {}, contentSources = {} } = Astro.props;
 const renderableBlocks = blocks.filter((block) => block.type !== 'hero');
+
 for (const block of renderableBlocks) {
   if (block.type === 'content-section' && block.source === 'standard' && !contentSources.standard?.code) {
     throw new Error(`Blok ${block.id} memerlukan sumber standard yang tidak kosong.`);
@@ -57,593 +126,24 @@ for (const block of renderableBlocks) {
     throw new Error(`Blok ${block.id} memerlukan sumber ${block.source} yang tidak kosong.`);
   }
 }
-const faqComponents = {
-  'faq-accordion': FaqAccordion,
-  'faq-accordion-numbered': FaqAccordionNumbered,
-  'faq-accordion-split': FaqAccordionSplit,
-  'faq-accordion-cards': FaqAccordionCards,
-  'faq-accordion-featured': FaqAccordionFeatured,
-  'faq-accordion-minimal': FaqAccordionMinimal,
-} as const;
-
-const faqComponentFor = (block: Record<string, any>) => {
-  const Component = faqComponents[block.component as keyof typeof faqComponents];
-  if (!Component) {
-    throw new Error(`Blok faq ${block.id} memakai component "${block.component}" yang tidak dikenal. Daftar: ${Object.keys(faqComponents).join(', ')}.`);
-  }
-  return Component;
-};
 ---
 
 {renderableBlocks.map((block) => {
+  const Component = componentFor(block);
   const titleId = block.title ? `${block.id}-title` : undefined;
-  const sourceItems = block.type === 'listing'
-    ? (collections[block.source as keyof typeof collections] ?? []).slice(0, block.limit ?? undefined)
-    : block.type === 'schedule-list'
-      ? (collections.schedules ?? [])
-      : [];
+  const ctx: BlockContext = {
+    titleId,
+    detailActionLabel,
+    faqItems,
+    contentSources,
+    collections,
+  };
 
   return (
-    <SectionShell id={block.id} kind={block.type} labelledby={titleId} variant={block.type === 'howto' && block.variant === 'split' ? 'process-split' : block.component}>
+    <SectionShell id={block.id} kind={block.type} labelledby={titleId} variant={block.component}>
       <LayoutContainer size={block.type === 'content-section' && block.layout === 'reading' ? 'reading' : 'wide'}>
-        {block.type === 'bento' && block.component === 'bento-mosaic' && (
-          <BentoMosaic blockId={block.id} eyebrow={block.eyebrow} title={block.title} titleId={titleId} description={block.description} items={block.items} />
-        )}
-
-        {block.type === 'content-section' && block.component === 'statement-band' && (
-          <StatementBand text={block.intro} />
-        )}
-
-        {block.type === 'content-section' && block.component === 'consultant-intro' && (
-          <ConsultantIntro eyebrow={block.eyebrow} title={block.title} titleId={titleId} intro={block.intro} image={block.image} slides={block.slides} slidesLabel={block.slidesLabel} slidesHint={block.slidesHint} />
-        )}
-
-        {block.type === 'bento' && block.component !== 'bento-mosaic' && (
-          <div class="block-bento">
-            <header class="block-header">
-              {block.eyebrow && <p class="block-eyebrow">{block.eyebrow}</p>}
-              {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-              {block.description && <p class="block-description">{block.description}</p>}
-            </header>
-            {Array.isArray(block.items) && block.items.length > 0 && (
-              <div class:list={['bento-grid', block.component !== 'bento-grid' && `bento-grid--${block.component.replace('bento-2x2-', '2x2-')}`]}>
-                {block.items.map((item: any, index: number) => (
-                  <article
-                    class:list={[
-                      'bento-grid__item',
-                      item.span && item.span !== 'default' && `bento-grid__item--${item.span}`,
-                      item.tone && item.tone !== 'default' && `bento-grid__item--${item.tone}`,
-                    ]}
-                    data-bento-item={item.id ?? `${block.id}-${index + 1}`}
-                  >
-                    {item.eyebrow && <p class="bento-grid__eyebrow">{item.eyebrow}</p>}
-                    <h3 class="bento-grid__title">{item.title}</h3>
-                    <p class="bento-grid__description">{item.description}</p>
-                    {item.href && (
-                      <a class="bento-grid__link" href={item.href}>
-                        {detailActionLabel} <span aria-hidden="true">→</span>
-                      </a>
-                    )}
-                  </article>
-                ))}
-              </div>
-            )}
-          </div>
-        )}
-
-        {block.type === 'linked-paragraph' && (
-          <div class="block-linked-paragraph">
-            <RichParagraph segments={block.segments} />
-          </div>
-        )}
-
-        {block.type === 'benefits' && (
-          <div class="block-benefits">
-            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-            {block.description && <p class="block-description">{block.description}</p>}
-            {Array.isArray(block.items) && block.items.length > 0 && (
-              <BenefitCards items={block.items} variant={block.variant} />
-            )}
-          </div>
-        )}
-
-        {block.type === 'scope' && (
-          <div class="block-scope">
-            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-            {block.description && <p class="block-description">{block.description}</p>}
-            {Array.isArray(block.items) && block.items.length > 0 && (
-              <ScopeCards items={block.items} variant={block.variant} />
-            )}
-          </div>
-        )}
-
-        {block.type === 'problems' && (
-          <div class="block-problems">
-            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-            <ProblemSection intro={block.intro} items={block.items} variant={block.variant} />
-          </div>
-        )}
-
-        {block.type === 'listing' && (
-          <div class="block-listing">
-            <header class="block-header block-header--split">
-              {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-              {block.action?.href && (
-                <a class="block-action-link" href={block.action.href}>
-                  {block.action.label} <span aria-hidden="true">→</span>
-                </a>
-              )}
-            </header>
-            {sourceItems.length > 0 && block.groups?.length ? (
-              <div class="service-groups">
-                {block.groups.map((group: any, groupIndex: number) => {
-                  const groupItems = sourceItems.filter((item) => item.categoryIds?.includes(group.id));
-                  return (
-                    <section class="service-group" aria-labelledby={`${block.id}-group-${group.id}`}>
-                      <header class="service-group__header">
-                        <h3 class="service-group__title" id={`${block.id}-group-${group.id}`}>{group.title}</h3>
-                        <p class="service-group__description">{group.description}</p>
-                      </header>
-                      <div class:list={['service-group__grid', `service-group__grid--${group.layout}`, `service-group__grid--rhythm-${groupIndex % 3}`]} data-service-category={group.id}>
-                        {groupItems.map((item) => (
-                          <ContentCard
-                            entryId={item.id}
-                            kind={item.kind}
-                            href={item.path}
-                            title={item.title}
-                            description={item.description}
-                            eyebrow={item.eyebrow}
-                            meta={item.meta}
-                            image={item.image}
-                            actionLabel={detailActionLabel}
-                          />
-                        ))}
-                      </div>
-                    </section>
-                  );
-                })}
-              </div>
-            ) : sourceItems.length > 0 && (
-              <div class="card-grid">
-                {sourceItems.map((item) => (
-                  <ContentCard
-                    entryId={item.id}
-                    kind={item.kind}
-                    href={item.path}
-                    title={item.title}
-                    description={item.description}
-                    eyebrow={item.eyebrow}
-                    meta={item.meta}
-                    image={item.image}
-                    actionLabel={detailActionLabel}
-                  />
-                ))}
-              </div>
-            )}
-          </div>
-        )}
-
-        {block.type === 'content-section' && block.component === 'editorial-section' && (
-          <div class:list={['block-editorial', `block-editorial--${block.component}`]}>
-            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-            {Array.isArray(block.content) && block.content.length > 0 && (
-              <div class="block-editorial__body">
-                {block.content.map((item: any) => <RichParagraph segments={item.segments} />)}
-              </div>
-            )}
-          </div>
-        )}
-
-        {block.type === 'content-section' && block.component === 'standard-overview' && (
-          <StandardOverview title={block.title} titleId={titleId} intro={block.intro} standard={contentSources.standard!} facts={block.facts} />
-        )}
-
-        {block.type === 'content-section' && block.component === 'audience-mosaic' && (
-          <AudienceMosaic title={block.title} titleId={titleId} intro={block.intro} lead={block.lead} items={contentSources.audience!} />
-        )}
-
-        {block.type === 'content-section' && block.component === 'deliverables-panel' && (
-          <DeliverablesPanel title={block.title} titleId={titleId} intro={block.intro} items={contentSources.deliverables!} />
-        )}
-
-        {block.type === 'howto' && block.variant === 'split' && (
-          <ProcessSplit eyebrow={block.eyebrow} title={block.title} titleId={titleId} description={block.description} steps={block.steps} />
-        )}
-
-        {block.type === 'howto' && block.variant !== 'split' && (
-          <div class="block-howto">
-            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-            {Array.isArray(block.steps) && block.steps.length > 0 && (
-              <ProcessSteps steps={block.steps} variant={block.variant} />
-            )}
-          </div>
-        )}
-
-        {block.type === 'faq' && (() => {
-          const FaqComponent = faqComponentFor(block);
-          return <FaqComponent title={block.title} titleId={titleId} items={faqItems} />;
-        })()}
-
-        {(block.type === 'training-summary' || block.type === 'schedule-summary') && (
-          <div class="block-summary">
-            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-            {Array.isArray(block.items) && block.items.length > 0 && (
-              <dl class="summary-grid">
-                {block.items.map((item: any) => (
-                  <div class="summary-grid__item">
-                    <dt class="summary-grid__label">{item.label}</dt>
-                    <dd class="summary-grid__value">{item.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            )}
-          </div>
-        )}
-
-        {block.type === 'schedule-list' && (
-          <div class="block-schedule-list">
-            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-            {sourceItems.length > 0 ? (
-              <div class="card-grid">
-                {sourceItems.map((item) => (
-                  <ContentCard
-                    entryId={item.id}
-                    kind={item.kind}
-                    href={item.path}
-                    title={item.title}
-                    description={item.description}
-                    eyebrow={item.eyebrow}
-                    meta={item.meta}
-                    image={item.image}
-                    actionLabel={detailActionLabel}
-                  />
-                ))}
-              </div>
-            ) : (
-              block.emptyMessage && <p class="block-empty">{block.emptyMessage}</p>
-            )}
-          </div>
-        )}
-
-        {block.type === 'cta' && (
-          <CTA
-            eyebrow={block.eyebrow}
-            title={block.title}
-            description={block.description}
-            primaryAction={block.action}
-            headingId={titleId}
-          />
-        )}
+        <Component block={block} ctx={ctx} />
       </LayoutContainer>
     </SectionShell>
   );
 })}
-
-<style>
-  :global(.page-section) {
-    padding-block: var(--space-section, 4rem);
-  }
-
-  .block-header {
-    max-width: 46rem;
-    margin-bottom: var(--space-group, 2rem);
-  }
-
-  .block-header--split {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 1rem;
-    max-width: none;
-  }
-
-  .block-eyebrow {
-    margin: 0 0 .5rem;
-    color: var(--brand-contrast, #0f4c81);
-    font-size: var(--type-label, .875rem);
-    font-weight: 800;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-  }
-
-  .block-title {
-    margin: 0;
-    color: var(--md-sys-color-on-surface, #291d18);
-  }
-
-  .block-description {
-    margin: .75rem 0 0;
-    max-width: 62ch;
-    color: var(--md-sys-color-on-surface-variant, #6b5349);
-    line-height: 1.65;
-  }
-
-  .block-action-link {
-    color: var(--brand-contrast, #0f4c81);
-    font-weight: 700;
-    text-decoration: none;
-  }
-
-  .block-action-link:hover {
-    color: var(--brand-orange, #c2410c);
-  }
-
-  .bento-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.25rem;
-  }
-
-  .bento-grid__item {
-    display: flex;
-    min-width: 0;
-    flex-direction: column;
-    gap: .75rem;
-    padding: var(--space-card, 1.5rem);
-    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    border-radius: 1.25rem;
-    background: var(--md-sys-color-surface-container-low, #fffdf9);
-    box-shadow: var(--elevation-1);
-    transition: box-shadow .2s ease, transform .2s ease;
-  }
-  .bento-grid__item:hover { box-shadow: var(--elevation-3); transform: translateY(-3px); }
-  @media (prefers-reduced-motion: reduce) {
-    .bento-grid__item { transition: none; }
-    .bento-grid__item:hover { transform: none; }
-  }
-
-  .bento-grid__item--wide {
-    grid-column: span 2;
-  }
-
-  .bento-grid--2x2-featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .bento-grid--2x2-featured .bento-grid__item:first-child { grid-row: span 2; min-height: 24rem; background: var(--brand-contrast-deep, #0b355b); border-color: var(--brand-contrast-deep, #0b355b); color: #fff; }
-  .bento-grid--2x2-featured .bento-grid__item:first-child :is(.bento-grid__title, .bento-grid__description) { color: #fff; }
-  .bento-grid--2x2-featured .bento-grid__item:first-child .bento-grid__eyebrow { color: var(--brand-orange-container, #ffedd5); }
-
-  .bento-grid--2x2-editorial { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; border-top: 2px solid var(--brand-contrast-deep, #0b355b); }
-  .bento-grid--2x2-editorial .bento-grid__item { padding: 1.5rem 0; border: 0; border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9); border-radius: 0; background: transparent; box-shadow: none; }
-  .bento-grid--2x2-editorial .bento-grid__item--wide { grid-column: auto; }
-
-  .bento-grid--2x2-alternating { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .bento-grid--2x2-alternating .bento-grid__item:nth-child(1) { background: var(--brand-contrast-deep, #0b355b); border-color: var(--brand-contrast-deep, #0b355b); color: #fff; }
-  .bento-grid--2x2-alternating .bento-grid__item:nth-child(1) :is(.bento-grid__title, .bento-grid__description) { color: #fff; }
-  .bento-grid--2x2-alternating .bento-grid__item:nth-child(2) { transform: translateY(1.5rem); }
-  .bento-grid--2x2-alternating .bento-grid__item:nth-child(3) { transform: translateY(-1.5rem); background: var(--brand-orange-container, #ffedd5); }
-  .bento-grid--2x2-alternating .bento-grid__item:nth-child(4) { background: var(--brand-orange, #c2410c); border-color: var(--brand-orange, #c2410c); color: #fff; }
-  .bento-grid--2x2-alternating .bento-grid__item:nth-child(4) :is(.bento-grid__title, .bento-grid__description) { color: #fff; }
-
-  .bento-grid__item--tall {
-    grid-row: span 2;
-  }
-
-  .bento-grid__item--contrast {
-    background: var(--brand-contrast-deep, #0b355b);
-    border-color: var(--brand-contrast-deep, #0b355b);
-    color: #ffffff;
-  }
-
-  .bento-grid__item--contrast .bento-grid__eyebrow,
-  .bento-grid__item--contrast .bento-grid__link {
-    color: var(--brand-orange-container, #ffedd5);
-  }
-
-  .bento-grid__item--contrast .bento-grid__title {
-    color: #ffffff;
-  }
-
-  .bento-grid__item--contrast .bento-grid__description {
-    color: #dbeafe;
-  }
-
-  .bento-grid__item--orange-soft {
-    background: var(--brand-orange-container, #ffedd5);
-    border-color: color-mix(in srgb, var(--brand-orange, #c2410c) 24%, transparent);
-    color: var(--brand-orange-container-ink, #431407);
-  }
-
-  .bento-grid__item--orange-soft .bento-grid__eyebrow,
-  .bento-grid__item--orange-soft .bento-grid__link {
-    color: var(--brand-contrast-deep, #0b355b);
-  }
-
-  .bento-grid__eyebrow {
-    margin: 0;
-    color: var(--md-sys-color-secondary, #c2410c);
-    font-size: .78rem;
-    font-weight: 700;
-    letter-spacing: .06em;
-    text-transform: uppercase;
-  }
-
-  .bento-grid__title {
-    margin: 0;
-    color: var(--md-sys-color-on-surface, #291d18);
-  }
-
-  .bento-grid__description {
-    margin: 0;
-    color: var(--md-sys-color-on-surface-variant, #6b5349);
-    line-height: 1.6;
-  }
-
-  .bento-grid__link {
-    margin-top: auto;
-    color: var(--md-sys-color-primary, #9a3412);
-    font-weight: 700;
-    text-decoration: none;
-  }
-
-  :global(.site-page:has(.service-groups)) { background: var(--brand-paper); }
-  .service-groups { display: grid; gap: clamp(2.25rem, 4vw, 3.5rem); }
-  .service-group { display: grid; gap: 1.25rem; }
-  .service-group__header {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(16rem, .8fr);
-    align-items: end;
-    gap: 1rem 2rem;
-    padding-bottom: 1rem;
-    border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-  }
-  .service-group__title {
-    margin: 0;
-    color: var(--brand-ink);
-    font-size: clamp(1.8rem, 3.4vw, 3rem);
-    font-weight: 800;
-    line-height: 1.02;
-    letter-spacing: -.055em;
-    text-wrap: balance;
-  }
-  .service-group__description {
-    margin: 0;
-    max-width: 52ch;
-    color: var(--brand-muted);
-    line-height: 1.6;
-  }
-  .service-group__grid {
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    gap: 1.25rem;
-    align-items: stretch;
-  }
-  .service-group__grid > :global(.content-card) { grid-column: span 6; min-height: 100%; }
-  .service-group__grid--four > :global(.content-card):nth-child(1),
-  .service-group__grid--four > :global(.content-card):nth-child(4) { grid-column: span 7; }
-  .service-group__grid--four > :global(.content-card):nth-child(2),
-  .service-group__grid--four > :global(.content-card):nth-child(3) { grid-column: span 5; }
-  .service-group__grid--three > :global(.content-card):nth-child(1) { grid-column: span 7; }
-  .service-group__grid--three > :global(.content-card):nth-child(2) { grid-column: span 5; }
-  .service-group__grid--three > :global(.content-card):nth-child(3) { grid-column: 1 / -1; }
-  .service-group__grid--two > :global(.content-card):nth-child(1) { grid-column: span 7; }
-  .service-group__grid--two > :global(.content-card):nth-child(2) { grid-column: span 5; }
-
-  /* Rhythm 1: mirrored, so the wide card moves to the right. */
-  .service-group__grid--rhythm-1.service-group__grid--four > :global(.content-card):nth-child(1),
-  .service-group__grid--rhythm-1.service-group__grid--four > :global(.content-card):nth-child(4) { grid-column: span 5; }
-  .service-group__grid--rhythm-1.service-group__grid--four > :global(.content-card):nth-child(2),
-  .service-group__grid--rhythm-1.service-group__grid--four > :global(.content-card):nth-child(3) { grid-column: span 7; }
-  .service-group__grid--rhythm-1.service-group__grid--three > :global(.content-card):nth-child(1),
-  .service-group__grid--rhythm-1.service-group__grid--two > :global(.content-card):nth-child(1) { grid-column: span 5; }
-  .service-group__grid--rhythm-1.service-group__grid--three > :global(.content-card):nth-child(2),
-  .service-group__grid--rhythm-1.service-group__grid--two > :global(.content-card):nth-child(2) { grid-column: span 7; }
-
-  /* Rhythm 2: stronger 8/4 contrast. */
-  .service-group__grid--rhythm-2.service-group__grid--four > :global(.content-card):nth-child(1),
-  .service-group__grid--rhythm-2.service-group__grid--four > :global(.content-card):nth-child(4) { grid-column: span 4; }
-  .service-group__grid--rhythm-2.service-group__grid--four > :global(.content-card):nth-child(2),
-  .service-group__grid--rhythm-2.service-group__grid--four > :global(.content-card):nth-child(3) { grid-column: span 8; }
-  .service-group__grid--rhythm-2.service-group__grid--three > :global(.content-card):nth-child(1),
-  .service-group__grid--rhythm-2.service-group__grid--two > :global(.content-card):nth-child(1) { grid-column: span 8; }
-  .service-group__grid--rhythm-2.service-group__grid--three > :global(.content-card):nth-child(2),
-  .service-group__grid--rhythm-2.service-group__grid--two > :global(.content-card):nth-child(2) { grid-column: span 4; }
-  .service-group__grid :global(.content-card__media) { aspect-ratio: 16 / 6; }
-
-  /* Card tones follow the home bento palette; the sequence rotates per group rhythm. */
-  .service-group__grid > :global(.content-card) { --tone-bg: var(--brand-paper-raised); --tone-fg: var(--brand-ink); --tone-muted: var(--brand-muted); --tone-chip-bg: #fff; --tone-chip-fg: var(--brand-ink); --tone-action: var(--brand-flame); }
-  .service-group__grid > :global(.content-card) { --card-bg: var(--tone-bg); --card-fg: var(--tone-fg); --card-muted: var(--tone-muted); --card-chip-bg: var(--tone-chip-bg); --card-chip-fg: var(--tone-chip-fg); --card-action: var(--tone-action); }
-  .service-group__grid--rhythm-0 > :global(.content-card):nth-child(4n + 1),
-  .service-group__grid--rhythm-1 > :global(.content-card):nth-child(4n + 2),
-  .service-group__grid--rhythm-2 > :global(.content-card):nth-child(4n + 3) { --tone-bg: var(--brand-ink); --tone-fg: #fff; --tone-muted: #d5e2ec; --tone-chip-bg: var(--brand-flame-light); --tone-chip-fg: var(--brand-ink); --tone-action: var(--brand-flame-light); }
-  .service-group__grid--rhythm-0 > :global(.content-card):nth-child(4n + 2),
-  .service-group__grid--rhythm-1 > :global(.content-card):nth-child(4n + 3),
-  .service-group__grid--rhythm-2 > :global(.content-card):nth-child(4n + 4) { --tone-bg: var(--brand-sky-card); }
-  .service-group__grid--rhythm-0 > :global(.content-card):nth-child(4n + 3),
-  .service-group__grid--rhythm-1 > :global(.content-card):nth-child(4n + 4),
-  .service-group__grid--rhythm-2 > :global(.content-card):nth-child(4n + 1) { --tone-bg: var(--brand-sand); }
-  .service-group__grid--rhythm-0 > :global(.content-card):nth-child(4n + 4),
-  .service-group__grid--rhythm-1 > :global(.content-card):nth-child(4n + 1),
-  .service-group__grid--rhythm-2 > :global(.content-card):nth-child(4n + 2) { --tone-bg: var(--brand-sage); }
-  .service-group__grid :global(.content-card__body) { padding: clamp(1.1rem, 2vw, 1.75rem); }
-
-  .card-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
-  }
-
-  .block-benefits,
-  .block-scope,
-  .block-problems { display: grid; gap: 1rem; }
-
-  .block-editorial__body {
-    display: grid;
-    gap: 1rem;
-    margin-top: 1.25rem;
-    max-width: 68ch;
-    color: var(--md-sys-color-on-surface, #291d18);
-    line-height: 1.7;
-  }
-
-  .block-editorial__body p {
-    margin: 0;
-  }
-
-  .summary-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-    gap: 1rem;
-    margin: 1.5rem 0 0;
-  }
-
-  .summary-grid__item {
-    padding: 1.25rem;
-    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    border-radius: 1rem;
-    background: var(--md-sys-color-surface-container-low, #fffdf9);
-  }
-
-  .summary-grid__label {
-    font-size: .82rem;
-    font-weight: 700;
-    letter-spacing: .04em;
-    text-transform: uppercase;
-    color: var(--md-sys-color-on-surface-variant, #6b5349);
-  }
-
-  .summary-grid__value {
-    margin: .4rem 0 0;
-    font-size: 1.05rem;
-    font-weight: 600;
-    color: var(--md-sys-color-on-surface, #291d18);
-  }
-
-  .block-empty {
-    margin: 1rem 0 0;
-    color: var(--md-sys-color-on-surface-variant, #6b5349);
-  }
-
-
-  @media (max-width: 1023px) {
-    .service-group__header { grid-template-columns: 1fr; }
-    .service-group__grid > :global(.content-card) { grid-column: span 6 !important; }
-    .bento-grid,
-    .card-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .bento-grid__item--wide {
-      grid-column: span 2;
-    }
-    .bento-grid--2x2-featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
-
-  @media (max-width: 639px) {
-    .service-group__grid > :global(.content-card) { grid-column: 1 / -1 !important; }
-    .service-group__grid :global(.content-card__media) { aspect-ratio: 16 / 9; }
-    .bento-grid,
-    .card-grid {
-      grid-template-columns: minmax(0, 1fr);
-    }
-    .bento-grid__item--wide,
-    .bento-grid__item--tall {
-      grid-column: auto;
-      grid-row: auto;
-    }
-    .bento-grid--2x2-featured,
-    .bento-grid--2x2-editorial,
-    .bento-grid--2x2-alternating { grid-template-columns: minmax(0, 1fr); }
-    .bento-grid--2x2-featured .bento-grid__item:first-child { grid-row: auto; min-height: 16rem; }
-    .bento-grid--2x2-alternating .bento-grid__item:nth-child(2),
-    .bento-grid--2x2-alternating .bento-grid__item:nth-child(3) { transform: none; }
-  }
-</style>

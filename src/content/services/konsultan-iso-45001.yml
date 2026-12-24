@@ -146,7 +146,6 @@ blocks:
     intro:
       - "Bahaya dapat muncul dari mesin, bahan, lingkungan kerja, metode, beban kerja, interaksi manusia, kontraktor, maupun perubahan proses."
       - "Jika pengendalian berjalan terpisah, organisasi dapat kesulitan memastikan bahwa risiko telah dinilai, tindakan pencegahan diterapkan, pekerja dilibatkan, dan efektivitasnya diperiksa."
-    variant: stacked
     items:
       - title: "Bahaya belum terpetakan menyeluruh"
         description: "Identifikasi belum mencakup aktivitas rutin dan nonrutin, perubahan, kontraktor, serta kondisi darurat yang relevan."
@@ -163,7 +162,6 @@ blocks:
     id: manfaat-pendampingan-iso-45001
     title: "K3 lebih terarah, partisipatif, dan terukur"
     description: "Pendampingan membantu organisasi membangun mekanisme pengelolaan K3 yang sesuai dengan konteks dan tingkat risikonya."
-    variant: featured
     items:
       - eyebrow: "Pencegahan"
         title: "Bahaya dan risiko lebih dipahami"
@@ -238,7 +236,6 @@ blocks:
     id: ruang-lingkup-pendampingan-k3
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan disesuaikan dengan konteks organisasi dan hasil analisis awal."
-    variant: default
     items:
       - category: "Konteks dan kepemimpinan"
         title: "Menetapkan arah sistem"
@@ -280,7 +277,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-iso-45001
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan ruang lingkup"
         description: "Memahami aktivitas, lokasi, jumlah dan karakteristik pekerja, proses, serta tujuan organisasi."

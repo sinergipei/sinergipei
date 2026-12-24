@@ -1,0 +1,24 @@
+---
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
+interface Props {
+  block: Record<string, any>;
+  ctx: BlockContext;
+}
+
+const { block, ctx } = Astro.props;
+---
+<div class="block-summary">
+  {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+  {Array.isArray(block.items) && block.items.length > 0 && (
+    <dl class="summary-grid">
+      {block.items.map((item: any) => (
+        <div class="summary-grid__item">
+          <dt class="summary-grid__label">{item.label}</dt>
+          <dd class="summary-grid__value">{item.value}</dd>
+        </div>
+      ))}
+    </dl>
+  )}
+</div>

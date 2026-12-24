@@ -1,23 +1,24 @@
 ---
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
 interface Props {
-  title: string;
-  titleId: string;
-  intro: string;
-  lead?: string[];
-  items: string[];
+  block: Record<string, any>;
+  ctx: BlockContext;
 }
 
-const { title, titleId, intro, lead = [], items } = Astro.props;
+const { block, ctx } = Astro.props;
+const items = ctx.contentSources.audience ?? [];
+const lead = Array.isArray(block.lead) ? block.lead : [];
 ---
-
 <div class="audience-mosaic">
   <div class="audience-mosaic__lead">
-    <h2 id={titleId} class="block-title audience-mosaic__title">{title}</h2>
-    <p class="audience-mosaic__intro">{intro}</p>
-    {lead.map((paragraph) => <p class="audience-mosaic__intro">{paragraph}</p>)}
+    <h2 id={ctx.titleId} class="block-title audience-mosaic__title">{block.title}</h2>
+    <p class="audience-mosaic__intro">{block.intro}</p>
+    {lead.map((paragraph: string) => <p class="audience-mosaic__intro">{paragraph}</p>)}
   </div>
   <ul class="audience-mosaic__list">
-    {items.map((item, index) => (
+    {items.map((item: string, index: number) => (
       <li class="audience-mosaic__item">
         <span class="audience-mosaic__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
         <span class="audience-mosaic__text">{item}</span>

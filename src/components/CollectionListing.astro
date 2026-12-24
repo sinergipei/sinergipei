@@ -1,0 +1,69 @@
+---
+import ContentCard from './ContentCard.astro';
+import '../styles/blocks.css';
+import type { BlockContext, ListingCardItem } from './BlockRenderer.astro';
+
+interface Props {
+  block: Record<string, any>;
+  ctx: BlockContext;
+}
+
+const { block, ctx } = Astro.props;
+const sourceItems = (ctx.collections[block.source as keyof typeof ctx.collections] ?? []).slice(0, block.limit ?? undefined);
+---
+<div class="block-listing">
+  <header class="block-header block-header--split">
+    {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+    {block.action?.href && (
+      <a class="block-action-link" href={block.action.href}>
+        {block.action.label} <span aria-hidden="true">→</span>
+      </a>
+    )}
+  </header>
+  {sourceItems.length > 0 && block.groups?.length ? (
+    <div class="service-groups">
+      {block.groups.map((group: any, groupIndex: number) => {
+        const groupItems = sourceItems.filter((item) => item.categoryIds?.includes(group.id));
+        return (
+          <section class="service-group" aria-labelledby={`${block.id}-group-${group.id}`}>
+            <header class="service-group__header">
+              <h3 class="service-group__title" id={`${block.id}-group-${group.id}`}>{group.title}</h3>
+              <p class="service-group__description">{group.description}</p>
+            </header>
+            <div class:list={['service-group__grid', `service-group__grid--${group.layout}`, `service-group__grid--rhythm-${groupIndex % 3}`]} data-service-category={group.id}>
+              {groupItems.map((item) => (
+                <ContentCard
+                  entryId={item.id}
+                  kind={item.kind}
+                  href={item.path}
+                  title={item.title}
+                  description={item.description}
+                  eyebrow={item.eyebrow}
+                  meta={item.meta}
+                  image={item.image}
+                  actionLabel={ctx.detailActionLabel}
+                />
+              ))}
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  ) : sourceItems.length > 0 && (
+    <div class="card-grid">
+      {sourceItems.map((item) => (
+        <ContentCard
+          entryId={item.id}
+          kind={item.kind}
+          href={item.path}
+          title={item.title}
+          description={item.description}
+          eyebrow={item.eyebrow}
+          meta={item.meta}
+          image={item.image}
+          actionLabel={ctx.detailActionLabel}
+        />
+      ))}
+    </div>
+  )}
+</div>

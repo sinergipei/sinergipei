@@ -6,13 +6,12 @@ export interface ProcessStepItem {
 
 interface Props {
   steps: ProcessStepItem[];
-  variant?: 'grid' | 'vertical';
 }
 
-const { steps, variant = 'grid' } = Astro.props;
+const { steps } = Astro.props;
 ---
 
-<ol class:list={["process-steps", `process-steps--${variant}`]}>
+<ol class="process-steps process-steps--vertical">
   {steps.map((step, index) => (
     <li class="process-step">
       <div class="process-step__marker" aria-hidden="true">

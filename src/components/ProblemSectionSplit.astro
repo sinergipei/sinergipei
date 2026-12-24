@@ -1,0 +1,33 @@
+---
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
+interface Props {
+  block: Record<string, any>;
+  ctx: BlockContext;
+}
+
+const { block, ctx } = Astro.props;
+const intro = Array.isArray(block.intro) ? block.intro : [];
+const items = Array.isArray(block.items) ? block.items : [];
+---
+<div class="block-problems">
+  {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+  <div class="problem-section">
+    <div class="problem-section__lead">
+      <span class="problem-section__marker" aria-hidden="true">!</span>
+      {intro.length > 0 && <div class="problem-section__intro">{intro.map((paragraph: string) => <p>{paragraph}</p>)}</div>}
+    </div>
+    <ul class="problem-section__list">
+      {items.map((item: any, index: number) => (
+        <li class="problem-section__item">
+          <span class="problem-section__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+          <div>
+            <h3 class="problem-section__title">{item.title}</h3>
+            <p class="problem-section__description">{item.description}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</div>

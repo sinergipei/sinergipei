@@ -1,0 +1,42 @@
+---
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
+interface Props {
+  block: Record<string, any>;
+  ctx: BlockContext;
+}
+
+const { block, ctx } = Astro.props;
+const gridModifier = block.component !== 'bento-grid' ? `bento-grid--${block.component.replace('bento-2x2-', '2x2-')}` : '';
+---
+<div class="block-bento">
+  <header class="block-header">
+    {block.eyebrow && <p class="block-eyebrow">{block.eyebrow}</p>}
+    {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+    {block.description && <p class="block-description">{block.description}</p>}
+  </header>
+  {Array.isArray(block.items) && block.items.length > 0 && (
+    <div class:list={['bento-grid', gridModifier]}>
+      {block.items.map((item: any, index: number) => (
+        <article
+          class:list={[
+            'bento-grid__item',
+            item.span && item.span !== 'default' && `bento-grid__item--${item.span}`,
+            item.tone && item.tone !== 'default' && `bento-grid__item--${item.tone}`,
+          ]}
+          data-bento-item={item.id ?? `${block.id}-${index + 1}`}
+        >
+          {item.eyebrow && <p class="bento-grid__eyebrow">{item.eyebrow}</p>}
+          <h3 class="bento-grid__title">{item.title}</h3>
+          <p class="bento-grid__description">{item.description}</p>
+          {item.href && (
+            <a class="bento-grid__link" href={item.href}>
+              {ctx.detailActionLabel} <span aria-hidden="true">→</span>
+            </a>
+          )}
+        </article>
+      ))}
+    </div>
+  )}
+</div>

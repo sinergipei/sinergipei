@@ -151,7 +151,6 @@ blocks:
     intro:
       - "Kualitas pengalaman belajar dipengaruhi oleh kesesuaian kurikulum, kompetensi pendidik, sumber daya, dukungan peserta didik, proses evaluasi, dan komunikasi dengan pihak berkepentingan."
       - "Ketika proses tersebut berjalan sendiri-sendiri, organisasi dapat kesulitan menjaga konsistensi layanan, mengevaluasi kepuasan, dan membuktikan peningkatan kinerja pendidikan."
-    variant: stacked
     items:
       - title: "Kebutuhan peserta didik belum terpetakan"
         description: "Harapan peserta didik, penerima manfaat, dan pihak berkepentingan belum selalu diterjemahkan menjadi persyaratan layanan."
@@ -168,7 +167,6 @@ blocks:
     id: manfaat-pendampingan-iso-21001
     title: "Layanan pendidikan lebih konsisten dan terukur"
     description: "Pendampingan membantu organisasi mengelola proses pendidikan berdasarkan kebutuhan peserta didik dan sasaran mutu yang ditetapkan."
-    variant: featured
     items:
       - eyebrow: "Fokus peserta didik"
         title: "Kebutuhan lebih terarah"
@@ -243,7 +241,6 @@ blocks:
     id: ruang-lingkup-pendampingan-iso-21001
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan disusun berdasarkan konteks organisasi, jenis layanan pendidikan, dan kebutuhan peserta didik serta penerima manfaat."
-    variant: default
     items:
       - category: "Konteks dan kepemimpinan"
         title: "Menetapkan arah EOMS"
@@ -285,7 +282,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-iso-21001
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan karakteristik layanan"
         description: "Memahami jenis organisasi, layanan pendidikan, peserta didik, penerima manfaat, dan sasaran penerapan."

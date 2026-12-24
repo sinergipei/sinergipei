@@ -153,7 +153,6 @@ blocks:
     intro:
       - "Informasi organisasi tersebar pada dokumen, aplikasi, perangkat, layanan cloud, komunikasi, personel, dan mitra kerja. Setiap alur dapat menghadirkan risiko yang berbeda."
       - "Jika pengelolaan keamanan hanya bergantung pada perangkat atau kebiasaan individu, organisasi dapat kesulitan menentukan prioritas risiko, memastikan kontrol berjalan, dan mengevaluasi efektivitasnya."
-    variant: stacked
     items:
       - title: "Aset dan alur informasi belum terpetakan"
         description: "Organisasi belum memiliki gambaran memadai tentang informasi yang dikelola, lokasi penyimpanan, pihak yang mengakses, serta proses yang bergantung padanya."
@@ -170,7 +169,6 @@ blocks:
     id: manfaat-pendampingan-iso-27001
     title: "Keamanan informasi dikelola dengan arah yang jelas"
     description: "Pendampingan berfokus pada sistem yang sesuai konteks organisasi, bukan sekadar membuat daftar dokumen atau memasang perangkat."
-    variant: featured
     items:
       - eyebrow: "Risiko"
         title: "Prioritas pengamanan lebih terarah"
@@ -245,7 +243,6 @@ blocks:
     id: ruang-lingkup-pendampingan-isms
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan ditentukan berdasarkan kondisi awal, kebutuhan bisnis, dan hasil penilaian risiko keamanan informasi."
-    variant: default
     items:
       - category: "Konteks dan kepemimpinan"
         title: "Menetapkan ruang lingkup ISMS"
@@ -287,7 +284,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-iso-27001
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan ruang lingkup"
         description: "Memahami proses bisnis, informasi yang dikelola, layanan, lokasi, pihak berkepentingan, dan tujuan organisasi."

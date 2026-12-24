@@ -151,7 +151,6 @@ blocks:
     intro:
       - "Keandalan hasil pengujian dan kalibrasi dipengaruhi oleh kompetensi personel, kesesuaian metode, kondisi fasilitas, kinerja peralatan, ketertelusuran pengukuran, dan penanganan sampel."
       - "Ketika proses teknis dan sistem manajemen tidak terhubung, laboratorium dapat kesulitan menunjukkan bukti kompetensi, menjaga konsistensi hasil, dan menyiapkan ruang lingkup akreditasi."
-    variant: stacked
     items:
       - title: "Ruang lingkup belum terdefinisi jelas"
         description: "Jenis kegiatan, metode, parameter, rentang, dan kapasitas laboratorium belum dipetakan secara konsisten."
@@ -168,7 +167,6 @@ blocks:
     id: manfaat-pendampingan-iso-17025
     title: "Sistem laboratorium lebih tertata dan dapat dibuktikan"
     description: "Pendampingan membantu laboratorium menyelaraskan sistem manajemen dengan kegiatan teknis dan ruang lingkup yang ingin diakui."
-    variant: featured
     items:
       - eyebrow: "Kompetensi"
         title: "Peran dan otorisasi lebih jelas"
@@ -243,7 +241,6 @@ blocks:
     id: ruang-lingkup-pendampingan-iso-17025
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan disusun berdasarkan kegiatan pengujian atau kalibrasi, ruang lingkup yang dituju, dan kesiapan laboratorium."
-    variant: default
     items:
       - category: "Konteks dan sistem"
         title: "Menetapkan dasar penerapan"
@@ -285,7 +282,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-iso-17025
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan ruang lingkup"
         description: "Memahami jenis laboratorium, kegiatan pengujian atau kalibrasi, metode, sumber daya, dan target pengakuan kompetensi."

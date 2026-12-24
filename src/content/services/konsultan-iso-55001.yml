@@ -156,7 +156,6 @@ blocks:
     intro:
       - "Keputusan mengenai aset memengaruhi biaya, risiko, kinerja layanan, keselamatan, kepatuhan, dan keberlanjutan organisasi."
       - "Tanpa arah dan pengendalian yang terhubung, keputusan investasi, operasi, pemeliharaan, pembaruan, dan penghentian aset dapat berjalan terpisah dari tujuan organisasi."
-    variant: stacked
     items:
       - title: "Arah pengelolaan aset belum selaras"
         description: "Sasaran organisasi, keputusan investasi, dan prioritas pengelolaan aset belum selalu terhubung dalam satu arah strategis."
@@ -173,7 +172,6 @@ blocks:
     id: manfaat-pendampingan-iso-55001
     title: "Pengelolaan aset lebih terarah dan terukur"
     description: "Pendampingan membantu organisasi menghubungkan tujuan, risiko, keputusan, dan kinerja aset dalam sistem yang konsisten."
-    variant: featured
     items:
       - eyebrow: "Keselarasan strategis"
         title: "Arah aset lebih jelas"
@@ -248,7 +246,6 @@ blocks:
     id: ruang-lingkup-pendampingan-iso-55001
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan disusun berdasarkan portofolio aset, tujuan organisasi, risiko, serta proses pengelolaan siklus hidup."
-    variant: default
     items:
       - category: "Konteks dan kepemimpinan"
         title: "Menetapkan arah AMS"
@@ -290,7 +287,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-iso-55001
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi tujuan dan portofolio aset"
         description: "Memahami tujuan organisasi, jenis aset, proses, tantangan, dan kebutuhan pengelolaan."

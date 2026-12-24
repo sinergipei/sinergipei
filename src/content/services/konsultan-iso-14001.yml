@@ -148,7 +148,6 @@ blocks:
     intro:
       - "Dampak lingkungan tidak hanya muncul dari aktivitas yang terlihat. Penggunaan sumber daya, proses produksi, penyimpanan, transportasi, pemasok, dan pengelolaan sisa proses dapat menimbulkan aspek serta dampak yang perlu dipahami."
       - "Tanpa pendekatan sistematis, organisasi dapat kesulitan menentukan prioritas, menjaga pengendalian operasional, mengevaluasi kewajiban penaatan, dan membuktikan apakah tindakan yang dilakukan benar-benar efektif."
-    variant: stacked
     items:
       - title: "Aspek lingkungan belum teridentifikasi menyeluruh"
         description: "Identifikasi belum mencakup aktivitas rutin, kondisi tidak normal, keadaan darurat yang relevan, serta perspektif daur hidup yang sesuai."
@@ -165,7 +164,6 @@ blocks:
     id: manfaat-pendampingan-lingkungan
     title: "Sistem lingkungan yang terarah dan dapat dievaluasi"
     description: "Pendampingan diarahkan untuk membangun cara kerja yang sesuai dengan konteks organisasi, bukan sekadar menambah dokumen."
-    variant: featured
     items:
       - eyebrow: "Prioritas"
         title: "Aspek dan dampak lebih jelas"
@@ -240,7 +238,6 @@ blocks:
     id: ruang-lingkup-pendampingan-lingkungan
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan ditentukan berdasarkan hasil diskusi dan analisis awal. Kebutuhan tiap organisasi dapat berbeda."
-    variant: default
     items:
       - category: "Konteks organisasi"
         title: "Memahami konteks dan kebutuhan"
@@ -282,7 +279,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-iso-14001
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan ruang lingkup"
         description: "Memahami kegiatan, lokasi, proses, tujuan, serta kondisi awal organisasi."

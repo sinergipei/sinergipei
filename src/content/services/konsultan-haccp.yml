@@ -153,7 +153,6 @@ blocks:
     intro:
       - "Bahaya dapat muncul dari bahan baku, formulasi, personel, peralatan, lingkungan, pengolahan, pengemasan, penyimpanan, hingga distribusi."
       - "Pengendalian yang tidak didasarkan pada analisis menyeluruh dapat membuat titik kendali, batas kritis, pemantauan, dan tindakan koreksi tidak tepat sasaran."
-    variant: stacked
     items:
       - title: "Bahaya belum dipetakan"
         description: "Sumber bahaya biologis, kimia, fisik, alergen, dan kontaminasi silang belum diidentifikasi pada setiap tahapan proses yang relevan."
@@ -170,7 +169,6 @@ blocks:
     id: manfaat-pendampingan-haccp
     title: "Sistem pengendalian disusun sesuai bahaya dan proses"
     description: "Pendampingan membantu organisasi membangun penerapan HACCP yang relevan, dapat dijalankan, dan dapat dievaluasi."
-    variant: featured
     items:
       - eyebrow: "Analisis"
         title: "Bahaya dikenali secara sistematis"
@@ -245,7 +243,6 @@ blocks:
     id: ruang-lingkup-pendampingan-haccp
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Ruang lingkup ditetapkan berdasarkan karakteristik produk, tahapan proses, fasilitas, serta hasil analisis bahaya."
-    variant: default
     items:
       - category: "Persiapan"
         title: "Menetapkan ruang lingkup dan tim"
@@ -287,7 +284,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-haccp
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan ruang lingkup"
         description: "Memahami produk, aktivitas, fasilitas, proses, dan acuan keamanan pangan yang relevan."

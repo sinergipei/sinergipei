@@ -181,7 +181,6 @@ const benefitsBlock = z.strictObject({
   ...blockBase,
   title: z.string().min(1).optional(),
   description: z.string().min(1).nullable().optional(),
-  variant: z.enum(['default', 'accent', 'compact', 'featured']).default('default'),
   items: z.array(benefitItem).default([]),
 });
 
@@ -191,17 +190,15 @@ const scopeBlock = z.strictObject({
   ...blockBase,
   title: z.string().min(1).optional(),
   description: z.string().min(1).nullable().optional(),
-  variant: z.enum(['default', 'compact', 'featured']).default('default'),
   items: z.array(scopeItem).default([]),
 });
 
 const problemsBlock = z.strictObject({
   type: z.literal('problems'),
-  component: z.literal('problem-section'),
+  component: z.enum(['problem-section', 'problem-section-split']),
   ...blockBase,
   title: z.string().min(1).optional(),
   intro: z.array(z.string().min(1)).min(1).max(3).optional(),
-  variant: z.enum(['split', 'stacked']).default('split'),
   items: z.array(problemItem).default([]),
 });
 
@@ -279,12 +276,11 @@ const contentSectionBlock = z.strictObject({
 
 const howtoBlock = z.strictObject({
   type: z.literal('howto'),
-  component: z.literal('numbered-steps'),
+  component: z.enum(['numbered-steps', 'process-split']),
   ...blockBase,
   title: z.string().min(1).optional(),
   eyebrow: z.string().min(1).nullable().optional(),
   description: z.string().min(1).nullable().optional(),
-  variant: z.enum(['grid', 'vertical', 'split']).default('grid'),
   steps: z.array(stepItem).default([]),
 });
 

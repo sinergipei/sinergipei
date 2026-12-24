@@ -1,0 +1,18 @@
+---
+import ProcessSteps from './ProcessSteps.astro';
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
+interface Props {
+  block: Record<string, any>;
+  ctx: BlockContext;
+}
+
+const { block, ctx } = Astro.props;
+---
+<div class="block-howto">
+  {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+  {Array.isArray(block.steps) && block.steps.length > 0 && (
+    <ProcessSteps steps={block.steps} />
+  )}
+</div>

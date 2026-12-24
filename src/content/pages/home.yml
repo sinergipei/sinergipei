@@ -94,9 +94,8 @@ blocks:
         description: "Dukung tindak lanjut dan pengembangan."
         href: /services/
   - type: howto
-    component: numbered-steps
+    component: process-split
     id: cara-pendampingan
-    variant: split
     eyebrow: "Cara pendampingan"
     title: "Dekat dengan praktik. Jelas dalam langkah."
     description: "Gambaran awal proses konsultansi; urutan dan ruang lingkup aktual dibicarakan bersama organisasi."

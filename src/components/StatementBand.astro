@@ -1,11 +1,14 @@
 ---
+import type { BlockContext } from './BlockRenderer.astro';
+
 interface Props {
-  text: string;
+  block: Record<string, any>;
+  ctx: BlockContext;
 }
 
-const { text } = Astro.props;
+const { block } = Astro.props;
+const text = typeof block.intro === 'string' ? block.intro : '';
 ---
-
 <div class="statement-band">
   <p class="statement-band__text">{text}</p>
   <span class="statement-band__dots" aria-hidden="true"><i></i><i></i><i></i></span>

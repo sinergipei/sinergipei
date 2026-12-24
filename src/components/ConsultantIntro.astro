@@ -1,38 +1,29 @@
 ---
-interface Slide {
-  title: string;
-  description: string;
-}
+import type { BlockContext } from './BlockRenderer.astro';
 
 interface Props {
-  eyebrow?: string | null;
-  title: string;
-  titleId?: string;
-  intro: string;
-  image: { src: string; alt: string };
-  slides: Slide[];
-  slidesLabel?: string;
-  slidesHint?: string | null;
+  block: Record<string, any>;
+  ctx: BlockContext;
 }
 
-const { eyebrow, title, titleId, intro, image, slides, slidesLabel, slidesHint } = Astro.props;
+const { block, ctx } = Astro.props;
 const rails = [false, true];
+const slides = Array.isArray(block.slides) ? block.slides : [];
 ---
-
 <div class="consultant-intro">
   <div class="consultant-intro__panel">
-    <img class="consultant-intro__image" src={image.src} alt={image.alt} width="1536" height="900" loading="lazy" decoding="async" />
+    {block.image?.src && <img class="consultant-intro__image" src={block.image.src} alt={block.image.alt} width="1536" height="900" loading="lazy" decoding="async" />}
     <div class="consultant-intro__heading">
-      <h2 id={titleId} class="consultant-intro__title">{title}</h2>
-      {eyebrow && <p class="consultant-intro__eyebrow">{eyebrow}</p>}
+      {block.title && <h2 id={ctx.titleId} class="consultant-intro__title">{block.title}</h2>}
+      {block.eyebrow && <p class="consultant-intro__eyebrow">{block.eyebrow}</p>}
     </div>
-    <p class="consultant-intro__text">{intro}</p>
+    {block.intro && <p class="consultant-intro__text">{block.intro}</p>}
   </div>
 
-  <div class="consultant-intro__track" role="region" aria-label={slidesLabel} tabindex="0">
+  <div class="consultant-intro__track" role="region" aria-label={block.slidesLabel} tabindex="0">
     {rails.map((isClone) => (
       <div class="consultant-intro__rail" aria-hidden={isClone ? 'true' : undefined} inert={isClone}>
-        {slides.map((slide, index) => (
+        {slides.map((slide: any, index: number) => (
           <article class="consultant-slide">
             <span class="consultant-slide__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
             <h3 class="consultant-slide__title">{slide.title}</h3>
@@ -42,7 +33,7 @@ const rails = [false, true];
       </div>
     ))}
   </div>
-  {slidesHint && <p class="consultant-intro__hint">{slidesHint}</p>}
+  {block.slidesHint && <p class="consultant-intro__hint">{block.slidesHint}</p>}
 </div>
 
 <style>

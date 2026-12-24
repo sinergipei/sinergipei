@@ -156,7 +156,6 @@ blocks:
     intro:
       - "Persyaratan pelanggan, risiko operasional, ketertelusuran, kompetensi, pemasok, dan pengendalian proses saling memengaruhi kemampuan organisasi menyediakan produk atau layanan."
       - "Sistem manajemen mutu perlu disesuaikan dengan karakter aktivitas. Kebutuhan organisasi penyedia produk tidak selalu sama dengan kebutuhan penyedia layanan well-site."
-    variant: stacked
     items:
       - title: "Spesifikasi yang tepat belum dipastikan"
         description: "Organisasi perlu memahami perbedaan ruang lingkup API Q1 dan API Q2 sebelum menentukan pendekatan penerapan."
@@ -173,7 +172,6 @@ blocks:
     id: manfaat-pendampingan-api-q1-q2
     title: "Sistem mutu disusun mengikuti karakter aktivitas"
     description: "Pendampingan membantu organisasi menerjemahkan persyaratan spesifikasi API yang relevan menjadi proses, tanggung jawab, pengendalian, dan rekaman."
-    variant: featured
     items:
       - eyebrow: "Penentuan ruang lingkup"
         title: "Spesifikasi dikaji sejak awal"
@@ -248,7 +246,6 @@ blocks:
     id: ruang-lingkup-pendampingan-api-q1-q2
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area kerja ditetapkan setelah meninjau spesifikasi yang relevan dan ruang lingkup aktivitas organisasi."
-    variant: default
     items:
       - category: "Penentuan spesifikasi"
         title: "Meninjau relevansi Q1 atau Q2"
@@ -290,7 +287,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-api-q1-q2
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi aktivitas dan kebutuhan"
         description: "Memahami produk atau layanan, pelanggan, lokasi, proses, serta tujuan organisasi."

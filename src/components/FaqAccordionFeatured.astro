@@ -1,21 +1,17 @@
 ---
 import FaqList from './FaqList.astro';
-
-interface FaqItem {
-  question: string;
-  answer: string;
-}
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
 
 interface Props {
-  items: FaqItem[];
-  title?: string;
-  titleId?: string;
+  block: Record<string, any>;
+  ctx: BlockContext;
 }
 
-const { items, title, titleId } = Astro.props;
+const { block, ctx } = Astro.props;
 ---
 
 <div class="block-faq">
-  {title && <h2 id={titleId} class="block-title">{title}</h2>}
-  <FaqList items={items} variant="featured" />
+  {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+  <FaqList items={ctx.faqItems} variant="featured" />
 </div>

@@ -1,0 +1,15 @@
+---
+import RichParagraph from './RichParagraph.astro';
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
+interface Props {
+  block: Record<string, any>;
+  ctx: BlockContext;
+}
+
+const { block } = Astro.props;
+---
+<div class="block-linked-paragraph">
+  <RichParagraph segments={block.segments} />
+</div>

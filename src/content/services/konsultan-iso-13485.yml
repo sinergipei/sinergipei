@@ -148,7 +148,6 @@ blocks:
     intro:
       - "Mutu dan keselamatan alat kesehatan dipengaruhi oleh keputusan desain, bahan dan pemasok, proses produksi, penyimpanan, distribusi, instalasi, hingga layanan setelah produk diserahkan."
       - "Jika proses dan tanggung jawab tidak terhubung, organisasi dapat kesulitan menelusuri produk, membuktikan pengendalian, menangani keluhan, dan menunjukkan pemenuhan persyaratan yang berlaku."
-    variant: stacked
     items:
       - title: "Persyaratan belum diterjemahkan ke proses"
         description: "Persyaratan pelanggan dan regulasi belum dipetakan secara konsisten ke aktivitas, tanggung jawab, serta bukti penerapan."
@@ -165,7 +164,6 @@ blocks:
     id: manfaat-pendampingan-iso-13485
     title: "Sistem mutu lebih terkendali dan dapat ditelusuri"
     description: "Pendampingan membantu organisasi menyusun sistem yang selaras dengan peran, proses, karakteristik produk, dan persyaratan yang relevan."
-    variant: featured
     items:
       - eyebrow: "Kesesuaian"
         title: "Persyaratan diterjemahkan ke proses"
@@ -240,7 +238,6 @@ blocks:
     id: ruang-lingkup-pendampingan-iso-13485
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan ditentukan berdasarkan peran organisasi dalam siklus hidup alat kesehatan dan proses yang berada dalam kendalinya."
-    variant: default
     items:
       - category: "Konteks dan regulasi"
         title: "Menentukan ruang lingkup sistem"
@@ -282,7 +279,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-iso-13485
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan peran organisasi"
         description: "Memahami jenis alat kesehatan, aktivitas, proses, pasar tujuan, serta kondisi sistem mutu yang telah berjalan."

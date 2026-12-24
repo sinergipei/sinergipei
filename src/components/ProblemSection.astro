@@ -1,110 +1,33 @@
 ---
-export interface ProblemItem {
-  title: string;
-  description: string;
-}
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
 
 interface Props {
-  intro?: string[];
-  items: ProblemItem[];
-  variant?: 'split' | 'stacked';
+  block: Record<string, any>;
+  ctx: BlockContext;
 }
 
-const { intro, items, variant = 'split' } = Astro.props;
+const { block, ctx } = Astro.props;
+const intro = Array.isArray(block.intro) ? block.intro : [];
+const items = Array.isArray(block.items) ? block.items : [];
 ---
-
-<div class:list={["problem-section", `problem-section--${variant}`]}>
-  <div class="problem-section__lead">
-    <span class="problem-section__marker" aria-hidden="true">!</span>
-    {intro && <div class="problem-section__intro">{intro.map((paragraph) => <p>{paragraph}</p>)}</div>}
+<div class="block-problems">
+  {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+  <div class="problem-section problem-section--stacked">
+    <div class="problem-section__lead">
+      <span class="problem-section__marker" aria-hidden="true">!</span>
+      {intro.length > 0 && <div class="problem-section__intro">{intro.map((paragraph: string) => <p>{paragraph}</p>)}</div>}
+    </div>
+    <ul class="problem-section__list">
+      {items.map((item: any, index: number) => (
+        <li class="problem-section__item">
+          <span class="problem-section__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+          <div>
+            <h3 class="problem-section__title">{item.title}</h3>
+            <p class="problem-section__description">{item.description}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
   </div>
-  <ul class="problem-section__list">
-    {items.map((item, index) => (
-      <li class="problem-section__item">
-        <span class="problem-section__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-        <div>
-          <h3 class="problem-section__title">{item.title}</h3>
-          <p class="problem-section__description">{item.description}</p>
-        </div>
-      </li>
-    ))}
-  </ul>
 </div>
-
-<style>
-  .problem-section {
-    display: grid;
-    grid-template-columns: minmax(13rem, .8fr) minmax(0, 1.5fr);
-    gap: clamp(2rem, 5vw, 5rem);
-    align-items: start;
-  }
-
-  .problem-section__lead {
-    position: sticky;
-    top: 7rem;
-    display: flex;
-    align-items: flex-start;
-    gap: 1rem;
-  }
-
-  .problem-section__marker {
-    display: grid;
-    flex: 0 0 2.75rem;
-    width: 2.75rem;
-    height: 2.75rem;
-    place-items: center;
-    border-radius: var(--radius-md, 1rem);
-    background: var(--brand-contrast-deep, #0b355b);
-    color: #fff;
-    font-size: 1.35rem;
-    font-weight: 800;
-  }
-
-  .problem-section__intro {
-    color: var(--md-sys-color-on-surface-variant, #6b5349);
-    font-size: 1.05rem;
-    line-height: 1.7;
-  }
-  .problem-section__intro p { margin: 0; }
-  .problem-section__intro p + p { margin-top: 1rem; }
-
-  .problem-section__list {
-    display: grid;
-    gap: 0;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    border-top: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-  }
-
-  .problem-section__item {
-    display: grid;
-    grid-template-columns: 2.25rem minmax(0, 1fr);
-    gap: 1rem;
-    padding: 1.25rem 0;
-    border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-  }
-
-  .problem-section--stacked { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
-  .problem-section--stacked .problem-section__lead { position: static; max-width: 52rem; }
-
-  .problem-section__number {
-    padding-top: .2rem;
-    color: var(--brand-orange-deep, #9a3412);
-    font-size: .8rem;
-    font-weight: 800;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .problem-section__title { margin: 0; font-size: 1.15rem; line-height: 1.35; }
-  .problem-section__description {
-    margin: .45rem 0 0;
-    color: var(--md-sys-color-on-surface-variant, #6b5349);
-    line-height: 1.65;
-  }
-
-  @media (max-width: 767px) {
-    .problem-section { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-    .problem-section__lead { position: static; }
-  }
-</style>

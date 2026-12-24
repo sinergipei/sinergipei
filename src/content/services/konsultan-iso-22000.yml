@@ -157,7 +157,6 @@ blocks:
     intro:
       - "Bahaya keamanan pangan dapat berasal dari bahan baku, formulasi, personel, peralatan, lingkungan, proses, penyimpanan, pengemasan, hingga distribusi."
       - "Pengendalian yang terpisah-pisah dapat membuat organisasi sulit memastikan bahaya telah dianalisis, tindakan pengendalian berjalan, dan informasi dapat ditelusuri ketika terjadi penyimpangan."
-    variant: stacked
     items:
       - title: "Bahaya belum dianalisis menyeluruh"
         description: "Bahaya biologis, kimia, fisik, alergen, dan bahaya relevan lainnya belum ditinjau secara sistematis pada setiap tahapan proses."
@@ -174,7 +173,6 @@ blocks:
     id: manfaat-pendampingan-iso-22000
     title: "Pengendalian bahaya lebih terstruktur dan terukur"
     description: "Pendampingan membantu organisasi membangun sistem yang sesuai dengan karakteristik produk, proses, dan risiko keamanan pangan."
-    variant: featured
     items:
       - eyebrow: "Pencegahan"
         title: "Bahaya dikenali sejak awal"
@@ -249,7 +247,6 @@ blocks:
     id: ruang-lingkup-pendampingan-fsms
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan ditentukan berdasarkan jenis produk, alur proses, fasilitas, serta hasil analisis bahaya."
-    variant: default
     items:
       - category: "Konteks dan produk"
         title: "Menetapkan ruang lingkup"
@@ -291,7 +288,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-iso-22000
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan ruang lingkup"
         description: "Memahami produk, aktivitas, fasilitas, proses, pemasok, pelanggan, dan posisi organisasi dalam rantai pangan."

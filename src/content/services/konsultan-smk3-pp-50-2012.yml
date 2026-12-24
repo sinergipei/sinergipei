@@ -159,7 +159,6 @@ blocks:
     intro:
       - "Risiko K3 dapat muncul dari aktivitas kerja, peralatan, bahan, lingkungan, metode kerja, kontraktor, maupun perubahan proses."
       - "Dokumen yang tidak terhubung dengan pelaksanaan dapat membuat perusahaan kesulitan memastikan pengendalian berjalan, pekerja memahami tanggung jawab, dan temuan ditindaklanjuti."
-    variant: stacked
     items:
       - title: "Kebijakan belum diterjemahkan menjadi program"
         description: "Komitmen pimpinan belum selalu diikuti sasaran, sumber daya, tanggung jawab, dan rencana kerja K3 yang terukur."
@@ -176,7 +175,6 @@ blocks:
     id: manfaat-pendampingan-smk3
     title: "Penerapan K3 lebih terstruktur dan dapat dievaluasi"
     description: "Pendampingan membantu perusahaan membangun sistem yang sesuai dengan aktivitas, risiko, kewajiban, dan kondisi tempat kerja."
-    variant: featured
     items:
       - eyebrow: "Komitmen"
         title: "Arah dan tanggung jawab lebih jelas"
@@ -254,7 +252,6 @@ blocks:
     id: ruang-lingkup-pendampingan-smk3
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan ditentukan berdasarkan hasil analisis awal, tingkat risiko, dan kebutuhan perusahaan."
-    variant: default
     items:
       - category: "Kebijakan dan organisasi"
         title: "Menetapkan komitmen"
@@ -296,7 +293,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-smk3
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan ruang lingkup"
         description: "Memahami sektor, aktivitas, lokasi, jumlah pekerja, kontraktor, bahaya, dan kebutuhan perusahaan."

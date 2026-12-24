@@ -154,7 +154,6 @@ blocks:
     intro:
       - "Konsistensi produk otomotif dipengaruhi oleh desain proses, bahan dan pemasok, parameter produksi, kompetensi personel, karakteristik khusus, serta persyaratan setiap pelanggan."
       - "Jika pengendalian tersebut tidak terhubung, organisasi dapat menghadapi variasi proses, cacat berulang, ketertelusuran yang lemah, dan kesulitan membuktikan pemenuhan CSR."
-    variant: stacked
     items:
       - title: "CSR belum terpetakan"
         description: "Persyaratan khusus dari pelanggan belum diterjemahkan secara konsisten ke proses, dokumen, tanggung jawab, dan bukti penerapan."
@@ -171,7 +170,6 @@ blocks:
     id: manfaat-pendampingan-iatf-16949
     title: "Sistem mutu otomotif lebih terarah dan terkendali"
     description: "Pendampingan membantu organisasi membangun pengendalian yang sesuai dengan proses, produk, persyaratan pelanggan, dan risiko operasional."
-    variant: featured
     items:
       - eyebrow: "Persyaratan pelanggan"
         title: "CSR lebih terkelola"
@@ -246,7 +244,6 @@ blocks:
     id: ruang-lingkup-pendampingan-iatf-16949
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan ditentukan berdasarkan proses manufaktur, jenis produk, persyaratan pelanggan, serta ruang lingkup QMS otomotif."
-    variant: default
     items:
       - category: "Konteks dan pelanggan"
         title: "Menetapkan ruang lingkup QMS"
@@ -288,7 +285,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-iatf-16949
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan ruang lingkup"
         description: "Memahami produk, proses manufaktur, pelanggan, lokasi, sistem mutu yang berjalan, dan target organisasi."

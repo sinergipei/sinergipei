@@ -1,0 +1,35 @@
+---
+import ContentCard from './ContentCard.astro';
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
+interface Props {
+  block: Record<string, any>;
+  ctx: BlockContext;
+}
+
+const { block, ctx } = Astro.props;
+const sourceItems = (ctx.collections.schedules ?? []);
+---
+<div class="block-schedule-list">
+  {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+  {sourceItems.length > 0 ? (
+    <div class="card-grid">
+      {sourceItems.map((item) => (
+        <ContentCard
+          entryId={item.id}
+          kind={item.kind}
+          href={item.path}
+          title={item.title}
+          description={item.description}
+          eyebrow={item.eyebrow}
+          meta={item.meta}
+          image={item.image}
+          actionLabel={ctx.detailActionLabel}
+        />
+      ))}
+    </div>
+  ) : (
+    block.emptyMessage && <p class="block-empty">{block.emptyMessage}</p>
+  )}
+</div>

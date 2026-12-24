@@ -123,13 +123,12 @@ blocks:
       label: "Lihat layanan lainnya"
       href: "/services/"
   - type: problems
-    component: problem-section
+    component: problem-section-split
     id: tantangan-mutu
     title: "Tantangan mutu yang sering dihadapi organisasi"
     intro:
       - "Ketika proses belum dikelola secara konsisten, kualitas hasil kerja dapat bergantung pada kebiasaan individu, bukan sistem yang dipahami bersama."
       - "Akibatnya, cara kerja antarbagian bisa berbeda, masalah berulang tanpa perbaikan yang tuntas, dan kinerja proses sulit dievaluasi dengan dasar yang sama."
-    variant: split
     items:
       - title: "Proses kerja belum seragam"
         description: "Cara kerja berbeda antarbagian atau bergantung pada orang tertentu sehingga hasil sulit dijaga konsistensinya."
@@ -144,7 +143,6 @@ blocks:
     id: manfaat-pendampingan
     title: "Apa yang dibangun melalui pendampingan?"
     description: "Fokusnya bukan menumpuk dokumen, melainkan membangun sistem yang sesuai dengan proses dan kebutuhan organisasi."
-    variant: featured
     items:
       - eyebrow: "Konsistensi"
         title: "Proses lebih terkendali"
@@ -197,7 +195,6 @@ blocks:
     id: ruang-lingkup-pendampingan
     title: "Ruang lingkup pendampingan"
     description: "Area kerja disesuaikan dengan kondisi awal, kompleksitas proses, dan target organisasi."
-    variant: default
     items:
       - category: "Konteks organisasi"
         title: "Memahami konteks dan kebutuhan"
@@ -239,7 +236,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan ruang lingkup"
         description: "Memahami konteks organisasi, proses, tujuan, dan kondisi sistem manajemen yang sudah berjalan."

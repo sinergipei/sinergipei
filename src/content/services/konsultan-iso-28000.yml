@@ -157,7 +157,6 @@ blocks:
     intro:
       - "Gangguan keamanan dapat berkaitan dengan fasilitas, proses, personel, informasi, pemasok, transportasi, dan hubungan dengan pihak eksternal."
       - "Tanpa pendekatan yang terkoordinasi, organisasi dapat kesulitan memahami ketergantungan, menentukan prioritas risiko, serta memastikan pengendalian keamanan mendukung tujuan operasional."
-    variant: stacked
     items:
       - title: "Lingkungan keamanan belum dipahami menyeluruh"
         description: "Perubahan ancaman, kondisi operasional, dan hubungan dengan pihak eksternal belum selalu menjadi pertimbangan bersama."
@@ -174,7 +173,6 @@ blocks:
     id: manfaat-pendampingan-iso-28000
     title: "Pengelolaan keamanan lebih terarah dan terukur"
     description: "Pendampingan membantu organisasi menyelaraskan konteks, risiko, pengendalian, dan evaluasi sistem manajemen keamanan."
-    variant: featured
     items:
       - eyebrow: "Konteks organisasi"
         title: "Lingkungan keamanan lebih dipahami"
@@ -249,7 +247,6 @@ blocks:
     id: ruang-lingkup-pendampingan-iso-28000
     title: "Ruang lingkup konsultasi dan pendampingan"
     description: "Area pendampingan disusun berdasarkan konteks organisasi, lingkungan keamanan, hubungan rantai pasok, serta risiko yang relevan."
-    variant: default
     items:
       - category: "Konteks dan kepemimpinan"
         title: "Menetapkan arah sistem"
@@ -291,7 +288,6 @@ blocks:
     component: numbered-steps
     id: tahapan-pendampingan-iso-28000
     title: "Tahapan pendampingan PEI Sinergi"
-    variant: vertical
     steps:
       - title: "Diskusi kebutuhan dan konteks organisasi"
         description: "Memahami aktivitas, fasilitas, hubungan eksternal, kebutuhan keamanan, dan tujuan penerapan."

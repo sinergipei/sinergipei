@@ -1,0 +1,18 @@
+---
+import CTA from './CTA.astro';
+import type { BlockContext } from './BlockRenderer.astro';
+
+interface Props {
+  block: Record<string, any>;
+  ctx: BlockContext;
+}
+
+const { block, ctx } = Astro.props;
+---
+<CTA
+  eyebrow={block.eyebrow ?? undefined}
+  title={block.title}
+  description={block.description ?? undefined}
+  primaryAction={block.action ?? null}
+  headingId={ctx.titleId}
+/>

@@ -1,20 +1,16 @@
 ---
-interface Fact {
-  id: string;
-  label: string;
-  text: string;
-}
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
 interface Props {
-  title: string;
-  titleId: string;
-  intro: string;
-  standard: { code: string; edition?: string | null };
-  facts: Fact[];
+  block: Record<string, any>;
+  ctx: BlockContext;
 }
 
-const { title, titleId, intro, standard, facts } = Astro.props;
+const { block, ctx } = Astro.props;
+const standard = ctx.contentSources.standard ?? { code: '' };
+const facts = Array.isArray(block.facts) ? block.facts : [];
 ---
-
 <div class="standard-overview">
   <div class="standard-overview__mark" aria-hidden="true">
     <span class="standard-overview__code">{standard.code}</span>
@@ -22,11 +18,11 @@ const { title, titleId, intro, standard, facts } = Astro.props;
     <span class="standard-overview__orb"></span>
   </div>
   <div class="standard-overview__lead">
-    <h2 id={titleId} class="block-title standard-overview__title">{title}</h2>
-    <p class="standard-overview__intro">{intro}</p>
+    <h2 id={ctx.titleId} class="block-title standard-overview__title">{block.title}</h2>
+    <p class="standard-overview__intro">{block.intro}</p>
   </div>
   <div class="standard-overview__facts">
-    {facts.map((fact) => (
+    {facts.map((fact: any) => (
       <div class="standard-overview__fact" data-fact-id={fact.id}>
         <h3 class="standard-overview__label">{fact.label}</h3>
         <p class="standard-overview__text">{fact.text}</p>

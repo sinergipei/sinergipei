@@ -1,35 +1,25 @@
 ---
-interface MosaicItem {
-  id?: string;
-  eyebrow?: string | null;
-  title: string;
-  description: string;
-  href?: string | null;
-}
+import type { BlockContext } from './BlockRenderer.astro';
 
 interface Props {
-  blockId: string;
-  eyebrow?: string | null;
-  title?: string;
-  titleId?: string;
-  description?: string | null;
-  items: MosaicItem[];
+  block: Record<string, any>;
+  ctx: BlockContext;
 }
 
-const { blockId, eyebrow, title, titleId, description, items } = Astro.props;
+const { block, ctx } = Astro.props;
+const items = Array.isArray(block.items) ? block.items : [];
 ---
-
 <div class="bento-mosaic">
   <header class="bento-mosaic__head">
     <div>
-      {eyebrow && <p class="bento-mosaic__eyebrow">{eyebrow}</p>}
-      {title && <h2 id={titleId} class="bento-mosaic__title">{title}</h2>}
+      {block.eyebrow && <p class="bento-mosaic__eyebrow">{block.eyebrow}</p>}
+      {block.title && <h2 id={ctx.titleId} class="bento-mosaic__title">{block.title}</h2>}
     </div>
-    {description && <p class="bento-mosaic__description">{description}</p>}
+    {block.description && <p class="bento-mosaic__description">{block.description}</p>}
   </header>
   <div class="bento-mosaic__grid">
-    {items.map((item, index) => (
-      <article class="bento-mosaic__card" data-bento-item={item.id ?? `${blockId}-${index + 1}`}>
+    {items.map((item: any, index: number) => (
+      <article class="bento-mosaic__card" data-bento-item={item.id ?? `${block.id}-${index + 1}`}>
         {item.eyebrow && <p class="bento-mosaic__card-eyebrow">{item.eyebrow}</p>}
         <div class="bento-mosaic__card-body">
           <h3 class="bento-mosaic__card-title">

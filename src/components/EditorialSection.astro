@@ -1,0 +1,20 @@
+---
+import RichParagraph from './RichParagraph.astro';
+import '../styles/blocks.css';
+import type { BlockContext } from './BlockRenderer.astro';
+
+interface Props {
+  block: Record<string, any>;
+  ctx: BlockContext;
+}
+
+const { block, ctx } = Astro.props;
+---
+<div class:list={['block-editorial', `block-editorial--${block.component}`]}>
+  {block.title && <h2 id={ctx.titleId} class="block-title">{block.title}</h2>}
+  {Array.isArray(block.content) && block.content.length > 0 && (
+    <div class="block-editorial__body">
+      {block.content.map((item: any) => <RichParagraph segments={item.segments} />)}
+    </div>
+  )}
+</div>
