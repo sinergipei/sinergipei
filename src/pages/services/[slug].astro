@@ -47,7 +47,7 @@ const graph = entry.data.draft ? null : createPageGraph({
 <BaseLayout title={entry.data.title} siteName={siteIdentity.siteName} description={entry.data.metaDescription} canonicalPath={entry.data.path} lang={entry.data.lang} navigationItems={nav.items} navigationLabel={nav.ariaLabel} skipToContentLabel={siteIdentity.navigation.skipToContentLabel} footer={footer} graph={graph} noindex={entry.data.draft} visualTheme={entry.data.id === 9001 || entry.data.id === 45001 || entry.data.id === 27001 || entry.data.id === 22000 ? 'service-blue' : undefined}>
   <PageShell entryId={entry.data.id} kind="service">
     <LayoutContainer size="wide" class="breadcrumb-bar">
-      <Breadcrumbs items={crumbs.items} ariaLabel={siteIdentity.navigation.breadcrumbAriaLabel} />
+      <Breadcrumbs items={crumbs.items} ariaLabel={siteIdentity.navigation.breadcrumbAriaLabel} variant="overlay" />
     </LayoutContainer>
     {heroWithFeaturedImage && (heroWithFeaturedImage.component === 'split-hero' ? <SplitHero block={heroWithFeaturedImage} /> : heroWithFeaturedImage.component === 'editorial-hero' ? <EditorialHero block={heroWithFeaturedImage} /> : heroWithFeaturedImage.component === 'visual-hero' ? <VisualHero block={heroWithFeaturedImage} /> : <SharedHero block={heroWithFeaturedImage} />)}
     <BlockRenderer
