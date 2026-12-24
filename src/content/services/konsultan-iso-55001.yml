@@ -308,6 +308,7 @@ blocks:
         description: "Menilai kesiapan organisasi sebelum menghadapi audit oleh lembaga sertifikasi independen."
   - type: faq
     component: faq-accordion
+    variant: cards
     id: faq-konsultan-iso-55001
     title: "Pertanyaan umum"
     items:
