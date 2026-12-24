@@ -20,7 +20,7 @@ Dokumen strategi disusun *setelah* konten layanan ditulis dan di-commit. Karena 
 | §9 poin 1 & §6 H1 — konsistensi istilah | Patuh | H1 seluruh halaman memakai pola "Konsultan <standar>" (hero `title: Konsultan` + `titleAccent`) |
 | §6 CTA | Patuh | Tiap halaman punya CTA "Diskusikan kebutuhan organisasi" menuju WhatsApp, dirender theme lewat field `cta:` |
 | §7.1 Internal linking | Patuh (dengan catatan) | Navigasi antar seluruh layanan Konsultan lengkap; pasangan "Konsultasi" belum ada karena Kelompok B belum diproduksi |
-| §4 Inventaris 14 pasangan | Tidak sesuai | 15 file terbit; HACCP & SMK3 tidak ada di tabel; API Q1 & Q2 satu file |
+| §4 Inventaris pasangan layanan | Tidak sesuai | 15 file terbit; HACCP & SMK3 tidak ada di tabel; API Q1 & Q2 satu file |
 | §9/§6 FAQ — satu sumber data | Tidak sesuai | Field frontmatter `faq:` tidak pernah dirender; duplikat & divergen dengan blok FAQ |
 
 ---
@@ -34,9 +34,9 @@ Dokumen strategi disusun *setelah* konten layanan ditulis dan di-commit. Karena 
 
 1. **Dua halaman terbit tidak masuk tabel 14 pasangan**: `Konsultan HACCP` dan `Konsultan SMK3 PP 50/2012` tidak tercantum di tabel §4 (baris 84–99). Akibatnya rencana "14 pasangan / 28 halaman" tidak mencakup dua layanan yang justru sudah terbit. Jumlah halaman layanan existing adalah 15: 11 layanan ISO, IATF 16949, HACCP, SMK3 PP 50/2012, dan satu halaman gabungan API Q1 & API Q2. Dengan demikian, perencanaan pasangan perlu memakai 15 halaman, bukan 14.
 2. **API Q1 & Q2 digabung dalam satu file dan satu halaman**: `konsultan-api-q1-q2.yml` → `/services/konsultan-api-q1-q2/`. Dokumen memperkirakan dua file terpisah (`konsultan-api-q1.yml`, `konsultan-api-q2.yml`) dan catatan §4 menyatakan keduanya "belum ditemukan, status keberadaan/slug aktifnya harus diverifikasi". Pernyataan itu keliru terhadap repo saat ini: kontennya ada, tetapi berbagi satu slug. Implikasi strategi: bila ingin pasangan "Konsultasi API Q1" dan "Konsultasi API Q2" terpisah, perlu keputusan slug/path baru yang disengaja dan belum boleh dibuat sebelum konfirmasi.
-3. **Pernyataan "12 berkas terkonfirmasi" kurang akurat**: catatan §4 menyebut 11 berkas layanan ISO sesuai pola `konsultan-*.yml`; kenyataannya 15 berkas terbit (11 layanan ISO + IATF 16949 + HACCP + SMK3 + API gabungan). Perlu audit inventaris ulang sebelum menyusun Master Content Architecture (§11 Tahap 1–2) dan baseline §10.1.
+3. **Pernyataan "11 berkas layanan ISO terkonfirmasi" kurang akurat**: catatan §4 menyebut 11 berkas layanan ISO sesuai pola `konsultan-*.yml`; kenyataannya 15 berkas terbit (11 layanan ISO + IATF 16949 + HACCP + SMK3 + API gabungan). Perlu audit inventaris ulang sebelum menyusun Master Content Architecture (§11 Tahap 1–2) dan baseline §10.1.
 
-**Rekomendasi:** perbarui tabel §4 dan catatannya agar mencerminkan 15 halaman existing; putuskan nasib pasangan untuk HACCP, SMK3, dan API (pisah atau tetap gabung) sebelum produksi Kelompok B; jangan membuat halaman duplikat untuk API.
+**Rekomendasi:** perbarui tabel §4 dan catatannya agar mencerminkan 15 halaman existing; gunakan satu pasangan gabungan API Q1 & API Q2 selama halaman existing masih satu URL; sertakan HACCP dan SMK3 dalam Master Content Architecture sebelum produksi Kelompok B; jangan membuat halaman duplikat untuk API.
 
 ---
 
