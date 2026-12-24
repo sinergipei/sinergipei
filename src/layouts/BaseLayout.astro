@@ -115,12 +115,15 @@ const documentTitle = siteName && title !== siteName ? `${title} | ${siteName}` 
   }
   .site-header__inner {
     display: flex;
-    width: min(100% - 2 * clamp(1.1rem, 5vw, 5rem), 88rem);
+    box-sizing: border-box;
+    width: 100%;
+    max-width: var(--layout-wide);
     align-items: center;
     justify-content: space-between;
     gap: 2rem;
     min-height: 5.4rem;
     margin-inline: auto;
+    padding-inline: var(--layout-gutter);
     border-bottom: 1px solid #d8dedc;
   }
   .site-header__brand {
@@ -151,7 +154,7 @@ const documentTitle = siteName && title !== siteName ? `${title} | ${siteName}` 
     letter-spacing: 0.06em;
   }
   @media (max-width: 650px) {
-    .site-header__inner { width: calc(100% - 2rem); min-height: 4.7rem; gap: .75rem; }
+    .site-header__inner { min-height: 4.7rem; gap: .75rem; }
     .site-header__brand { gap: .45rem; }
     .site-header__logo { width: 2.35rem; height: 2.35rem; }
     .site-header__brand-primary { font-size: .7rem; }
