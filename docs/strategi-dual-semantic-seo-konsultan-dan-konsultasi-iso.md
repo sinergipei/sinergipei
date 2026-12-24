@@ -98,7 +98,7 @@ Daftar berikut merupakan pemetaan kerja berdasarkan kelompok layanan yang dibaha
 | 13 | Konsultan API Q1 | Konsultasi API Q1 |
 | 14 | Konsultan API Q2 | Konsultasi API Q2 |
 
-**Catatan:** API Q1 dan API Q2 serta IATF 16949 bukan standar ISO, meskipun berada dalam portofolio layanan sistem manajemen dan konsultansi PEI Sinergi. Istilah “14 pasangan layanan” lebih akurat daripada menyebut seluruh 14 layanan sebagai standar ISO. Nama halaman harus tetap mengikuti nomenklatur standar yang benar.
+**Catatan nomenklatur dan verifikasi inventaris:** API Q1 dan API Q2 serta IATF 16949 bukan standar ISO, meskipun berada dalam portofolio layanan sistem manajemen dan konsultansi PEI Sinergi. Istilah “14 pasangan layanan” lebih akurat daripada menyebut seluruh 14 layanan sebagai standar ISO. Nama halaman harus tetap mengikuti nomenklatur standar yang benar.\n\nPada pemeriksaan repository tanggal 24 Desember 2026, 12 berkas layanan yang sesuai dengan pola nama `konsultan-*.yml` berhasil dikonfirmasi untuk 12 entri pertama pada tabel. Berkas API Q1 dan API Q2 belum ditemukan pada dua nama path yang diperkirakan (`src/content/services/konsultan-api-q1.yml` dan `konsultan-api-q2.yml`), maupun beberapa variasi nama umum. Karena itu, dua entri API tetap dicatat sebagai bagian dari daftar kerja yang dibahas, tetapi status keberadaan/slug aktifnya harus diverifikasi dari inventaris konten sebelum dianggap sebagai dua halaman existing atau sebelum menentukan pasangan URL. Jangan membuat halaman duplikat jika konten API tersebut ternyata sudah ada dengan slug berbeda.
 
 ## 5. Pedoman diferensiasi konten
 
