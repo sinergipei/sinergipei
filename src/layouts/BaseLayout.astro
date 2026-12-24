@@ -89,7 +89,7 @@ const documentTitle = siteName && title !== siteName ? `${title} | ${siteName}` 
     <a class="skip-link" href="#main-content">{skipToContentLabel}</a>
     <header class="site-header">
       <div class="layout-container site-header__inner" data-size="wide">
-        <a class="site-header__brand" href="/">{footer.brandLabel}</a>
+        <a class="site-header__brand" href="/" aria-label={footer.brandLabel}><img class="site-header__logo" src="/images/brand/pei-sinergi-logo.svg" alt="" width="48" height="45" /><span>{footer.brandLabel}</span></a>
         <SiteNavigation items={navigationItems} ariaLabel={navigationLabel} />
       </div>
     </header>
@@ -116,11 +116,15 @@ const documentTitle = siteName && title !== siteName ? `${title} | ${siteName}` 
   }
   .site-header__brand {
     color: var(--md-sys-color-on-surface, #291d18);
+    display: inline-flex;
+    align-items: center;
+    gap: .65rem;
     font-size: 1rem;
     font-weight: 800;
     text-decoration: none;
     white-space: nowrap;
   }
+  .site-header__logo { display: block; width: 2.75rem; height: 2.75rem; object-fit: contain; }
   @media (max-width: 767px) {
     .site-header__inner { min-height: 4rem; }
   }
