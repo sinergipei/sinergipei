@@ -1,0 +1,138 @@
+---
+interface Slide {
+  title: string;
+  description: string;
+}
+
+interface Props {
+  eyebrow?: string | null;
+  title: string;
+  titleId?: string;
+  intro: string;
+  image: { src: string; alt: string };
+  slides: Slide[];
+  slidesLabel?: string;
+  slidesHint?: string | null;
+}
+
+const { eyebrow, title, titleId, intro, image, slides, slidesLabel, slidesHint } = Astro.props;
+const rails = [false, true];
+---
+
+<div class="consultant-intro">
+  <div class="consultant-intro__panel">
+    <img class="consultant-intro__image" src={image.src} alt={image.alt} width="1536" height="900" loading="lazy" decoding="async" />
+    <div class="consultant-intro__heading">
+      <h2 id={titleId} class="consultant-intro__title">{title}</h2>
+      {eyebrow && <p class="consultant-intro__eyebrow">{eyebrow}</p>}
+    </div>
+    <p class="consultant-intro__text">{intro}</p>
+  </div>
+
+  <div class="consultant-intro__track" role="region" aria-label={slidesLabel} tabindex="0">
+    {rails.map((isClone) => (
+      <div class="consultant-intro__rail" aria-hidden={isClone ? 'true' : undefined} inert={isClone}>
+        {slides.map((slide, index) => (
+          <article class="consultant-slide">
+            <span class="consultant-slide__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+            <h3 class="consultant-slide__title">{slide.title}</h3>
+            <p class="consultant-slide__text">{slide.description}</p>
+          </article>
+        ))}
+      </div>
+    ))}
+  </div>
+  {slidesHint && <p class="consultant-intro__hint">{slidesHint}</p>}
+</div>
+
+<style>
+  .consultant-intro { display: grid; gap: 1.15rem; }
+
+  .consultant-intro__panel {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    min-height: 23rem;
+    grid-template-columns: .8fr 1.2fr;
+    align-items: end;
+    gap: clamp(2rem, 6vw, 7rem);
+    overflow: hidden;
+    padding: clamp(1.5rem, 4vw, 3.5rem);
+    border-radius: 1.2rem;
+    background: var(--brand-ink);
+    color: #fff;
+    box-shadow: var(--elevation-2);
+  }
+  .consultant-intro__image { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 48%; }
+  .consultant-intro__panel::after {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(90deg, rgb(8 30 52 / .72) 0%, rgb(8 30 52 / .5) 34%, rgb(8 30 52 / .2) 63%, rgb(8 30 52 / .08));
+    content: "";
+  }
+  .consultant-intro__title { max-width: 8ch; margin: 0; color: #fff; font-size: clamp(3.2rem, 7vw, 6.6rem); line-height: .9; letter-spacing: -.07em; }
+  .consultant-intro__eyebrow { display: flex; align-items: center; gap: .55rem; margin: 1.2rem 0 0; color: var(--brand-flame-light); font-size: .78rem; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; }
+  .consultant-intro__eyebrow::before { width: 1.8rem; height: 2px; background: currentColor; content: ""; }
+  .consultant-intro__text {
+    max-width: 46rem;
+    margin: 0;
+    padding: 1.2rem;
+    border: 1px solid rgb(255 255 255 / .22);
+    border-radius: .8rem;
+    background: rgb(10 34 57 / .78);
+    font-size: clamp(1rem, 1.45vw, 1.2rem);
+    line-height: 1.75;
+  }
+
+  .consultant-intro__track {
+    display: flex;
+    gap: .7rem;
+    overflow: hidden;
+    padding: .6rem .35rem 1rem;
+    mask-image: linear-gradient(90deg, transparent, #000 2%, #000 98%, transparent);
+  }
+  .consultant-intro__track:focus-visible { outline-offset: -3px; }
+  .consultant-intro__rail { display: flex; flex: 0 0 auto; gap: .7rem; animation: consultant-slide 48s linear infinite; }
+  .consultant-intro__track:hover .consultant-intro__rail,
+  .consultant-intro__track:focus-within .consultant-intro__rail { animation-play-state: paused; }
+  @keyframes consultant-slide { to { transform: translateX(calc(-100% - .7rem)); } }
+
+  .consultant-slide {
+    display: flex;
+    width: min(23rem, 78vw);
+    min-height: 11.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.1rem;
+    border: 1px solid color-mix(in srgb, var(--brand-ink) 14%, transparent);
+    border-radius: 1rem;
+    background: var(--brand-paper-raised);
+    color: var(--brand-ink);
+    box-shadow: var(--elevation-1);
+  }
+  .consultant-slide:nth-child(2n) { border-color: var(--brand-ink); background: var(--brand-ink); color: #fff; }
+  .consultant-slide:nth-child(5n + 4) { border-color: var(--brand-flame); background: var(--brand-flame); color: #fff; }
+  .consultant-slide__number { display: grid; width: 2.2rem; aspect-ratio: 1; place-items: center; border: 1px solid currentColor; border-radius: 50%; color: var(--brand-flame); font-size: .72rem; font-weight: 900; }
+  .consultant-slide:nth-child(2n) .consultant-slide__number { color: var(--brand-flame-light); }
+  .consultant-slide:nth-child(5n + 4) .consultant-slide__number { color: #fff; }
+  .consultant-slide__title { margin: .7rem 0 .45rem; font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.15; letter-spacing: -.03em; }
+  .consultant-slide__text { margin: 0; color: var(--brand-muted); font-size: .9rem; line-height: 1.6; }
+  .consultant-slide:nth-child(2n) .consultant-slide__text,
+  .consultant-slide:nth-child(5n + 4) .consultant-slide__text { color: #f0f7fc; }
+
+  .consultant-intro__hint { margin: 0; color: var(--brand-muted); font-size: .85rem; }
+
+  @media (max-width: 850px) { .consultant-intro__panel { grid-template-columns: .7fr 1.3fr; gap: 2rem; } }
+  @media (max-width: 650px) {
+    .consultant-intro__panel { min-height: 26rem; grid-template-columns: 1fr; align-content: end; gap: 1rem; padding: 1.3rem; }
+    .consultant-intro__title { font-size: clamp(3.2rem, 17vw, 4.4rem); }
+    .consultant-slide { min-height: 14rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .consultant-intro__track { overflow-x: auto; mask-image: none; }
+    .consultant-intro__rail { animation: none; }
+    .consultant-intro__rail[aria-hidden='true'] { display: none; }
+    .consultant-intro__hint { display: none; }
+  }
+</style>

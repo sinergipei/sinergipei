@@ -1,0 +1,29 @@
+---
+interface Props {
+  text: string;
+}
+
+const { text } = Astro.props;
+---
+
+<div class="statement-band">
+  <p class="statement-band__text">{text}</p>
+  <span class="statement-band__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+</div>
+
+<style>
+  .statement-band { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+  .statement-band__text {
+    max-width: 65rem;
+    margin: 0;
+    color: #fff;
+    font-size: clamp(1.05rem, 2vw, 1.55rem);
+    font-weight: 720;
+    line-height: 1.35;
+    letter-spacing: -.02em;
+    text-wrap: balance;
+  }
+  .statement-band__dots { display: inline-flex; flex: none; gap: .55rem; }
+  .statement-band__dots i { width: .8rem; height: .8rem; border-radius: 50%; background: var(--brand-flame-light); }
+  @media (max-width: 639px) { .statement-band__dots { display: none; } }
+</style>

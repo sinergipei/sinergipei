@@ -1,0 +1,115 @@
+---
+interface MosaicItem {
+  id?: string;
+  eyebrow?: string | null;
+  title: string;
+  description: string;
+  href?: string | null;
+}
+
+interface Props {
+  blockId: string;
+  eyebrow?: string | null;
+  title?: string;
+  titleId?: string;
+  description?: string | null;
+  items: MosaicItem[];
+}
+
+const { blockId, eyebrow, title, titleId, description, items } = Astro.props;
+---
+
+<div class="bento-mosaic">
+  <header class="bento-mosaic__head">
+    <div>
+      {eyebrow && <p class="bento-mosaic__eyebrow">{eyebrow}</p>}
+      {title && <h2 id={titleId} class="bento-mosaic__title">{title}</h2>}
+    </div>
+    {description && <p class="bento-mosaic__description">{description}</p>}
+  </header>
+  <div class="bento-mosaic__grid">
+    {items.map((item, index) => (
+      <article class="bento-mosaic__card" data-bento-item={item.id ?? `${blockId}-${index + 1}`}>
+        {item.eyebrow && <p class="bento-mosaic__card-eyebrow">{item.eyebrow}</p>}
+        <div class="bento-mosaic__card-body">
+          <h3 class="bento-mosaic__card-title">
+            {item.href ? <a class="bento-mosaic__link" href={item.href}>{item.title}</a> : item.title}
+          </h3>
+          <p class="bento-mosaic__card-text">{item.description}</p>
+        </div>
+        {item.href && <span class="bento-mosaic__arrow" aria-hidden="true">↗</span>}
+      </article>
+    ))}
+  </div>
+</div>
+
+<style>
+  .bento-mosaic__head { display: grid; grid-template-columns: 1fr .65fr; align-items: end; gap: 2rem; margin-bottom: 2rem; }
+  .bento-mosaic__eyebrow { display: flex; align-items: center; gap: .55rem; margin: 0 0 1.2rem; color: var(--brand-flame); font-size: .78rem; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; }
+  .bento-mosaic__eyebrow::before { width: 1.8rem; height: 2px; background: currentColor; content: ""; }
+  .bento-mosaic__title { max-width: 12ch; margin: 0; color: var(--brand-ink); font-size: clamp(2.5rem, 5.5vw, 5.2rem); font-weight: 800; line-height: .98; letter-spacing: -.07em; text-wrap: balance; }
+  .bento-mosaic__description { max-width: 27rem; margin: 0 0 .2rem; color: var(--brand-muted); line-height: 1.65; }
+
+  .bento-mosaic__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: .9rem; }
+  .bento-mosaic__card {
+    position: relative;
+    display: flex;
+    min-height: 13.5rem;
+    min-width: 0;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.4rem;
+    border: 1px solid color-mix(in srgb, var(--brand-ink) 12%, transparent);
+    border-radius: 1rem;
+    background: var(--brand-paper-raised);
+    color: var(--brand-ink);
+    box-shadow: var(--elevation-1);
+    transition: box-shadow var(--motion-standard) var(--ease-standard), transform var(--motion-standard) var(--ease-standard);
+  }
+  .bento-mosaic__card:hover, .bento-mosaic__card:focus-within { box-shadow: var(--elevation-4); transform: translateY(-4px); }
+
+  .bento-mosaic__card:nth-child(1) { grid-column: span 5; grid-row: span 2; min-height: 28rem; border-color: var(--brand-ink); background: var(--brand-ink); color: #fff; box-shadow: var(--elevation-3); }
+  .bento-mosaic__card:nth-child(2) { grid-column: span 4; background: var(--brand-sage); }
+  .bento-mosaic__card:nth-child(3) { grid-column: span 3; border-color: var(--brand-flame); background: var(--brand-flame); color: #fff; box-shadow: var(--elevation-2); }
+  .bento-mosaic__card:nth-child(4) { grid-column: span 3; background: var(--brand-sky-card); }
+  .bento-mosaic__card:nth-child(5) { grid-column: span 4; background: var(--brand-sand); }
+
+  .bento-mosaic__card-eyebrow { margin: 0; font-size: .75rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+  .bento-mosaic__card-title { max-width: 14ch; margin: auto 0 .55rem; font-size: clamp(1.25rem, 2vw, 1.8rem); line-height: 1.1; letter-spacing: -.04em; }
+  .bento-mosaic__card:nth-child(1) .bento-mosaic__card-title { max-width: 10ch; font-size: clamp(2.2rem, 4vw, 4rem); line-height: 1; }
+  .bento-mosaic__card-text { max-width: 35ch; margin: 0; color: var(--brand-muted); font-size: .9rem; line-height: 1.55; }
+  .bento-mosaic__card:nth-child(1) .bento-mosaic__card-text,
+  .bento-mosaic__card:nth-child(3) .bento-mosaic__card-text { color: #f0f7fc; }
+  .bento-mosaic__card:nth-child(1) .bento-mosaic__card-eyebrow { color: var(--brand-flame-light); }
+
+  .bento-mosaic__link { color: inherit; text-decoration: none; }
+  .bento-mosaic__link::after { position: absolute; inset: 0; border-radius: inherit; content: ""; }
+  .bento-mosaic__link:hover { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; }
+  .bento-mosaic__link:focus-visible { outline: 3px solid var(--brand-blue); outline-offset: 3px; }
+  .bento-mosaic__card:nth-child(1) .bento-mosaic__link:focus-visible,
+  .bento-mosaic__card:nth-child(3) .bento-mosaic__link:focus-visible { outline-color: #fff; }
+  .bento-mosaic__arrow { position: absolute; top: 1.05rem; right: 1.25rem; font-size: 1.2rem; }
+
+  @media (max-width: 1023px) {
+    .bento-mosaic__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .bento-mosaic__card:nth-child(n) { grid-column: span 1; grid-row: auto; min-height: 13rem; }
+    .bento-mosaic__card:nth-child(1), .bento-mosaic__card:nth-child(5) { grid-column: span 2; }
+    .bento-mosaic__card:nth-child(1) { min-height: 19rem; }
+  }
+  @media (max-width: 639px) {
+    .bento-mosaic__head { grid-template-columns: 1fr; gap: .8rem; }
+    .bento-mosaic__title { font-size: clamp(2.5rem, 13vw, 3.25rem); }
+    .bento-mosaic__grid { gap: .6rem; }
+    .bento-mosaic__card { padding: 1rem; }
+    .bento-mosaic__card-title { font-size: 1.15rem; }
+    .bento-mosaic__card:nth-child(1) .bento-mosaic__card-title { font-size: 2.4rem; }
+  }
+  @media (max-width: 400px) {
+    .bento-mosaic__grid { grid-template-columns: minmax(0, 1fr); }
+    .bento-mosaic__card:nth-child(n) { grid-column: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bento-mosaic__card { transition: none; }
+    .bento-mosaic__card:hover, .bento-mosaic__card:focus-within { transform: none; }
+  }
+</style>
