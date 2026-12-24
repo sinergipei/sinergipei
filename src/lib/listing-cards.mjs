@@ -4,6 +4,7 @@ export function toListingCards(entries, kind, { includeDraft = false } = {}) {
     .filter((entry) => includeDraft || entry.data.draft === false)
     .map(({ data }) => ({
       id: data.id,
+      categoryIds: data.categoryIds ?? [],
       kind,
       path: data.path,
       title: data.title,
