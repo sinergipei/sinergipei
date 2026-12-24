@@ -14,11 +14,11 @@ PEI Sinergi akan mengembangkan strategi SEO yang membedakan dua kelompok istilah
 1. **Konsultan ISO** — berpusat pada pihak penyedia jasa: siapa konsultan, kompetensi dan kapabilitasnya, ruang lingkup pendampingan, serta standar yang ditangani.
 2. **Konsultasi ISO** — berpusat pada layanan konsultasi: kebutuhan organisasi, masalah yang hendak diselesaikan, proses konsultasi, analisis, rekomendasi, dan hasil kerja konsultatif.
 
-Arah strategis yang dipilih adalah membangun **15 pasangan halaman layanan**, yaitu 15 halaman Konsultan ISO yang telah tersedia dan 15 halaman Konsultasi ISO yang direncanakan. Target arsitektur akhirnya adalah **30 halaman layanan** yang saling berhubungan tetapi mempunyai tujuan, substansi, dan pengalaman informasi yang berbeda.
+Arah strategis yang dipilih adalah membangun **15 pasangan halaman layanan**, yaitu 15 halaman layanan Konsultan yang telah tersedia dan 15 halaman Konsultasi ISO yang direncanakan. Target arsitektur akhirnya adalah **30 halaman layanan** yang saling berhubungan tetapi mempunyai tujuan, substansi, dan pengalaman informasi yang berbeda.
 
 Strategi ini diperlakukan sebagai eksperimen SEO jangka panjang. PEI Sinergi tidak dapat memerintahkan atau menjamin bagaimana Google menafsirkan istilah tersebut. Yang dapat dilakukan adalah menyajikan sinyal semantik dan struktur informasi yang jelas, konsisten, bermanfaat, serta mengukur respons Google melalui data pencarian aktual.
 
-**Prinsip utama:** bukan membuat 14 salinan halaman dengan mengganti kata “Konsultan” menjadi “Konsultasi”, melainkan membangun 14 halaman layanan konsultasi dengan nilai informasi dan fokus pengguna yang benar-benar berbeda.
+**Prinsip utama:** bukan membuat 15 salinan halaman dengan mengganti kata “Konsultan” menjadi “Konsultasi”, melainkan membangun 15 halaman layanan konsultasi dengan nilai informasi dan fokus pengguna yang benar-benar berbeda.
 
 ## 2. Latar belakang dan keputusan strategi
 
@@ -95,10 +95,11 @@ Daftar berikut dikoreksi berdasarkan inventaris repository yang diaudit pada 24 
 | 10 | Konsultan IATF 16949 | Konsultasi IATF 16949 |
 | 11 | Konsultan ISO 55001 | Konsultasi ISO 55001 |
 | 12 | Konsultan ISO 28000 | Konsultasi ISO 28000 |
-| 13 | Konsultan API Q1 | Konsultasi API Q1 |
-| 14 | Konsultan API Q2 | Konsultasi API Q2 |
+| 13 | Konsultan API Q1 & API Q2 | Konsultasi API Q1 & API Q2 |
+| 14 | Konsultan HACCP | Konsultasi HACCP |
+| 15 | Konsultan SMK3 PP 50/2012 | Konsultasi SMK3 PP 50/2012 |
 
-**Catatan nomenklatur dan inventaris:** API Q1, API Q2, dan IATF 16949 bukan standar ISO, meskipun termasuk portofolio layanan PEI Sinergi. HACCP dan SMK3 PP 50/2012 juga termasuk inventaris layanan dan harus diperlakukan sebagai pasangan konten tersendiri. Repository memiliki 15 berkas layanan aktif: 12 layanan ISO, satu halaman IATF 16949, satu halaman HACCP, satu halaman SMK3 PP 50/2012, serta satu halaman gabungan API Q1 & API Q2. Karena API Q1/Q2 berbagi satu slug (`konsultan-api-q1-q2`), rencana Kelompok B saat ini adalah satu halaman konsultasi gabungan dengan slug yang sepadan. Perubahan menjadi dua halaman hanya boleh dilakukan setelah analisis intent, substansi layanan, dan keputusan URL secara eksplisit. Jangan membuat halaman API duplikat.
+**Catatan nomenklatur dan inventaris:** API Q1, API Q2, dan IATF 16949 bukan standar ISO, meskipun termasuk portofolio layanan PEI Sinergi. HACCP dan SMK3 PP 50/2012 juga termasuk inventaris layanan dan harus diperlakukan sebagai pasangan konten tersendiri. Repository memiliki 15 berkas layanan aktif: 11 layanan ISO, satu halaman IATF 16949, satu halaman HACCP, satu halaman SMK3 PP 50/2012, serta satu halaman gabungan API Q1 & API Q2. Karena API Q1/Q2 berbagi satu slug (`konsultan-api-q1-q2`), rencana Kelompok B saat ini adalah satu halaman konsultasi gabungan dengan slug yang sepadan. Perubahan menjadi dua halaman hanya boleh dilakukan setelah analisis intent, substansi layanan, dan keputusan URL secara eksplisit. Jangan membuat halaman API duplikat.
 
 ## 5. Pedoman diferensiasi konten
 
@@ -264,8 +265,8 @@ Eksperimen harus diukur setelah halaman diterbitkan dan memperoleh waktu yang me
 
 ### 10.1 Baseline sebelum peluncuran
 
-Sebelum halaman Konsultasi ISO diterbitkan:
-- ekspor data Google Search Console untuk 14 halaman Konsultan ISO;
+Sebelum halaman Konsultasi diterbitkan:
+- ekspor data Google Search Console untuk 15 halaman layanan Konsultan;
 - catat kueri, impresi, klik, CTR, posisi rata-rata, dan URL yang muncul;
 - gunakan rentang tanggal yang konsisten;
 - catat perubahan teknis atau konten lain yang dapat memengaruhi performa;
@@ -274,7 +275,7 @@ Sebelum halaman Konsultasi ISO diterbitkan:
 ### 10.2 Pemantauan setelah peluncuran
 
 Pantau setidaknya:
-- status indeksasi 14 URL baru;
+- status indeksasi 15 URL baru;
 - impresi dan klik halaman Konsultasi ISO;
 - kueri yang mengandung “konsultasi” dan variasinya;
 - kueri yang mengandung “konsultan” dan variasinya;
@@ -306,7 +307,7 @@ Jika dua halaman pasangan terus muncul untuk kueri yang sama dan saling menggang
 4. perbaiki internal link dan anchor text;
 5. jika perbedaan nilai bagi pengguna memang tidak dapat dipertahankan, pertimbangkan konsolidasi atau pengalihan yang tepat.
 
-Jangan mempertahankan dua halaman hanya demi memenuhi target 28 URL jika data dan evaluasi editorial menunjukkan keduanya tidak memberi manfaat berbeda.
+Jangan mempertahankan dua halaman hanya demi memenuhi target 30 URL jika data dan evaluasi editorial menunjukkan keduanya tidak memberi manfaat berbeda.
 
 ## 11. Tahapan pelaksanaan yang disarankan
 
@@ -379,7 +380,7 @@ Jangan mempertahankan dua halaman hanya demi memenuhi target 28 URL jika data da
 ## 13. Prinsip keputusan
 
 1. **Dua istilah, dua fokus editorial:** Konsultan = siapa dan kapabilitas; Konsultasi = kebutuhan, proses, analisis, dan rekomendasi.
-2. **Nilai pengguna mendahului target jumlah URL:** target 28 halaman adalah rencana eksperimen, bukan kewajiban menerbitkan halaman yang tidak memiliki nilai unik.
+2. **Nilai pengguna mendahului target jumlah URL:** target 30 halaman adalah rencana eksperimen, bukan kewajiban menerbitkan halaman yang tidak memiliki nilai unik.
 3. **Tidak ada duplikasi dengan penggantian sinonim:** setiap pasangan harus berbeda secara substansial.
 4. **Tidak ada klaim dapat mengendalikan Google:** PEI Sinergi membangun sinyal dan mengukur respons, bukan mengarahkan hasil algoritma.
 5. **Data menentukan iterasi:** Search Console dan evaluasi kualitas menjadi dasar perbaikan.
@@ -394,7 +395,7 @@ Rencana yang dikoreksi adalah 15 pasangan atau 30 halaman layanan, dengan API Q1
 
 Kekuatan strategi ini tidak terletak pada banyaknya halaman, tetapi pada kemampuan setiap halaman menjawab kebutuhan pengguna yang berbeda dengan informasi yang akurat dan bermanfaat. Jika sinyal tersebut konsisten, Google dapat menunjukkan pemahaman melalui pola indeksasi dan hasil pencarian. Hal itu harus diuji, bukan diasumsikan.
 
-**Keputusan kerja:** lanjutkan ke penyusunan Master Content Architecture 28 halaman, setelah audit 14 halaman yang sudah ada dan baseline Search Console selesai dilakukan.
+**Keputusan kerja:** susun Master Content Architecture berdasarkan 15 halaman layanan existing dan 15 halaman pasangan yang direncanakan. Sebelum publikasi, selesaikan rekonsiliasi FAQ dan review faktual halaman existing, serta ambil baseline Search Console.
 
 ---
 
