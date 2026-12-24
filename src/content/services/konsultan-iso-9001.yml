@@ -255,6 +255,7 @@ blocks:
         description: "Membantu organisasi meninjau kesiapan sebelum berkoordinasi dengan lembaga sertifikasi independen."
   - type: faq
     component: faq-accordion
+    variant: minimal
     id: faq-konsultan-iso-9001
     title: "Pertanyaan umum"
     items:
