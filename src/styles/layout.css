@@ -1,4 +1,4 @@
-:root {
+ :root {
   --layout-wide: 85rem;
   --layout-standard: 75rem;
   --layout-reading: 47.5rem;
@@ -15,4 +15,18 @@
   :root { --layout-gutter: 2rem; }
 }
 
-.breadcrumb-bar { padding-block-start: 1.5rem; }
+/* Breadcrumbs float over the hero; they do not create a separate content row. */
+.site-page { position: relative; }
+.breadcrumb-bar {
+  position: absolute;
+  z-index: 5;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: 0;
+  padding: 0;
+  pointer-events: none;
+}
+.breadcrumb-bar > .layout-container { pointer-events: auto; }
+@media (max-width: 640px) {
+  .breadcrumb-bar { overflow: visible; }
+}
