@@ -309,6 +309,7 @@ blocks:
         description: "Mendampingi verifikasi, audit internal, tinjauan manajemen, perbaikan, dan persiapan audit independen bila memilih sertifikasi."
   - type: faq
     component: faq-accordion
+    variant: cards
     id: faq-konsultan-iso-22000
     title: "Pertanyaan umum"
     items:
