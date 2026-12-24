@@ -24,12 +24,19 @@ const isActive = (href: string) => href === '/' ? path === '/' : path === href |
   </ul>
 </nav>
 <style>
+  .site-navigation { display:flex; align-items:center; }
   .site-navigation__list { display:flex; align-items:center; gap:clamp(.8rem,2.2vw,2rem); margin:0; padding:0; list-style:none; }
-  .site-navigation__link { display:inline-flex; min-height:2.75rem; align-items:center; color:var(--brand-ink,#102c47); font-size:.82rem; font-weight:720; text-decoration:none; transition:color .18s var(--ease-standard); }
+  .site-navigation__link { display:inline-flex; min-height:2.75rem; align-items:center; color:var(--brand-ink,#102c47); font-size:.82rem; font-weight:720; text-decoration:none; white-space:nowrap; transition:color .18s var(--ease-standard); }
   .site-navigation__link:hover,.site-navigation__link[aria-current='page'] { color:var(--brand-blue,#17659b); }
-  .site-navigation__link[aria-current='page'] { text-decoration:underline; text-decoration-color:var(--brand-flame,#a9340a); text-decoration-thickness:2px; text-underline-offset:.45rem; }
   .site-navigation__contact { display:inline-flex; min-height:2.75rem; align-items:center; gap:.35rem; padding:.55rem .9rem; border:1px solid var(--brand-ink,#102c47); border-radius:999px; color:var(--brand-ink,#102c47); font-size:.82rem; font-weight:720; text-decoration:none; white-space:nowrap; transition:color .18s var(--ease-standard),background .18s var(--ease-standard),transform .18s var(--ease-standard); }
   .site-navigation__contact:hover { transform:translateY(-2px); color:#fff; background:var(--brand-ink,#102c47); }
   .site-navigation__link:focus-visible,.site-navigation__contact:focus-visible { outline:3px solid var(--brand-flame,#a9340a); outline-offset:4px; }
-  @media(max-width:767px) { .site-navigation__list { gap:.5rem; } .site-navigation__item:not(.site-navigation__item--contact) { display:none; } .site-navigation__contact { min-height:2.6rem; padding:.5rem .8rem; } }
+  @media(max-width:650px) {
+    .site-navigation { max-width:62%; overflow:auto; scrollbar-width:none; }
+    .site-navigation::-webkit-scrollbar { display:none; }
+    .site-navigation__list { gap:1rem; }
+    .site-navigation__item:not(.site-navigation__item--contact) { display:none; }
+    .site-navigation__contact { min-height:2.6rem; padding:.5rem .8rem; font-size:.75rem; }
+  }
+  @media(max-width:380px) { .site-navigation { max-width:57%; } }
 </style>
