@@ -15,7 +15,7 @@ standard:
   code: "HACCP"
   edition: "Codex CXC 1-1969 (Revisi 2022)"
   title: "General Principles of Food Hygiene — Good Hygiene Practices and the HACCP System"
-categoryIds: []
+categoryIds: [102]
 footerFeatured: false
 footerOrder: null
 audience:

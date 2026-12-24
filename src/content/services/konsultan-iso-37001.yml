@@ -15,7 +15,7 @@ standard:
   code: "ISO 37001"
   edition: "2025"
   title: "Anti-bribery management systems — Requirements with guidance for use"
-categoryIds: []
+categoryIds: [105]
 footerFeatured: false
 footerOrder: null
 audience:

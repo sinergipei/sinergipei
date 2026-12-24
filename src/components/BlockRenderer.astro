@@ -20,6 +20,7 @@ import FaqAccordionMinimal from './FaqAccordionMinimal.astro';
 
 export interface ListingCardItem {
   id: number;
+  categoryIds?: number[];
   kind: 'service' | 'training' | 'schedule' | 'article';
   path: string;
   title: string;
@@ -157,7 +158,36 @@ const faqComponentFor = (block: Record<string, any>) => {
                 </a>
               )}
             </header>
-            {sourceItems.length > 0 && (
+            {sourceItems.length > 0 && block.groups?.length ? (
+              <div class="service-groups">
+                {block.groups.map((group: any) => {
+                  const groupItems = sourceItems.filter((item) => item.categoryIds?.includes(group.id));
+                  return (
+                    <section class="service-group" aria-labelledby={`${block.id}-group-${group.id}`}>
+                      <header class="service-group__header">
+                        <h3 class="service-group__title" id={`${block.id}-group-${group.id}`}>{group.title}</h3>
+                        <p class="service-group__description">{group.description}</p>
+                      </header>
+                      <div class:list={['service-group__grid', `service-group__grid--${group.layout}`]} data-service-category={group.id}>
+                        {groupItems.map((item) => (
+                          <ContentCard
+                            entryId={item.id}
+                            kind={item.kind}
+                            href={item.path}
+                            title={item.title}
+                            description={item.description}
+                            eyebrow={item.eyebrow}
+                            meta={item.meta}
+                            image={item.image}
+                            actionLabel={detailActionLabel}
+                          />
+                        ))}
+                      </div>
+                    </section>
+                  );
+                })}
+              </div>
+            ) : sourceItems.length > 0 && (
               <div class="card-grid">
                 {sourceItems.map((item) => (
                   <ContentCard
@@ -417,6 +447,46 @@ const faqComponentFor = (block: Record<string, any>) => {
     text-decoration: none;
   }
 
+  .service-groups { display: grid; gap: clamp(2.5rem, 5vw, 4.5rem); }
+  .service-group { display: grid; gap: 1.25rem; }
+  .service-group__header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(16rem, .8fr);
+    align-items: end;
+    gap: 1rem 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
+  }
+  .service-group__title {
+    margin: 0;
+    color: var(--brand-contrast-deep, #0b355b);
+    font-size: clamp(1.35rem, 2vw, 1.8rem);
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  .service-group__description {
+    margin: 0;
+    max-width: 52ch;
+    color: var(--md-sys-color-on-surface-variant, #6b5349);
+    line-height: 1.6;
+  }
+  .service-group__grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 1.25rem;
+    align-items: stretch;
+  }
+  .service-group__grid > :global(.content-card) { grid-column: span 6; min-height: 100%; }
+  .service-group__grid--four > :global(.content-card):nth-child(1),
+  .service-group__grid--four > :global(.content-card):nth-child(4) { grid-column: span 7; }
+  .service-group__grid--four > :global(.content-card):nth-child(2),
+  .service-group__grid--four > :global(.content-card):nth-child(3) { grid-column: span 5; }
+  .service-group__grid--three > :global(.content-card):nth-child(3) { grid-column: 1 / -1; }
+  .service-group__grid--two > :global(.content-card):nth-child(1) { grid-column: span 7; }
+  .service-group__grid--two > :global(.content-card):nth-child(2) { grid-column: span 5; }
+  .service-group__grid :global(.content-card__media) { aspect-ratio: 16 / 7; }
+  .service-group__grid :global(.content-card__body) { padding: clamp(1.1rem, 2vw, 1.75rem); }
+
   .card-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -476,6 +546,8 @@ const faqComponentFor = (block: Record<string, any>) => {
 
 
   @media (max-width: 1023px) {
+    .service-group__header { grid-template-columns: 1fr; }
+    .service-group__grid > :global(.content-card) { grid-column: span 6 !important; }
     .bento-grid,
     .card-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -487,6 +559,8 @@ const faqComponentFor = (block: Record<string, any>) => {
   }
 
   @media (max-width: 639px) {
+    .service-group__grid > :global(.content-card) { grid-column: 1 / -1 !important; }
+    .service-group__grid :global(.content-card__media) { aspect-ratio: 16 / 9; }
     .bento-grid,
     .card-grid {
       grid-template-columns: minmax(0, 1fr);

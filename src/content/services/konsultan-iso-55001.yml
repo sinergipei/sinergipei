@@ -15,7 +15,7 @@ standard:
   code: "ISO 55001"
   edition: "2024"
   title: "Asset management — Asset management system — Requirements"
-categoryIds: []
+categoryIds: [105]
 footerFeatured: false
 footerOrder: null
 audience:

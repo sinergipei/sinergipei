@@ -15,7 +15,7 @@ standard:
   code: "ISO/IEC 27001"
   edition: "2022 + Amd 1:2024"
   title: "Information security, cybersecurity and privacy protection — Information security management systems — Requirements"
-categoryIds: []
+categoryIds: [104]
 footerFeatured: false
 footerOrder: null
 audience:

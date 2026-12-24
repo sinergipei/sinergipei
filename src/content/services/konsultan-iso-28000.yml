@@ -15,7 +15,7 @@ standard:
   code: "ISO 28000"
   edition: "2022 + Amd 1:2024"
   title: "Security and resilience — Security management systems — Requirements"
-categoryIds: []
+categoryIds: [104]
 footerFeatured: false
 footerOrder: null
 audience:

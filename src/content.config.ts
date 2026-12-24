@@ -210,6 +210,12 @@ const listingBlock = z.strictObject({
   title: z.string().min(1).optional(),
   limit: z.number().int().positive().optional(),
   action: actionValue.optional(),
+  groups: z.array(z.strictObject({
+    id: idNumber,
+    title: z.string().min(1),
+    description: z.string().min(1),
+    layout: z.enum(['four', 'three', 'two']),
+  })).min(1).optional(),
 });
 
 const contentSectionBlock = z.strictObject({
