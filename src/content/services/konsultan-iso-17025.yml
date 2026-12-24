@@ -59,8 +59,8 @@ process:
   - "Pendampingan audit internal, kaji ulang manajemen, dan penyelesaian tindakan perbaikan."
   - "Evaluasi kesiapan laboratorium sebelum mengajukan atau menghadapi asesmen badan akreditasi."
 featuredImage:
-  src: null
-  alt: null
+  src: /images/services/konsultan-iso-17025.webp
+  alt: "Konsultan meninjau proses pengujian dan kalibrasi bersama tim laboratorium."
 author: "PEI Sinergi"
 tags:
   - "Konsultan ISO/IEC 17025"

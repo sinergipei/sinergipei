@@ -60,8 +60,8 @@ process:
   - "Evaluasi melalui audit internal, tinjauan manajemen, dan tindakan korektif."
   - "Persiapan organisasi untuk mengikuti proses audit APIQR sesuai ketentuan API."
 featuredImage:
-  src: null
-  alt: null
+  src: /images/services/konsultan-api-q1-q2.webp
+  alt: "Konsultan meninjau dokumentasi mutu fabrikasi bersama tim industri."
 author: "PEI Sinergi"
 tags:
   - "Konsultan API Q1"

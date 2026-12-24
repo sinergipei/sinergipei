@@ -62,8 +62,8 @@ process:
   - "Evaluasi melalui audit internal, tinjauan manajemen, dan tindakan perbaikan."
   - "Persiapan organisasi menghadapi audit sertifikasi oleh lembaga sertifikasi independen."
 featuredImage:
-  src: null
-  alt: null
+  src: /images/services/konsultan-iso-28000.webp
+  alt: "Konsultan meninjau keamanan gudang dan alur rantai pasok bersama tim."
 author: "PEI Sinergi"
 tags:
   - "Konsultan ISO 28000"

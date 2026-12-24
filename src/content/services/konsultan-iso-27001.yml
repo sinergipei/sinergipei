@@ -62,8 +62,8 @@ process:
   - "Evaluasi kontrol, audit internal, tinjauan manajemen, dan perbaikan."
   - "Persiapan organisasi menghadapi audit independen bila memilih sertifikasi."
 featuredImage:
-  src: null
-  alt: null
+  src: /images/services/konsultan-iso-27001.webp
+  alt: "Konsultan membahas pengendalian akses informasi bersama tim TI."
 author: "PEI Sinergi"
 tags:
   - "Konsultan ISO 27001"

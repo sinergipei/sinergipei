@@ -59,8 +59,8 @@ process:
   - "Evaluasi melalui pemantauan, audit internal, tinjauan manajemen, dan tindakan perbaikan."
   - "Persiapan organisasi menghadapi audit atau evaluasi oleh pihak independen sesuai kebutuhan."
 featuredImage:
-  src: null
-  alt: null
+  src: /images/services/konsultan-iso-13485.webp
+  alt: "Konsultan membahas proses mutu alat kesehatan bersama tim produksi."
 author: "PEI Sinergi"
 tags:
   - "Konsultan ISO 13485"

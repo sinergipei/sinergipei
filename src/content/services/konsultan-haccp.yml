@@ -62,8 +62,8 @@ process:
   - "Penyusunan sistem pemantauan, tindakan koreksi, validasi, verifikasi, dan dokumentasi."
   - "Pendampingan penerapan, evaluasi, perbaikan, dan persiapan audit independen bila dibutuhkan."
 featuredImage:
-  src: null
-  alt: null
+  src: /images/services/konsultan-haccp.webp
+  alt: "Konsultan meninjau pengendalian bahaya pangan bersama tim produksi."
 author: "PEI Sinergi"
 tags:
   - "Konsultan HACCP"

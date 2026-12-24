@@ -58,8 +58,8 @@ process:
   - "Evaluasi kinerja, audit internal, tinjauan manajemen, dan perbaikan."
   - "Persiapan organisasi menghadapi audit independen bila memilih sertifikasi."
 featuredImage:
-  src: null
-  alt: null
+  src: /images/services/konsultan-iso-45001.webp
+  alt: "Konsultan meninjau keselamatan kerja bersama pengawas proyek konstruksi."
 author: "PEI Sinergi"
 tags:
   - "Konsultan ISO 45001"

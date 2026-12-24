@@ -59,8 +59,8 @@ process:
   - "Evaluasi melalui pemantauan, pengukuran, audit internal, dan tinjauan manajemen."
   - "Persiapan organisasi menghadapi audit sertifikasi oleh lembaga sertifikasi independen."
 featuredImage:
-  src: null
-  alt: null
+  src: /images/services/konsultan-iso-21001.webp
+  alt: "Konsultan membahas pemetaan proses pendidikan bersama pengelola lembaga."
 author: "PEI Sinergi"
 tags:
   - "Konsultan ISO 21001"

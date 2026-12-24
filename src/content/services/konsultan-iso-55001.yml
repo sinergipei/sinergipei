@@ -62,8 +62,8 @@ process:
   - "Evaluasi melalui audit internal, tinjauan manajemen, dan tindakan peningkatan."
   - "Persiapan organisasi menghadapi audit sertifikasi oleh lembaga sertifikasi independen."
 featuredImage:
-  src: null
-  alt: null
+  src: /images/services/konsultan-iso-55001.webp
+  alt: "Konsultan meninjau kondisi aset dan rencana pemeliharaan bersama tim fasilitas."
 author: "PEI Sinergi"
 tags:
   - "Konsultan ISO 55001"

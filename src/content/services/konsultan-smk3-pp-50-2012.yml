@@ -67,8 +67,8 @@ process:
   - "Simulasi kesiapan berdasarkan kriteria yang disepakati dan penutupan kesenjangan."
   - "Pendampingan persiapan koordinasi dengan lembaga audit SMK3 eksternal apabila perusahaan akan menjalani penilaian."
 featuredImage:
-  src: null
-  alt: null
+  src: /images/services/konsultan-smk3-pp-50-2012.webp
+  alt: "Konsultan meninjau peta bahaya kerja bersama petugas keselamatan di area pabrik."
 author: "PEI Sinergi"
 tags:
   - "Konsultan SMK3"
