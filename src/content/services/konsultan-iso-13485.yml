@@ -298,6 +298,7 @@ blocks:
         description: "Mendampingi audit internal, tinjauan manajemen, tindakan perbaikan, dan evaluasi kesiapan sebelum audit independen."
   - type: faq
     component: faq-accordion
+    variant: minimal
     id: faq-konsultan-iso-13485
     title: "Pertanyaan umum"
     items:
