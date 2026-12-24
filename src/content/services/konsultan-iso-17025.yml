@@ -15,7 +15,7 @@ standard:
   code: "ISO/IEC 17025"
   edition: "2017"
   title: "General requirements for the competence of testing and calibration laboratories"
-categoryIds: []
+categoryIds: [106]
 footerFeatured: false
 footerOrder: null
 audience:
