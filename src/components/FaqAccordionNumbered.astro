@@ -1,0 +1,21 @@
+---
+import FaqList from './FaqList.astro';
+
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  items: FaqItem[];
+  title?: string;
+  titleId?: string;
+}
+
+const { items, title, titleId } = Astro.props;
+---
+
+<div class="block-faq">
+  {title && <h2 id={titleId} class="block-title">{title}</h2>}
+  <FaqList items={items} variant="numbered" />
+</div>

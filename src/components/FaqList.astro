@@ -1,0 +1,31 @@
+---
+import '../styles/faq.css';
+
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  items: FaqItem[];
+  variant: string;
+}
+
+const { items, variant } = Astro.props;
+---
+
+{
+  items.length > 0 && (
+    <div class:list={['faq-list', `faq-list--${variant}`]} data-faq-variant={variant}>
+      {items.map((item, index) => (
+        <details class="faq-list__item" data-faq-item={index + 1}>
+          <summary class="faq-list__question">
+            <span class="faq-list__question-text">{item.question}</span>
+            <span class="faq-list__toggle" aria-hidden="true"></span>
+          </summary>
+          <p class="faq-list__answer">{item.answer}</p>
+        </details>
+      ))}
+    </div>
+  )
+}
