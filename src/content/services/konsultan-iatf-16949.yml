@@ -15,7 +15,7 @@ standard:
   code: "IATF 16949"
   edition: "2016"
   title: "Quality management systems — Particular requirements for the application of ISO 9001:2015 for automotive production and relevant service part organizations"
-categoryIds: []
+categoryIds: [101]
 footerFeatured: false
 footerOrder: null
 audience:
