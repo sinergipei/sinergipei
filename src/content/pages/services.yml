@@ -37,7 +37,32 @@ blocks:
     component: collection-listing
     id: daftar-layanan
     source: services
-    title: "Daftar layanan"
+    title: "15 layanan konsultansi dalam enam kelompok bidang"
+    groups:
+      - id: 101
+        title: "Mutu Industri dan Produk"
+        description: "Pendampingan sistem manajemen mutu untuk organisasi umum maupun sektor dengan persyaratan produk, proses, dan rantai pasok yang spesifik."
+        layout: four
+      - id: 102
+        title: "Keamanan Pangan"
+        description: "Pendampingan analisis bahaya dan pengendalian keamanan pangan dari proses produksi hingga penyediaan makanan."
+        layout: two
+      - id: 103
+        title: "Lingkungan dan Keselamatan Kerja"
+        description: "Pendampingan pengelolaan aspek lingkungan, bahaya dan risiko kerja, serta pemenuhan kerangka SMK3 nasional."
+        layout: three
+      - id: 104
+        title: "Keamanan Informasi dan Rantai Pasok"
+        description: "Pendampingan pengelolaan risiko keamanan informasi dan keamanan dalam aktivitas serta jaringan rantai pasok."
+        layout: two
+      - id: 105
+        title: "Integritas dan Manajemen Aset"
+        description: "Pendampingan pengendalian risiko penyuapan dan pengelolaan aset untuk mendukung tujuan organisasi."
+        layout: two
+      - id: 106
+        title: "Laboratorium dan Organisasi Pendidikan"
+        description: "Pendampingan sistem manajemen untuk kompetensi laboratorium pengujian/kalibrasi dan organisasi pendidikan."
+        layout: two
   - type: cta
     component: call-to-action
     id: cta-layanan
