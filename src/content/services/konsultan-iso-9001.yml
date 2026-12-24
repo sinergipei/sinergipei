@@ -15,7 +15,7 @@ standard:
   code: "ISO 9001"
   edition: "2026"
   title: "Quality management systems — Requirements"
-categoryIds: []
+categoryIds: [101]
 footerFeatured: true
 footerOrder: 1
 audience:
