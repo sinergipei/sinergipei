@@ -160,7 +160,7 @@ const heroBlock = z.strictObject({
 
 const bentoBlock = z.strictObject({
   type: z.literal('bento'),
-  component: z.enum(['bento-grid', 'bento-2x2-featured', 'bento-2x2-editorial', 'bento-2x2-alternating']),
+  component: z.enum(['bento-grid', 'bento-mosaic', 'bento-2x2-featured', 'bento-2x2-editorial', 'bento-2x2-alternating']),
   ...blockBase,
   eyebrow: z.string().min(1).nullable().optional(),
   title: z.string().min(1).optional(),
@@ -169,6 +169,9 @@ const bentoBlock = z.strictObject({
 }).superRefine((block, ctx) => {
   if (block.component.startsWith('bento-2x2-') && block.items.length !== 4) {
     ctx.addIssue({ code: 'custom', message: `${block.component} memerlukan tepat empat item.`, path: ['items'] });
+  }
+  if (block.component === 'bento-mosaic' && block.items.length !== 5) {
+    ctx.addIssue({ code: 'custom', message: 'bento-mosaic memerlukan tepat lima item.', path: ['items'] });
   }
 });
 
@@ -220,8 +223,16 @@ const listingBlock = z.strictObject({
 
 const contentSectionBlock = z.strictObject({
   type: z.literal('content-section'),
-  component: z.enum(['editorial-section', 'standard-overview', 'audience-mosaic', 'deliverables-panel']),
+  component: z.enum(['editorial-section', 'standard-overview', 'audience-mosaic', 'deliverables-panel', 'statement-band', 'consultant-intro']),
   ...blockBase,
+  eyebrow: z.string().min(1).nullable().optional(),
+  image: imageValue.optional(),
+  slides: z.array(z.strictObject({
+    title: z.string().min(1),
+    description: z.string().min(1),
+  })).min(2).max(8).optional(),
+  slidesLabel: z.string().min(1).optional(),
+  slidesHint: z.string().min(1).nullable().optional(),
   layout: z.string().min(1).optional(),
   title: z.string().min(1).optional(),
   intro: z.string().min(1).optional(),
@@ -255,6 +266,15 @@ const contentSectionBlock = z.strictObject({
   if (block.component === 'editorial-section' && (!block.content.length || block.intro)) {
     ctx.addIssue({ code: 'custom', message: 'EditorialSection hanya menerima content bertautan.' });
   }
+  if (block.component === 'statement-band' && (!block.intro || block.title || block.content.length || block.image || block.slides)) {
+    ctx.addIssue({ code: 'custom', message: 'StatementBand hanya menerima intro berisi satu pernyataan.' });
+  }
+  if (block.component === 'consultant-intro' && (!block.title || !block.intro || !block.image?.src || !block.image.alt || !block.slides?.length || block.content.length)) {
+    ctx.addIssue({ code: 'custom', message: 'ConsultantIntro memerlukan title, intro, image (src dan alt), dan slides.' });
+  }
+  if (block.component !== 'consultant-intro' && (block.image || block.slides || block.slidesLabel || block.slidesHint)) {
+    ctx.addIssue({ code: 'custom', message: 'image, slides, slidesLabel, dan slidesHint hanya untuk ConsultantIntro.' });
+  }
 });
 
 const howtoBlock = z.strictObject({
@@ -262,7 +282,9 @@ const howtoBlock = z.strictObject({
   component: z.literal('numbered-steps'),
   ...blockBase,
   title: z.string().min(1).optional(),
-  variant: z.enum(['grid', 'vertical']).default('grid'),
+  eyebrow: z.string().min(1).nullable().optional(),
+  description: z.string().min(1).nullable().optional(),
+  variant: z.enum(['grid', 'vertical', 'split']).default('grid'),
   steps: z.array(stepItem).default([]),
 });
 
@@ -284,6 +306,7 @@ const ctaBlock = z.strictObject({
   type: z.literal('cta'),
   component: z.literal('call-to-action'),
   ...blockBase,
+  eyebrow: z.string().min(1).nullable().optional(),
   title: z.string().min(1).optional(),
   description: z.string().min(1).nullable().optional(),
   action: actionValue.optional(),
