@@ -18,7 +18,7 @@ const schedules = await getCollection('schedules');
 const articles = await getCollection('articles');
 const home = pages.find((entry) => entry.data.pageType === 'home');
 if (!home) throw new Error('Halaman home.yml tidak ditemukan.');
-const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })), includeDraftServices: import.meta.env.DEV });
+const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })) });
 const footer = prepareFooterData({
   site: siteIdentity,
   pageEntries: pages.map((e) => ({ data: e.data })),

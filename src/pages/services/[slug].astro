@@ -28,7 +28,7 @@ const { entry } = Astro.props;
 const pages = await getCollection('pages');
 const services = await getCollection('services');
 const schedules = await getCollection('schedules');
-const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })), includeDraftServices: import.meta.env.DEV });
+const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })) });
 const footer = prepareFooterData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })), currentServiceId: entry.data.id, relatedServiceIds: entry.data.relatedServiceIds ?? [] });
 const hero = entry.data.blocks.find((block) => block.type === 'hero');
 const heroWithFeaturedImage = hero && !hero.image?.src && entry.data.featuredImage?.src

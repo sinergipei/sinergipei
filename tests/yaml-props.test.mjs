@@ -59,26 +59,17 @@ test('footer title remains valid when hero has no titleAccent', () => {
   assert.equal(props.services[0].title, 'Konsultan ISO');
 });
 
-test('navigation includes the services entry and only published service links by default', () => {
-  const props = prepareNavigationData({ site: siteIdentity, pageEntries, serviceEntries });
+test('navigation returns only published page entries in menu order without service children', () => {
+  const entries = [
+    { data: { id: 1, draft: false, menuKey: 'home', menuLabel: 'Beranda', menuOrder: 1, path: '/' } },
+    { data: { id: 2, draft: false, menuKey: 'trainings', menuLabel: 'Pelatihan', menuOrder: 2, path: '/trainings/' } },
+    { data: { id: 3, draft: true, menuKey: 'articles', menuLabel: 'Artikel', menuOrder: 3, path: '/artikel/' } },
+  ];
+  const props = prepareNavigationData({ site: siteIdentity, pageEntries: entries });
   assert.equal(props.ariaLabel, siteIdentity.navigation.ariaLabel);
   assert.deepEqual(props.items, [
     { key: 'home', label: 'Beranda', href: '/' },
-    {
-      key: 'services',
-      label: 'Layanan',
-      href: '/services/',
-      children: [{ label: 'Pendampingan ISO', href: '/services/pendampingan-iso/' }],
-    },
-  ]);
-});
-
-test('navigation can include draft service links in local previews', () => {
-  const props = prepareNavigationData({ site: siteIdentity, pageEntries, serviceEntries, includeDraftServices: true });
-  const services = props.items.find((item) => item.key === 'services');
-  assert.deepEqual(services.children.map((item) => item.href), [
-    '/services/draft/',
-    '/services/pendampingan-iso/',
+    { key: 'trainings', label: 'Pelatihan', href: '/trainings/' },
   ]);
 });
 

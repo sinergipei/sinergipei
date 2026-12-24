@@ -16,7 +16,7 @@ import { toListingCards } from '../../lib/listing-cards.mjs';
 const pages = await getCollection('pages');
 const services = await getCollection('services');
 const entries = (await getCollection('schedules')).filter((e) => e.data.draft === false);
-const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })), includeDraftServices: import.meta.env.DEV });
+const nav = prepareNavigationData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })) });
 const footer = prepareFooterData({ site: siteIdentity, pageEntries: pages.map((e) => ({ data: e.data })), serviceEntries: services.map((e) => ({ data: e.data })) });
 const page = pages.find((e) => e.data.path === '/schedules/');
 const published = page?.data.draft === false;
