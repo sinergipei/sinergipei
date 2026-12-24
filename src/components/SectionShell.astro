@@ -3,15 +3,34 @@ interface Props {
   id: string;
   kind: 'linked-paragraph' | 'bento' | 'benefits' | 'scope' | 'problems' | 'listing' | 'cta' | 'content-section' | 'faq' | 'howto' | 'training-summary' | 'schedule-summary' | 'schedule-list';
   labelledby?: string;
+  variant?: string;
 }
 
-const { id, kind, labelledby } = Astro.props;
+const { id, kind, labelledby, variant } = Astro.props;
 ---
 
-<section id={id} class:list={['page-section', `page-section--${kind}`]} data-block-id={id} data-block-type={kind} aria-labelledby={labelledby}>
+<section id={id} class:list={['page-section', `page-section--${kind}`, variant && `page-section--${variant}`]} data-block-id={id} data-block-type={kind} aria-labelledby={labelledby}>
   <slot />
 </section>
 
 <style>
   .page-section { min-width: 0; scroll-margin-top: 6rem; }
+
+  /* Full-bleed surfaces used by the editorial home composition. */
+  .page-section.page-section--statement-band {
+    position: relative;
+    z-index: 1;
+    padding-block: clamp(2.6rem, 5vw, 3.6rem);
+    background: var(--brand-blue);
+    color: #fff;
+    clip-path: polygon(0 1.1rem, 100% 0, 100% calc(100% - 1.1rem), 0 100%);
+    margin-block: -1.1rem;
+  }
+  .page-section.page-section--process-split {
+    background: var(--brand-ink);
+    color: #fff;
+  }
+  .page-section.page-section--consultant-intro { padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: clamp(2rem, 4vw, 3rem); }
+  .page-section.page-section--bento-mosaic { padding-block: clamp(4rem, 8vw, 7rem); }
+  .page-section.page-section--call-to-action { padding-block: clamp(3rem, 6vw, 6rem); }
 </style>

@@ -17,6 +17,10 @@ import FaqAccordionSplit from './FaqAccordionSplit.astro';
 import FaqAccordionCards from './FaqAccordionCards.astro';
 import FaqAccordionFeatured from './FaqAccordionFeatured.astro';
 import FaqAccordionMinimal from './FaqAccordionMinimal.astro';
+import StatementBand from './StatementBand.astro';
+import ConsultantIntro from './ConsultantIntro.astro';
+import BentoMosaic from './BentoMosaic.astro';
+import ProcessSplit from './ProcessSplit.astro';
 
 export interface ListingCardItem {
   id: number;
@@ -80,9 +84,21 @@ const faqComponentFor = (block: Record<string, any>) => {
       : [];
 
   return (
-    <SectionShell id={block.id} kind={block.type} labelledby={titleId}>
+    <SectionShell id={block.id} kind={block.type} labelledby={titleId} variant={block.type === 'howto' && block.variant === 'split' ? 'process-split' : block.component}>
       <LayoutContainer size={block.type === 'content-section' && block.layout === 'reading' ? 'reading' : 'wide'}>
-        {block.type === 'bento' && (
+        {block.type === 'bento' && block.component === 'bento-mosaic' && (
+          <BentoMosaic blockId={block.id} eyebrow={block.eyebrow} title={block.title} titleId={titleId} description={block.description} items={block.items} />
+        )}
+
+        {block.type === 'content-section' && block.component === 'statement-band' && (
+          <StatementBand text={block.intro} />
+        )}
+
+        {block.type === 'content-section' && block.component === 'consultant-intro' && (
+          <ConsultantIntro eyebrow={block.eyebrow} title={block.title} titleId={titleId} intro={block.intro} image={block.image} slides={block.slides} slidesLabel={block.slidesLabel} slidesHint={block.slidesHint} />
+        )}
+
+        {block.type === 'bento' && block.component !== 'bento-mosaic' && (
           <div class="block-bento">
             <header class="block-header">
               {block.eyebrow && <p class="block-eyebrow">{block.eyebrow}</p>}
@@ -230,7 +246,11 @@ const faqComponentFor = (block: Record<string, any>) => {
           <DeliverablesPanel title={block.title} titleId={titleId} intro={block.intro} items={contentSources.deliverables!} />
         )}
 
-        {block.type === 'howto' && (
+        {block.type === 'howto' && block.variant === 'split' && (
+          <ProcessSplit eyebrow={block.eyebrow} title={block.title} titleId={titleId} description={block.description} steps={block.steps} />
+        )}
+
+        {block.type === 'howto' && block.variant !== 'split' && (
           <div class="block-howto">
             {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
             {Array.isArray(block.steps) && block.steps.length > 0 && (
@@ -287,6 +307,7 @@ const faqComponentFor = (block: Record<string, any>) => {
 
         {block.type === 'cta' && (
           <CTA
+            eyebrow={block.eyebrow}
             title={block.title}
             description={block.description}
             primaryAction={block.action}
@@ -454,7 +475,8 @@ const faqComponentFor = (block: Record<string, any>) => {
     text-decoration: none;
   }
 
-  .service-groups { display: grid; gap: clamp(2.5rem, 5vw, 4.5rem); }
+  :global(.site-page:has(.service-groups)) { background: var(--brand-paper); }
+  .service-groups { display: grid; gap: clamp(2.25rem, 4vw, 3.5rem); }
   .service-group { display: grid; gap: 1.25rem; }
   .service-group__header {
     display: grid;
@@ -466,15 +488,17 @@ const faqComponentFor = (block: Record<string, any>) => {
   }
   .service-group__title {
     margin: 0;
-    color: var(--brand-contrast-deep, #0b355b);
-    font-size: clamp(1.35rem, 2vw, 1.8rem);
-    line-height: 1.2;
+    color: var(--brand-ink);
+    font-size: clamp(1.8rem, 3.4vw, 3rem);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -.055em;
     text-wrap: balance;
   }
   .service-group__description {
     margin: 0;
     max-width: 52ch;
-    color: var(--md-sys-color-on-surface-variant, #6b5349);
+    color: var(--brand-muted);
     line-height: 1.6;
   }
   .service-group__grid {
@@ -513,7 +537,23 @@ const faqComponentFor = (block: Record<string, any>) => {
   .service-group__grid--rhythm-2.service-group__grid--two > :global(.content-card):nth-child(1) { grid-column: span 8; }
   .service-group__grid--rhythm-2.service-group__grid--three > :global(.content-card):nth-child(2),
   .service-group__grid--rhythm-2.service-group__grid--two > :global(.content-card):nth-child(2) { grid-column: span 4; }
-  .service-group__grid :global(.content-card__media) { aspect-ratio: 16 / 7; }
+  .service-group__grid :global(.content-card__media) { aspect-ratio: 16 / 6; }
+
+  /* Card tones follow the home bento palette; the sequence rotates per group rhythm. */
+  .service-group__grid > :global(.content-card) { --tone-bg: var(--brand-paper-raised); --tone-fg: var(--brand-ink); --tone-muted: var(--brand-muted); --tone-chip-bg: #fff; --tone-chip-fg: var(--brand-ink); --tone-action: var(--brand-flame); }
+  .service-group__grid > :global(.content-card) { --card-bg: var(--tone-bg); --card-fg: var(--tone-fg); --card-muted: var(--tone-muted); --card-chip-bg: var(--tone-chip-bg); --card-chip-fg: var(--tone-chip-fg); --card-action: var(--tone-action); }
+  .service-group__grid--rhythm-0 > :global(.content-card):nth-child(4n + 1),
+  .service-group__grid--rhythm-1 > :global(.content-card):nth-child(4n + 2),
+  .service-group__grid--rhythm-2 > :global(.content-card):nth-child(4n + 3) { --tone-bg: var(--brand-ink); --tone-fg: #fff; --tone-muted: #d5e2ec; --tone-chip-bg: var(--brand-flame-light); --tone-chip-fg: var(--brand-ink); --tone-action: var(--brand-flame-light); }
+  .service-group__grid--rhythm-0 > :global(.content-card):nth-child(4n + 2),
+  .service-group__grid--rhythm-1 > :global(.content-card):nth-child(4n + 3),
+  .service-group__grid--rhythm-2 > :global(.content-card):nth-child(4n + 4) { --tone-bg: var(--brand-sky-card); }
+  .service-group__grid--rhythm-0 > :global(.content-card):nth-child(4n + 3),
+  .service-group__grid--rhythm-1 > :global(.content-card):nth-child(4n + 4),
+  .service-group__grid--rhythm-2 > :global(.content-card):nth-child(4n + 1) { --tone-bg: var(--brand-sand); }
+  .service-group__grid--rhythm-0 > :global(.content-card):nth-child(4n + 4),
+  .service-group__grid--rhythm-1 > :global(.content-card):nth-child(4n + 1),
+  .service-group__grid--rhythm-2 > :global(.content-card):nth-child(4n + 2) { --tone-bg: var(--brand-sage); }
   .service-group__grid :global(.content-card__body) { padding: clamp(1.1rem, 2vw, 1.75rem); }
 
   .card-grid {

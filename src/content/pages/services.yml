@@ -22,7 +22,16 @@ blocks:
   - type: hero
     component: shared-hero
     id: hero-layanan
-    title: "Konsultan ISO"
+    title: "Konsultan"
+    titleAccent: "ISO"
+    art:
+      - label: "Pemetaan"
+        title: "Kebutuhan menjadi jelas."
+      - label: "Penerapan"
+        title: "Sistem dijalankan."
+      - label: "Evaluasi"
+        title: "Temuan jadi tindak lanjut."
+    mediaLabel: "Visual abstrak · bukan foto kegiatan"
     description: "PEI Sinergi adalah konsultan ISO yang membantu organisasi merancang, menerapkan, dan mempersiapkan sistem manajemen agar sesuai dengan persyaratan standar ISO, sesuai kebutuhan dan konteks organisasi."
     image:
       src: null

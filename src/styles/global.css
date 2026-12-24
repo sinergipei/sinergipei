@@ -28,6 +28,21 @@
   --brand-accent: var(--brand-contrast);
   --brand-orange-soft: #fff3e6;
 
+  /* Cool editorial palette from public/design/rancangan-beranda-03.html (flame is darkened to pass AA). */
+  --brand-ink: #102c47;
+  --brand-ink-deep: #0b2238;
+  --brand-paper: #eaf3fb;
+  --brand-paper-raised: #f6faff;
+  --brand-sky: #cfe3f2;
+  --brand-sky-mid: #b5d5e9;
+  --brand-sky-card: #c3dff0;
+  --brand-blue: #17659b;
+  --brand-flame: #a9340a;
+  --brand-flame-light: #ffb066;
+  --brand-sand: #fff0d8;
+  --brand-sage: #e6ece8;
+  --brand-muted: #46606f;
+
   /* Material 3 semantic color overrides. */
   --md-sys-color-primary: var(--brand-orange-deep);
   --md-sys-color-on-primary: #ffffff;
@@ -44,8 +59,8 @@
   --md-sys-color-on-surface-variant: #6b5349;
   --md-sys-color-outline: #9c857a;
   --md-sys-color-outline-variant: #e7d5c9;
-  --md-sys-color-inverse-surface: #2a150d;
-  --md-sys-color-inverse-on-surface: #fffbf7;
+  --md-sys-color-inverse-surface: var(--brand-ink-deep);
+  --md-sys-color-inverse-on-surface: #f0f7fc;
 
   /* Shared type scale. */
   --type-display: clamp(2.75rem, 6vw, 5.5rem);

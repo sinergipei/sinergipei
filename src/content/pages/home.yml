@@ -16,45 +16,105 @@ featuredImage:
   src: /images/hero/konsultan-iso-beranda.webp
   alt: "Konsultan ISO merupakan mitra organisasi dalam merancang dan menerapkan sistem manajemen."
 pubDate: "2026-12-22T00:00:00Z"
-updatedDate: "2026-12-23T00:00:00Z"
+updatedDate: "2026-12-24T00:00:00Z"
 draft: false
 blocks:
   - type: hero
     component: shared-hero
     id: hero-beranda
-    eyebrow: "Konsultan Sistem Manajemen ISO"
-    title: "Pendampingan ISO yang sesuai kebutuhan organisasi"
-    description: "PEI Sinergi membantu organisasi merancang, menerapkan, dan mengevaluasi sistem manajemen ISO secara terstruktur."
+    eyebrow: "Konsultansi sistem manajemen"
+    title: "Sistem yang siap"
+    titleAccent: "bertumbuh."
+    description: "Pendampingan ISO yang berangkat dari proses nyata organisasi—membangun kejelasan, tanggung jawab, dan perbaikan dalam cara kerja sehari-hari."
+    art:
+      - label: "Arah & sistem"
+        title: "Tujuan menjadi cara kerja."
+      - label: "Orang"
+        title: "Peran yang jelas."
+      - label: "Perbaikan"
+        title: "Bergerak berulang."
+    mediaLabel: "Visual abstrak · bukan foto kegiatan"
+    primaryAction:
+      label: "Mulai percakapan"
+      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20pendampingan%20ISO"
+    secondaryAction:
+      label: "Lihat area pendampingan"
+      href: "#layanan-utama"
+  - type: content-section
+    component: statement-band
+    id: pernyataan-sistem
+    intro: "Standar memberi arah. Sistem yang dipahami bersama membantu organisasi menjalankannya."
+  - type: content-section
+    component: consultant-intro
+    id: konsultan-iso
+    eyebrow: "PT. Pei Sinergi Indonesia"
+    title: "Konsultan ISO"
+    intro: "Individu atau perusahaan profesional yang membantu organisasi merancang, menerapkan, dan mempersiapkan sistem manajemen agar memenuhi persyaratan standar internasional ISO (seperti ISO 9001, ISO 14001, atau ISO 45001) sebelum diaudit oleh lembaga sertifikasi independen."
     image:
       src: /images/hero/konsultan-iso-beranda.webp
       alt: "Konsultan ISO merupakan mitra organisasi dalam merancang dan menerapkan sistem manajemen."
-    primaryAction:
-      label: "Konsultasi via WhatsApp"
-      href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20pendampingan%20ISO"
-    secondaryAction:
-      label: "Lihat layanan"
-      href: /services/
+    slidesLabel: "Ruang lingkup pendampingan konsultan ISO"
+    slidesHint: "Slide bergerak otomatis · arahkan pointer atau fokuskan untuk menjeda"
+    slides:
+      - title: "Gap Analysis oleh Konsultan ISO"
+        description: "Membandingkan proses bisnis perusahaan saat ini dengan persyaratan standar ISO yang ditargetkan."
+      - title: "Penyusunan Dokumentasi Bersama Konsultan ISO"
+        description: "Membantu membuat manual mutu, SOP (Standard Operating Procedure), instruksi kerja, dan formulir yang relevan."
+      - title: "Pelatihan (Training) dari Konsultan ISO"
+        description: "Memberikan pemahaman mengenai klausul standar ISO dan cara melakukan audit internal kepada tim perusahaan."
+      - title: "Pendampingan Implementasi Konsultan ISO"
+        description: "Memastikan sistem manajemen yang telah dirancang benar-benar dijalankan dalam operasional sehari-hari."
+      - title: "Audit Internal & Tinjauan Manajemen Konsultan ISO"
+        description: "Membantu mengevaluasi kesiapan sistem dan memperbaiki temuan ketidaksesuaian sebelum audit eksternal berlangsung."
   - type: bento
-    component: bento-grid
+    component: bento-mosaic
     id: layanan-utama
-    eyebrow: "Layanan"
-    title: "Pendampingan sistem manajemen"
-    description: "Dukungan konsultansi untuk penerapan sistem manajemen ISO di organisasi Anda."
-    items: []
-  - type: listing
-    component: collection-listing
-    id: pelatihan-pilihan
-    source: trainings
-    title: "Program pelatihan"
-    limit: 3
-    action:
-      label: "Lihat semua pelatihan"
-      href: /trainings/
+    eyebrow: "Layanan konsultansi"
+    title: "Lima ruang untuk membuat sistem lebih kuat."
+    description: "Mulai dengan memahami konteks dan prioritas. Lingkup pendampingan disepakati berdasarkan kebutuhan organisasi."
+    items:
+      - eyebrow: "01 / SISTEM"
+        title: "Rancang dan terapkan sistem manajemen."
+        description: "Pendampingan pengembangan sistem yang sesuai dengan kebutuhan serta proses kerja organisasi."
+        href: /services/
+      - eyebrow: "02 / PEMETAAN"
+        title: "Pahami kondisi dan prioritas."
+        description: "Mulai dari konteks dan kebutuhan."
+        href: /services/
+      - eyebrow: "03 / KOMPETENSI"
+        title: "Perkuat pemahaman tim."
+        description: "Belajar sesuai peran."
+        href: /trainings/
+      - eyebrow: "04 / EVALUASI"
+        title: "Tinjau penerapan sistem."
+        description: "Evaluasi internal secara terarah."
+        href: /services/
+      - eyebrow: "05 / PERBAIKAN"
+        title: "Jadikan temuan langkah berikutnya."
+        description: "Dukung tindak lanjut dan pengembangan."
+        href: /services/
+  - type: howto
+    component: numbered-steps
+    id: cara-pendampingan
+    variant: split
+    eyebrow: "Cara pendampingan"
+    title: "Dekat dengan praktik. Jelas dalam langkah."
+    description: "Gambaran awal proses konsultansi; urutan dan ruang lingkup aktual dibicarakan bersama organisasi."
+    steps:
+      - title: "Memahami kebutuhan"
+        description: "Mendengar konteks, tujuan, dan kondisi proses yang berjalan."
+      - title: "Menyepakati arah dan lingkup"
+        description: "Menentukan prioritas serta tahapan pendampingan yang relevan."
+      - title: "Mendampingi pelaksanaan"
+        description: "Mendukung tim menerapkan sistem dalam proses organisasi."
+      - title: "Meninjau dan mengembangkan"
+        description: "Menghubungkan evaluasi dengan tindak lanjut perbaikan."
   - type: cta
     component: call-to-action
     id: konsultasi-awal
-    title: "Diskusikan kebutuhan sistem manajemen Anda"
-    description: "Sampaikan kondisi dan tujuan organisasi Anda. Tim PEI Sinergi dapat membantu memetakan langkah pendampingan yang sesuai."
+    eyebrow: "Langkah awal"
+    title: "Mari mulai dari kebutuhan Anda."
+    description: "Diskusikan konteks dan tantangan organisasi untuk menentukan arah pendampingan konsultansi."
     action:
-      label: "Hubungi via WhatsApp"
+      label: "Hubungi PT. Pei Sinergi Indonesia"
       href: "https://wa.me/6281183396807?text=Saya%20ingin%20berkonsultasi%20mengenai%20pendampingan%20ISO"
