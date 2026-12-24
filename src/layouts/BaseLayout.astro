@@ -109,25 +109,23 @@ const documentTitle = siteName && title !== siteName ? `${title} | ${siteName}` 
 
 <style>
   .site-header {
-    position: sticky;
-    top: 0;
+    position: relative;
     z-index: 40;
-    background: color-mix(in srgb, var(--md-sys-color-surface, #fffbf7) 92%, transparent);
-    border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    backdrop-filter: blur(10px);
+    background: #f6faff;
+    border-bottom: 1px solid #d8dedc;
   }
   .site-header__inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
-    min-height: 4.5rem;
+    gap: 2rem;
+    min-height: 5.4rem;
   }
   .site-header__brand {
     display: inline-flex;
     align-items: center;
     gap: .65rem;
-    color: var(--brand-contrast, #0f4c81);
+    color: var(--brand-ink, #102c47);
     font-size: 1rem;
     font-weight: 800;
     text-decoration: none;
@@ -151,6 +149,10 @@ const documentTitle = siteName && title !== siteName ? `${title} | ${siteName}` 
     letter-spacing: 0.06em;
   }
   @media (max-width: 767px) {
-    .site-header__inner { min-height: 4rem; }
+    .site-header__inner { min-height: 4.7rem; gap: .75rem; }
+    .site-header__brand { gap: .45rem; }
+    .site-header__logo { width: 2.35rem; height: 2.35rem; }
+    .site-header__brand-primary { font-size: .7rem; }
+    .site-header__brand-accent { font-size: .72rem; }
   }
 </style>
