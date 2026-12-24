@@ -15,7 +15,7 @@ standard:
   code: "API Specification Q1 & API Specification Q2"
   edition: "Q1: 10th Edition; Q2: 3rd Edition"
   title: "Quality Management System Requirements for Organizations Providing Products and Service Supply Organizations for the Petroleum and Natural Gas Industries"
-categoryIds: []
+categoryIds: [101]
 footerFeatured: false
 footerOrder: null
 audience:
