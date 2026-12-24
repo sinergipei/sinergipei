@@ -40,7 +40,7 @@ const graph = published ? createPageGraph({
       <>
         {crumbs && (
           <LayoutContainer size="wide" class="breadcrumb-bar">
-            <Breadcrumbs items={crumbs.items} ariaLabel={siteIdentity.navigation.breadcrumbAriaLabel} />
+            <Breadcrumbs items={crumbs.items} ariaLabel={siteIdentity.navigation.breadcrumbAriaLabel} variant="overlay" />
           </LayoutContainer>
         )}
         {hero && <SharedHero block={hero} />}
