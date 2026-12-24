@@ -36,7 +36,7 @@ const graph = createPageGraph({
 <BaseLayout title={entry.data.title} description={entry.data.metaDescription} canonicalPath={entry.data.path} lang={entry.data.lang} navigationItems={nav.items} navigationLabel={nav.ariaLabel} skipToContentLabel={siteIdentity.navigation.skipToContentLabel} footer={footer} graph={graph}>
   <PageShell entryId={entry.data.id} kind="article">
     <LayoutContainer size="wide" class="breadcrumb-bar">
-      <Breadcrumbs items={crumbs.items} ariaLabel={siteIdentity.navigation.breadcrumbAriaLabel} />
+      <Breadcrumbs items={crumbs.items} ariaLabel={siteIdentity.navigation.breadcrumbAriaLabel} variant="overlay" />
     </LayoutContainer>
     {hero && <SharedHero block={hero} />}
     <BlockRenderer
