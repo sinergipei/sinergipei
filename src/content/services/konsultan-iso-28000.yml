@@ -309,6 +309,7 @@ blocks:
         description: "Meninjau kesiapan organisasi sebelum menghadapi audit oleh lembaga sertifikasi independen."
   - type: faq
     component: faq-accordion
+    variant: minimal
     id: faq-konsultan-iso-28000
     title: "Pertanyaan umum"
     items:
