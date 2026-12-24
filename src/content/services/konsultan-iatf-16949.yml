@@ -306,6 +306,7 @@ blocks:
         description: "Menilai kesiapan organisasi untuk menghadapi audit oleh lembaga sertifikasi yang diakui IATF."
   - type: faq
     component: faq-accordion
+    variant: cards
     id: faq-konsultan-iatf-16949
     title: "Pertanyaan umum"
     items:
