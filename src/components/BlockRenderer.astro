@@ -476,8 +476,8 @@ for (const block of renderableBlocks) {
   .service-group__grid--three > :global(.content-card):nth-child(3) { grid-column: 1 / -1; }
   .service-group__grid--two > :global(.content-card):nth-child(1) { grid-column: span 7; }
   .service-group__grid--two > :global(.content-card):nth-child(2) { grid-column: span 5; }
-  .service-group__grid .content-card__media { aspect-ratio: 16 / 7; }
-  .service-group__grid .content-card__body { padding: clamp(1.1rem, 2vw, 1.75rem); }
+  .service-group__grid :global(.content-card__media) { aspect-ratio: 16 / 7; }
+  .service-group__grid :global(.content-card__body) { padding: clamp(1.1rem, 2vw, 1.75rem); }
 
   .card-grid {
     display: grid;
@@ -751,7 +751,7 @@ for (const block of renderableBlocks) {
 
   @media (max-width: 639px) {
     .service-group__grid > :global(.content-card) { grid-column: 1 / -1 !important; }
-    .service-group__grid .content-card__media { aspect-ratio: 16 / 9; }
+    .service-group__grid :global(.content-card__media) { aspect-ratio: 16 / 9; }
     .bento-grid,
     .card-grid {
       grid-template-columns: minmax(0, 1fr);
