@@ -31,7 +31,7 @@ Pasangan yang saat ini terdaftar di `src/content/block-components.ts`:
 | `content-section` | `editorial-section`, `standard-overview`, `audience-mosaic`, `deliverables-panel` | Overview standar memakai fakta visual; audiens dan hasil kerja mengambil daftar dari field layanan melalui `source`. EditorialSection hanya untuk paragraf bertautan. |
 | `linked-paragraph` | `rich-paragraph` | Paragraf mandiri khusus segmen yang memuat setidaknya satu tautan. |
 | `howto` | `numbered-steps` | Langkah/tahapan. |
-| `faq` | `faq-accordion` | Pertanyaan umum. |
+| `faq` | `faq-accordion`, `faq-accordion-numbered`, `faq-accordion-split`, `faq-accordion-cards`, `faq-accordion-featured`, `faq-accordion-minimal` | Pertanyaan umum. Pilih satu komponen varian dari frontmatter; data item diambil dari frontmatter `faq:` konten. |
 | `cta` | `call-to-action` | Ajakan tindakan akhir bagian. |
 | `training-summary` | `summary-grid` | Ringkasan program pelatihan. |
 | `schedule-summary` | `summary-grid` | Ringkasan jadwal. |
