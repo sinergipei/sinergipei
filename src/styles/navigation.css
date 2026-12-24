@@ -1,5 +1,1 @@
-@media (max-width: 767px) {
-  body:has([data-site-navigation]) {
-    padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
-  }
-}
+/* Topbar navigation follows the clean editorial header; no fixed mobile dock. */
