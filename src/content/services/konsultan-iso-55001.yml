@@ -307,7 +307,6 @@ blocks:
       - title: "Persiapan audit sertifikasi"
         description: "Menilai kesiapan organisasi sebelum menghadapi audit oleh lembaga sertifikasi independen."
   - type: faq
-    component: faq-accordion
-    variant: cards
+    component: faq-accordion-cards
     id: faq-konsultan-iso-55001
     title: "Pertanyaan umum"

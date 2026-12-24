@@ -297,7 +297,6 @@ blocks:
       - title: "Persiapan audit independen"
         description: "Membantu organisasi meninjau kesiapan sebelum audit oleh lembaga sertifikasi independen bila memilih sertifikasi."
   - type: faq
-    component: faq-accordion
-    variant: numbered
+    component: faq-accordion-numbered
     id: faq-konsultan-iso-45001
     title: "Pertanyaan umum"

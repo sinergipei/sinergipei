@@ -297,7 +297,6 @@ blocks:
       - title: "Evaluasi dan persiapan audit"
         description: "Mendampingi audit internal, tinjauan manajemen, tindakan perbaikan, dan evaluasi kesiapan sebelum audit independen."
   - type: faq
-    component: faq-accordion
-    variant: minimal
+    component: faq-accordion-minimal
     id: faq-konsultan-iso-13485
     title: "Pertanyaan umum"

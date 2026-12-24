@@ -11,6 +11,12 @@ import RichParagraph from './RichParagraph.astro';
 import AudienceMosaic from './AudienceMosaic.astro';
 import DeliverablesPanel from './DeliverablesPanel.astro';
 import StandardOverview from './StandardOverview.astro';
+import FaqAccordion from './FaqAccordion.astro';
+import FaqAccordionNumbered from './FaqAccordionNumbered.astro';
+import FaqAccordionSplit from './FaqAccordionSplit.astro';
+import FaqAccordionCards from './FaqAccordionCards.astro';
+import FaqAccordionFeatured from './FaqAccordionFeatured.astro';
+import FaqAccordionMinimal from './FaqAccordionMinimal.astro';
 
 export interface ListingCardItem {
   id: number;
@@ -46,6 +52,22 @@ for (const block of renderableBlocks) {
     throw new Error(`Blok ${block.id} memerlukan sumber ${block.source} yang tidak kosong.`);
   }
 }
+const faqComponents = {
+  'faq-accordion': FaqAccordion,
+  'faq-accordion-numbered': FaqAccordionNumbered,
+  'faq-accordion-split': FaqAccordionSplit,
+  'faq-accordion-cards': FaqAccordionCards,
+  'faq-accordion-featured': FaqAccordionFeatured,
+  'faq-accordion-minimal': FaqAccordionMinimal,
+} as const;
+
+const faqComponentFor = (block: Record<string, any>) => {
+  const Component = faqComponents[block.component as keyof typeof faqComponents];
+  if (!Component) {
+    throw new Error(`Blok faq ${block.id} memakai component "${block.component}" yang tidak dikenal. Daftar: ${Object.keys(faqComponents).join(', ')}.`);
+  }
+  return Component;
+};
 ---
 
 {renderableBlocks.map((block) => {
@@ -187,24 +209,10 @@ for (const block of renderableBlocks) {
           </div>
         )}
 
-        {block.type === 'faq' && (
-          <div class="block-faq">
-            {block.title && <h2 id={titleId} class="block-title">{block.title}</h2>}
-            {Array.isArray(faqItems) && faqItems.length > 0 && (
-              <div class:list={['faq-list', 'faq-list--' + (block.variant ?? 'default')]} data-faq-variant={block.variant ?? 'default'}>
-                {faqItems.map((item: any, index: number) => (
-                  <details class="faq-list__item" data-faq-item={index + 1}>
-                    <summary class="faq-list__question">
-                      <span class="faq-list__question-text">{item.question}</span>
-                      <span class="faq-list__toggle" aria-hidden="true"></span>
-                    </summary>
-                    <p class="faq-list__answer">{item.answer}</p>
-                  </details>
-                ))}
-              </div>
-            )}
-          </div>
-        )}
+        {block.type === 'faq' && (() => {
+          const FaqComponent = faqComponentFor(block);
+          return <FaqComponent title={block.title} titleId={titleId} items={faqItems} />;
+        })()}
 
         {(block.type === 'training-summary' || block.type === 'schedule-summary') && (
           <div class="block-summary">
@@ -430,205 +438,6 @@ for (const block of renderableBlocks) {
 
   .block-editorial__body p {
     margin: 0;
-  }
-
-  .faq-list {
-    display: grid;
-    gap: .75rem;
-    margin-top: 1.5rem;
-    max-width: 56rem;
-  }
-
-  .faq-list__item {
-    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    border-radius: 1rem;
-    background: var(--md-sys-color-surface-container-low, #fffdf9);
-    padding: 1rem 1.25rem;
-  }
-
-  .faq-list__question {
-    cursor: pointer;
-    font-weight: 700;
-    color: var(--brand-contrast-deep, #0b355b);
-  }
-
-  .faq-list__item[open] .faq-list__question {
-    color: var(--brand-orange-deep, #9a3412);
-  }
-
-  .faq-list__answer {
-    margin: .75rem 0 0;
-    color: var(--md-sys-color-on-surface-variant, #6b5349);
-    line-height: 1.65;
-  }
-
-  .faq-list__question {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    list-style: none;
-  }
-
-  .faq-list__question::-webkit-details-marker { display: none; }
-
-  .faq-list__question:focus-visible {
-    outline: 3px solid var(--brand-orange, #c2410c);
-    outline-offset: 4px;
-    border-radius: .25rem;
-  }
-
-  .faq-list__toggle {
-    position: relative;
-    display: grid;
-    width: 2rem;
-    height: 2rem;
-    flex: 0 0 2rem;
-    place-items: center;
-    border-radius: 50%;
-    background: color-mix(in srgb, var(--brand-contrast, #0f4c81) 10%, transparent);
-  }
-
-  .faq-list__toggle::before,
-  .faq-list__toggle::after {
-    position: absolute;
-    width: .75rem;
-    height: 2px;
-    border-radius: 2px;
-    background: currentColor;
-    content: '';
-    transition: transform .2s ease;
-  }
-
-  .faq-list__toggle::after { transform: rotate(90deg); }
-  .faq-list__item[open] .faq-list__toggle::after { transform: rotate(0); }
-
-  /* Numbered: editorial list with a strong visual index and connecting rail. */
-  .faq-list--numbered {
-    gap: 0;
-    padding-left: 1rem;
-    border-left: 2px solid var(--md-sys-color-outline-variant, #e7d5c9);
-  }
-
-  .faq-list--numbered .faq-list__item {
-    position: relative;
-    padding: 1.25rem 1.5rem;
-    border: 0;
-    border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    border-radius: 0;
-    background: transparent;
-    counter-increment: faq-number;
-  }
-
-  .faq-list--numbered { counter-reset: faq-number; }
-  .faq-list--numbered .faq-list__item::before {
-    position: absolute;
-    top: 1.15rem;
-    left: -2.35rem;
-    display: grid;
-    width: 2rem;
-    height: 2rem;
-    place-items: center;
-    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    border-radius: 50%;
-    background: var(--md-sys-color-surface, #fff);
-    color: var(--brand-contrast-deep, #0b355b);
-    content: counter(faq-number, decimal-leading-zero);
-    font-size: .72rem;
-    font-weight: 800;
-  }
-
-  /* Split: questions and answers form a two-column editorial composition. */
-  .faq-list--split { gap: .75rem; max-width: none; }
-  .faq-list--split .faq-list__item {
-    display: grid;
-    grid-template-columns: minmax(12rem, .85fr) minmax(0, 1.15fr);
-    align-items: start;
-    gap: 1.5rem;
-    padding: 1.5rem;
-    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    border-radius: 1rem;
-    background: var(--md-sys-color-surface-container-low, #fffdf9);
-  }
-  .faq-list--split .faq-list__answer { margin: 0; }
-  .faq-list--split .faq-list__item:not([open]) .faq-list__answer { display: none; }
-  .faq-list--split .faq-list__item[open] { background: var(--md-sys-color-surface-container, #f7f2ec); }
-
-  /* Cards: responsive FAQ tiles with an accent edge and more breathing room. */
-  .faq-list--cards {
-    max-width: none;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1rem;
-  }
-  .faq-list--cards .faq-list__item {
-    min-height: 9rem;
-    padding: 1.5rem;
-    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    border-top: 3px solid var(--brand-contrast, #0f4c81);
-    border-radius: 1rem 1rem 1.25rem 1.25rem;
-    background: var(--md-sys-color-surface-container-low, #fffdf9);
-    transition: transform .2s ease, box-shadow .2s ease;
-  }
-  .faq-list--cards .faq-list__item:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 1rem 2rem rgb(11 53 91 / 10%);
-  }
-  .faq-list--cards .faq-list__item[open] { border-top-color: var(--brand-orange, #c2410c); }
-
-  /* Featured: one prominent first answer followed by a compact question list. */
-  .faq-list--featured {
-    max-width: none;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: stretch;
-    gap: 1rem;
-  }
-  .faq-list--featured .faq-list__item {
-    padding: 1.25rem 1.5rem;
-    border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    border-radius: 1rem;
-    background: var(--md-sys-color-surface-container-low, #fffdf9);
-  }
-  .faq-list--featured .faq-list__item:first-child {
-    grid-row: span 2;
-    min-height: 17rem;
-    padding: 2rem;
-    border-color: var(--brand-contrast-deep, #0b355b);
-    background: var(--brand-contrast-deep, #0b355b);
-    color: #fff;
-  }
-  .faq-list--featured .faq-list__item:first-child .faq-list__question,
-  .faq-list--featured .faq-list__item:first-child .faq-list__answer { color: #fff; }
-  .faq-list--featured .faq-list__item:first-child .faq-list__question { align-items: flex-start; font-size: 1.25rem; }
-  .faq-list--featured .faq-list__item:first-child .faq-list__toggle { background: rgb(255 255 255 / 15%); }
-
-  /* Minimal: typography-led rows without card surfaces. */
-  .faq-list--minimal {
-    gap: 0;
-    max-width: none;
-    border-top: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-  }
-  .faq-list--minimal .faq-list__item {
-    padding: 1.25rem .25rem;
-    border: 0;
-    border-bottom: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
-    border-radius: 0;
-    background: transparent;
-  }
-  .faq-list--minimal .faq-list__question { font-size: 1.05rem; }
-  .faq-list--minimal .faq-list__toggle { background: transparent; }
-
-  @media (max-width: 767px) {
-    .faq-list--cards,
-    .faq-list--featured { grid-template-columns: minmax(0, 1fr); }
-    .faq-list--featured .faq-list__item:first-child { grid-row: auto; min-height: 0; }
-    .faq-list--split .faq-list__item { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .faq-list__toggle::before,
-    .faq-list__toggle::after,
-    .faq-list--cards .faq-list__item { transition: none; }
-    .faq-list--cards .faq-list__item:hover { transform: none; }
   }
 
   .summary-grid {

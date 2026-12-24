@@ -8,7 +8,7 @@ export const blockComponents = {
   'content-section': ['editorial-section', 'standard-overview', 'audience-mosaic', 'deliverables-panel'],
   'linked-paragraph': ['rich-paragraph'],
   howto: ['numbered-steps'],
-  faq: ['faq-accordion'],
+  faq: ['faq-accordion', 'faq-accordion-numbered', 'faq-accordion-split', 'faq-accordion-cards', 'faq-accordion-featured', 'faq-accordion-minimal'],
   cta: ['call-to-action'],
   'training-summary': ['summary-grid'],
   'schedule-summary': ['summary-grid'],

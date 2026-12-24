@@ -262,11 +262,16 @@ const howtoBlock = z.strictObject({
 
 const faqBlock = z.strictObject({
   type: z.literal('faq'),
-  component: z.literal('faq-accordion'),
+  component: z.enum([
+    'faq-accordion',
+    'faq-accordion-numbered',
+    'faq-accordion-split',
+    'faq-accordion-cards',
+    'faq-accordion-featured',
+    'faq-accordion-minimal',
+  ]),
   ...blockBase,
   title: z.string().min(1).optional(),
-  variant: z.enum(['default', 'numbered', 'split', 'cards', 'featured', 'minimal']).default('default'),
-  items: z.array(faqItem).default([]),
 });
 
 const ctaBlock = z.strictObject({

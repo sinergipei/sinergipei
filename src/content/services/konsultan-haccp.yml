@@ -304,7 +304,6 @@ blocks:
       - title: "Pendampingan penerapan dan evaluasi"
         description: "Mendukung implementasi, peninjauan bukti, perbaikan, dan persiapan audit independen bila dibutuhkan."
   - type: faq
-    component: faq-accordion
-    variant: numbered
+    component: faq-accordion-numbered
     id: faq-konsultan-haccp
     title: "Pertanyaan umum"

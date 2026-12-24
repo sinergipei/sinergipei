@@ -302,7 +302,6 @@ blocks:
       - title: "Persiapan menghadapi asesmen"
         description: "Mengevaluasi kesiapan laboratorium dan menyusun tindak lanjut sebelum asesmen oleh badan akreditasi."
   - type: faq
-    component: faq-accordion
-    variant: split
+    component: faq-accordion-split
     id: faq-konsultan-iso-17025
     title: "Pertanyaan umum"

@@ -295,7 +295,6 @@ blocks:
       - title: "Evaluasi dan persiapan audit"
         description: "Mendampingi pemantauan, audit internal, tinjauan manajemen, tindakan perbaikan, dan evaluasi kesiapan."
   - type: faq
-    component: faq-accordion
-    variant: split
+    component: faq-accordion-split
     id: faq-konsultan-iso-37001
     title: "Pertanyaan umum"
