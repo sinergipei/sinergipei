@@ -23,8 +23,8 @@ blocks:
     component: shared-hero
     id: hero-beranda
     eyebrow: "Konsultansi sistem manajemen"
-    title: "Sistem yang siap"
-    titleAccent: "bertumbuh."
+    title: "Pei Sinergi"
+    titleAccent: "Indonesia"
     description: "Pendampingan ISO yang berangkat dari proses nyata organisasi—membangun kejelasan, tanggung jawab, dan perbaikan dalam cara kerja sehari-hari."
     art:
       - label: "Arah & sistem"
