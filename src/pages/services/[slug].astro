@@ -52,6 +52,7 @@ const graph = entry.data.draft ? null : createPageGraph({
     {heroWithFeaturedImage && (heroWithFeaturedImage.component === 'split-hero' ? <SplitHero block={heroWithFeaturedImage} /> : heroWithFeaturedImage.component === 'editorial-hero' ? <EditorialHero block={heroWithFeaturedImage} /> : heroWithFeaturedImage.component === 'visual-hero' ? <VisualHero block={heroWithFeaturedImage} /> : <SharedHero block={heroWithFeaturedImage} />)}
     <BlockRenderer
       blocks={entry.data.blocks}
+        faqItems={entry.data.faq}
       detailActionLabel={siteIdentity.cards.detailActionLabel}
       contentSources={{ standard: entry.data.standard, audience: entry.data.audience, deliverables: entry.data.deliverables }}
       collections={{ services: toListingCards(services, 'service'), schedules: toListingCards(schedules, 'schedule') }}
