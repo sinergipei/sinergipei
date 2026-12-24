@@ -13,9 +13,9 @@ Status: keputusan pengguna — hanya ada satu pola pemanggilan komponen, yaitu p
 ## Yang diubah
 
 ### Schema (`src/content.config.ts`)
-- `benefitsBlock`: hapus `variant` (tetap `component: benefit-cards` literal).
-- `scopeBlock`: hapus `variant` (tetap `component: scope-cards`).
-- `problemsBlock`: hapus `variant` (tetap `component: problem-section`; presentasi `split` default).
+- `benefitsBlock`: hapus `variant` (tetap `component: benefit-cards` literal; presentasi dikunci featured di komponen).
+- `scopeBlock`: hapus `variant` (tetap `component: scope-cards`; presentasi dikunci default di komponen).
+- `problemsBlock`: hapus `variant`; `component: z.enum(['problem-section', 'problem-section-split'])` — hasil scan data nyata: 14 layanan `problem-section` (stacked) + `konsultan-iso-9001` `problem-section-split` (split).
 - `howtoBlock`: hapus `variant`; `component: z.enum(['numbered-steps', 'process-split'])` (presentasi `split` menjadi komponen `process-split`).
 - Tipe lain sudah memakai `component` (bento, content-section, faq, cta, listing, linked-paragraph, summary, schedule-list) — tidak berubah, hanya renderer yang diseragamkan.
 
@@ -26,15 +26,15 @@ Status: keputusan pengguna — hanya ada satu pola pemanggilan komponen, yaitu p
 
 ### Konten
 - `src/content/pages/home.yml`: blok `howto` `variant: split` → `component: process-split`.
-- `src/content/services/konsultan-*.yml`: blok `howto` tetap `component: numbered-steps` (hapus apa pun yang menulis variant; saat ini konten tidak menulis variant untuk 4 blok itu — verifikasi).
+- `src/content/services/konsultan-*.yml`: hapus 60 baris `variant` blok (4 per file: problems/benefits/scope/howto); blok `howto` tetap `component: numbered-steps`; blok problems `konsultan-iso-9001` → `component: problem-section-split`. Baris `variant` ber-indentasi 2 di bawah `cta:` dipertahankan (CtaConfig page-level, di luar migrasi).
 
 ### Verifikasi
 - Gate penuh `npm run check`, `npm test`, `SITE_URL=... npm run build` exit 0.
-- Negatif check: `component: <nama-nyasar>` → build/astro sync GAGAL.
-- Assert HTML `dist/`: keempat presentasi (benefit-cards, scope-cards, problem-section, numbered-steps, process-split, summary-grid, collection-listing) tetap ter-render; paritas FAQ tampil==JSON-LD tetap 15/15.
+- Negatif check: `component: <nama-nyasar>` → astro sync GAGAL (exit 1).
+- Assert HTML `dist/`: 14 halaman `problem-section--stacked` + iso-9001 split; `benefit-cards`, `scope-cards`, `process-steps--vertical` di semua layanan; beranda memuat bento-mosaic, consultant-intro, statement-band, process-split; paritas FAQ tampil==JSON-LD di 15 halaman layanan (jumlah item FAQ bervariasi 5–10 per halaman sesuai konten, selalu tampil==JSON-LD).
 - Heading `id`/`-title`/`labelledby` tidak berubah.
 
 ## Task
-- [ ] Task 1: schema + block-components + konten (hapus variant; howto enum).
-- [ ] Task 2: BlockRenderer satu registry + ekstraksi komponen inline ke berkas sendiri.
-- [ ] Task 3: verifikasi penuh + commit + docs.
+- [x] Task 1: schema + block-components + konten (hapus variant; howto enum; problems 2 komponen).
+- [x] Task 2: BlockRenderer satu registry + ekstraksi komponen inline ke berkas sendiri.
+- [x] Task 3: verifikasi penuh + commit + docs.
