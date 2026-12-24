@@ -298,6 +298,7 @@ blocks:
         description: "Membantu organisasi meninjau kesiapan sebelum audit oleh lembaga sertifikasi independen bila memilih sertifikasi."
   - type: faq
     component: faq-accordion
+    variant: numbered
     id: faq-konsultan-iso-45001
     title: "Pertanyaan umum"
     items:
