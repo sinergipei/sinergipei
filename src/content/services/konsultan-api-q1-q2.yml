@@ -101,8 +101,8 @@ faq:
     answer: "Tidak. PEI Sinergi membantu organisasi memahami persyaratan, membangun sistem, dan mengevaluasi kesiapan. Keputusan registrasi atau sertifikasi ditetapkan oleh API melalui proses audit dan evaluasi program yang berlaku."
 pubDate: "2026-12-24T00:00:00Z"
 updatedDate: "2026-12-24T07:00:00Z"
-reviewedAt: null
-contentStatus: needs-review
+reviewedAt: "2026-12-24T03:16:00Z"
+contentStatus: reviewed
 draft: false
 cta:
   enabled: true

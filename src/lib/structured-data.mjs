@@ -118,11 +118,14 @@ export function createPageGraph({ siteUrl, siteName, siteLanguage, organization,
   }
 
   for (const block of page.blocks ?? []) {
-    if (block.type === 'faq' && Array.isArray(block.items) && block.items.length) {
-      graph.push({
+    if (block.type === 'faq') {
+      const faqItems = (Array.isArray(page.faq) && page.faq.length)
+        ? page.faq
+        : (Array.isArray(block.items) ? block.items : []);
+      if (faqItems.length) graph.push({
         '@type': 'FAQPage',
         '@id': `${url}#${requiredText(block.id, 'faq.id')}`,
-        mainEntity: block.items.map((item, index) => ({
+        mainEntity: faqItems.map((item, index) => ({
           '@type': 'Question',
           name: requiredText(item.question, `faq.items[${index}].question`),
           acceptedAnswer: {
