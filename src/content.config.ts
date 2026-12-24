@@ -375,6 +375,7 @@ const pages = defineCollection({
     menuLabel: z.string().min(1).nullable(),
     menuOrder: z.number().int().positive().nullable(),
     menuKey: z.enum(['home', 'services', 'trainings', 'schedules', 'articles']).nullable(),
+    faq: z.array(faqItem).default([]),
     featuredImage: imageValue,
     blocks: blocksField,
   })),
