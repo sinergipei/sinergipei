@@ -308,6 +308,7 @@ blocks:
         description: "Membantu organisasi meninjau kesiapan sebelum mengikuti proses audit dan evaluasi oleh API."
   - type: faq
     component: faq-accordion
+    variant: split
     id: faq-konsultan-api-q1-q2
     title: "Pertanyaan umum"
     items:
