@@ -6,7 +6,7 @@ path: /services/
 pageType: standard
 lang: id
 translationKey: page-services
-title: "Layanan Konsultansi ISO"
+title: "Konsultan ISO"
 intro: "Pendampingan sistem manajemen ISO untuk membantu organisasi memahami persyaratan, menerapkan proses, dan melakukan evaluasi internal."
 metaDescription: "Layanan konsultansi ISO PEI Sinergi untuk pendampingan perancangan, penerapan, dan evaluasi sistem manajemen organisasi."
 menuLabel: Layanan
@@ -22,8 +22,8 @@ blocks:
   - type: hero
     component: shared-hero
     id: hero-layanan
-    title: "Layanan Konsultansi ISO"
-    description: "PEI Sinergi mendampingi organisasi dalam merancang, menerapkan, dan mengevaluasi sistem manajemen ISO sesuai kebutuhan dan konteksnya."
+    title: "Konsultan ISO"
+    description: "PEI Sinergi adalah konsultan ISO yang membantu organisasi merancang, menerapkan, dan mempersiapkan sistem manajemen agar sesuai dengan persyaratan standar ISO, sesuai kebutuhan dan konteks organisasi."
     image:
       src: null
       alt: null

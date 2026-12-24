@@ -160,7 +160,7 @@ const faqComponentFor = (block: Record<string, any>) => {
             </header>
             {sourceItems.length > 0 && block.groups?.length ? (
               <div class="service-groups">
-                {block.groups.map((group: any) => {
+                {block.groups.map((group: any, groupIndex: number) => {
                   const groupItems = sourceItems.filter((item) => item.categoryIds?.includes(group.id));
                   return (
                     <section class="service-group" aria-labelledby={`${block.id}-group-${group.id}`}>
@@ -168,7 +168,7 @@ const faqComponentFor = (block: Record<string, any>) => {
                         <h3 class="service-group__title" id={`${block.id}-group-${group.id}`}>{group.title}</h3>
                         <p class="service-group__description">{group.description}</p>
                       </header>
-                      <div class:list={['service-group__grid', `service-group__grid--${group.layout}`]} data-service-category={group.id}>
+                      <div class:list={['service-group__grid', `service-group__grid--${group.layout}`, `service-group__grid--rhythm-${groupIndex % 3}`]} data-service-category={group.id}>
                         {groupItems.map((item) => (
                           <ContentCard
                             entryId={item.id}
@@ -363,6 +363,13 @@ const faqComponentFor = (block: Record<string, any>) => {
     border: 1px solid var(--md-sys-color-outline-variant, #e7d5c9);
     border-radius: 1.25rem;
     background: var(--md-sys-color-surface-container-low, #fffdf9);
+    box-shadow: var(--elevation-1);
+    transition: box-shadow .2s ease, transform .2s ease;
+  }
+  .bento-grid__item:hover { box-shadow: var(--elevation-3); transform: translateY(-3px); }
+  @media (prefers-reduced-motion: reduce) {
+    .bento-grid__item { transition: none; }
+    .bento-grid__item:hover { transform: none; }
   }
 
   .bento-grid__item--wide {
@@ -481,9 +488,31 @@ const faqComponentFor = (block: Record<string, any>) => {
   .service-group__grid--four > :global(.content-card):nth-child(4) { grid-column: span 7; }
   .service-group__grid--four > :global(.content-card):nth-child(2),
   .service-group__grid--four > :global(.content-card):nth-child(3) { grid-column: span 5; }
+  .service-group__grid--three > :global(.content-card):nth-child(1) { grid-column: span 7; }
+  .service-group__grid--three > :global(.content-card):nth-child(2) { grid-column: span 5; }
   .service-group__grid--three > :global(.content-card):nth-child(3) { grid-column: 1 / -1; }
   .service-group__grid--two > :global(.content-card):nth-child(1) { grid-column: span 7; }
   .service-group__grid--two > :global(.content-card):nth-child(2) { grid-column: span 5; }
+
+  /* Rhythm 1: mirrored, so the wide card moves to the right. */
+  .service-group__grid--rhythm-1.service-group__grid--four > :global(.content-card):nth-child(1),
+  .service-group__grid--rhythm-1.service-group__grid--four > :global(.content-card):nth-child(4) { grid-column: span 5; }
+  .service-group__grid--rhythm-1.service-group__grid--four > :global(.content-card):nth-child(2),
+  .service-group__grid--rhythm-1.service-group__grid--four > :global(.content-card):nth-child(3) { grid-column: span 7; }
+  .service-group__grid--rhythm-1.service-group__grid--three > :global(.content-card):nth-child(1),
+  .service-group__grid--rhythm-1.service-group__grid--two > :global(.content-card):nth-child(1) { grid-column: span 5; }
+  .service-group__grid--rhythm-1.service-group__grid--three > :global(.content-card):nth-child(2),
+  .service-group__grid--rhythm-1.service-group__grid--two > :global(.content-card):nth-child(2) { grid-column: span 7; }
+
+  /* Rhythm 2: stronger 8/4 contrast. */
+  .service-group__grid--rhythm-2.service-group__grid--four > :global(.content-card):nth-child(1),
+  .service-group__grid--rhythm-2.service-group__grid--four > :global(.content-card):nth-child(4) { grid-column: span 4; }
+  .service-group__grid--rhythm-2.service-group__grid--four > :global(.content-card):nth-child(2),
+  .service-group__grid--rhythm-2.service-group__grid--four > :global(.content-card):nth-child(3) { grid-column: span 8; }
+  .service-group__grid--rhythm-2.service-group__grid--three > :global(.content-card):nth-child(1),
+  .service-group__grid--rhythm-2.service-group__grid--two > :global(.content-card):nth-child(1) { grid-column: span 8; }
+  .service-group__grid--rhythm-2.service-group__grid--three > :global(.content-card):nth-child(2),
+  .service-group__grid--rhythm-2.service-group__grid--two > :global(.content-card):nth-child(2) { grid-column: span 4; }
   .service-group__grid :global(.content-card__media) { aspect-ratio: 16 / 7; }
   .service-group__grid :global(.content-card__body) { padding: clamp(1.1rem, 2vw, 1.75rem); }
 
