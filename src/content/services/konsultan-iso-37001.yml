@@ -296,6 +296,7 @@ blocks:
         description: "Mendampingi pemantauan, audit internal, tinjauan manajemen, tindakan perbaikan, dan evaluasi kesiapan."
   - type: faq
     component: faq-accordion
+    variant: split
     id: faq-konsultan-iso-37001
     title: "Pertanyaan umum"
     items:
