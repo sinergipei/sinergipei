@@ -23,6 +23,12 @@ test('footer props come from site.yml and published collection entries', () => {
   assert.equal(props.services[0].title, 'Konsultan ISO');
 });
 
+test('footer exposes a two-line brand wordmark from site.yml for the header', () => {
+  const props = prepareFooterData({ site: siteIdentity, pageEntries, serviceEntries, currentServiceId: 3 });
+  assert.equal(props.brandLabel, 'PT. Pei Sinergi Indonesia');
+  assert.deepEqual(props.brandWordmark, { primary: 'Pei Sinergi', accent: 'Indonesia' });
+});
+
 test('footer combines hero title and titleAccent into one complete service name', () => {
   const entries = [{
     data: {

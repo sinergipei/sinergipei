@@ -22,6 +22,10 @@ export function prepareFooterData({ site, pageEntries, serviceEntries, currentSe
 
   return {
     brandLabel: site.brandName,
+    brandWordmark:
+      typeof site.brandWordmark?.primary === 'string' && typeof site.brandWordmark?.accent === 'string'
+        ? { primary: site.brandWordmark.primary, accent: site.brandWordmark.accent }
+        : { primary: site.brandName, accent: null },
     companyName: site.legalName,
     brandDescription: site.brandDescription ?? null,
     contact: site.contact,

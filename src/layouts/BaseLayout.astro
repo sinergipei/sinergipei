@@ -6,6 +6,7 @@ import StructuredData from '../components/StructuredData.astro';
 
 interface FooterProps {
   brandLabel: string;
+  brandWordmark: { primary: string; accent: string | null };
   companyName: string;
   brandDescription?: string | null;
   pages: { id: number; path: string; menuLabel: string }[];
@@ -89,7 +90,15 @@ const documentTitle = siteName && title !== siteName ? `${title} | ${siteName}` 
     <a class="skip-link" href="#main-content">{skipToContentLabel}</a>
     <header class="site-header">
       <div class="layout-container site-header__inner" data-size="wide">
-        <a class="site-header__brand" href="/" aria-label={footer.brandLabel}><img class="site-header__logo" src="/images/brand/pei-sinergi-logo.svg" alt="" width="48" height="45" /><span>{footer.brandLabel}</span></a>
+        <a class="site-header__brand" href="/" aria-label={footer.brandLabel}>
+          <img class="site-header__logo" src="/images/brand/pei-sinergi-logo.svg" alt="" width="48" height="45" />
+          <span class="site-header__brand-wordmark">
+            <span class="site-header__brand-line site-header__brand-primary">{footer.brandWordmark.primary}</span>
+            {footer.brandWordmark.accent && (
+              <span class="site-header__brand-line site-header__brand-accent">{footer.brandWordmark.accent}</span>
+            )}
+          </span>
+        </a>
         <SiteNavigation items={navigationItems} ariaLabel={navigationLabel} />
       </div>
     </header>
@@ -115,16 +124,32 @@ const documentTitle = siteName && title !== siteName ? `${title} | ${siteName}` 
     min-height: 4.5rem;
   }
   .site-header__brand {
-    color: var(--md-sys-color-on-surface, #291d18);
     display: inline-flex;
     align-items: center;
     gap: .65rem;
+    color: var(--brand-contrast, #0f4c81);
     font-size: 1rem;
     font-weight: 800;
     text-decoration: none;
     white-space: nowrap;
   }
   .site-header__logo { display: block; width: 2.75rem; height: 2.75rem; object-fit: contain; }
+  .site-header__brand-wordmark {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.05rem;
+    min-height: 2.5rem;
+    line-height: 1.05;
+    text-align: center;
+  }
+  .site-header__brand-accent {
+    color: var(--brand-orange, #c2410c);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
   @media (max-width: 767px) {
     .site-header__inner { min-height: 4rem; }
   }
